@@ -1,59 +1,48 @@
+# Administration
 
-<a id="compute-family"></a>
-
-## Compute Family
-
-Below is the list of services belonging to the Compute family:
-
-- Pool Small (Confidential)
-- Pool Medium (Confidential)
-- Pool Large (Confidential)
-- Pool X-Large (Confidential)
-
-<a id="pool-confidential-services"></a>
-
-### Pool Confidential Services
-
-La funzionalità di Administration è la base di partenza per poter utilizzare la SCMP.
+La funzionalità di Administration è la base di partenza per poter utilizzare la Movincloud.
 
 I provider inseriti all’interno di questa funzionalità verranno utilizzati dal sistema per recuperare tutte le informazioni necessarie.
-<figcaption><em>TESTO CENTRATO</em></figcaption>
+
 All’interno della funzionalità sarà possibile:
 
 - Configurare i cloud provider che potranno essere utilizzati nel Tenant di riferimento.
-- Configurare le folder dei vari provider.
+- Configurare i gruppi di sottosistemi dei vari provider.
 - Configurare i cloud SIEM dei vari provider.
 - Configurare i KeyVault dei vari provider.
-- Configurare i CommVaults per il Backup e il Disaster & Recovery dei vari provider.
+- Configurare i sistemi di backup per il Backup e il Disaster & Recovery dei vari provider.
 - Configurare i Confidential Computing per i vari provider.
+- Inserire più sottosistemi contemporaneamente a partire da un file.
+- Organizzare i sottosistemi in progetti.
+- Gestire il listino dei servizi erogati.
 
 ### provider/sottosistemi
 
 #### Lista dei sottosistemi
 
-Per accedere alla funzionalità di Administration, in alto a sinistra cliccare sul pulsante bento. Dopodiché, cliccare su “Administration”
+Per accedere alla funzionalità di Administration, cliccare sull’icona del menu in alto a sinistra e selezionare la voce “Administration”
 
 ![Accesso alla funzionalità di Administration](assets/images/extract/media/image42.png)
 
-A questo punto, l’utente si ritrova all’interno della pagina del tab “Cloud Systems”, dove possiamo visualizzare delle informazioni generali sui sottosistemi, ad esempio il provider di riferimento e la data di creazione del sottosistema e viene inoltre indicato con una spunta rossa se il sistema è di tipo On-Premise.
+A questo punto, l’utente si ritrova all’interno della pagina “Cloud Systems”, dove possiamo visualizzare delle informazioni generali sui sottosistemi, ad esempio il provider di riferimento e la data di creazione del sottosistema, con una spunta se il sistema è di tipo On-Premise e un indicatore di stato che segnala se il sottosistema sta rispondendo correttamente.
 
-Possiamo notare che nella lista sono presenti delle "folder", dei contenitori di sottosistemi, cliccando in corrispondenza della "freccia" sulla riga della folder possiamo visualizzare i sottosistemi al suo interno e le loro informazioni
+Il selettore “Show” in alto a destra commuta la lista tra i “Systems” e i “Subsystem groups”, cioè i contenitori di sottosistemi. Cliccando in corrispondenza della "freccia" sulla riga di un gruppo possiamo visualizzare i sottosistemi al suo interno e le loro informazioni
 
-![Lista dei sottosistemi e delle folder](assets/images/extract/media/270125001.png)
+![Lista dei sottosistemi](assets/images/extract/media/270125001.png)
 
-Inoltre, per ogni sottosistema è disponibile uno status, rappresentato da un “led” colorato:
+Inoltre, per ogni sottosistema è disponibile uno state, rappresentato da un “led” colorato:
 
-- Verde: il funziona correttamente nella SCMP “status: ok”.
-- Rosso: il sottosistema non è più utilizzabile dalla SCMP “status : failed”.
+- Verde: il funziona correttamente nella Movincloud “state: ok”.
+- Rosso: il sottosistema non è più utilizzabile dalla Movincloud “state : failed”.
 
-La SCMP effettua periodicamente dei test di connessione su tutti i  sottosistemi configurati, quando un sottosistema fallisce questo controllo, lo status del sottosistema viene aggiornato e vengono disabilitati tutti i processi di recupero delle informazioni (costi, inventario, monitoraggio, sicurezza).
+La Movincloud effettua periodicamente dei test di connessione su tutti i  sottosistemi configurati, quando un sottosistema fallisce questo controllo, lo status del sottosistema viene aggiornato e vengono disabilitati tutti i processi di recupero delle informazioni (costi, inventario, monitoring, sicurezza).
 
 Questo potrebbe accadere, ad esempio quando il secret o le password utilizzate per connettersi scadono e devono essere rinnovate.
-Andando a modificare il sottosistema è possibile inserire i nuovi parametri di connessione per ristabilirne il corretto funzionamento, che verrà confermato dallo status "OK"
+Andando a modificare il sottosistema è possibile inserire i nuovi parametri di connessione per ristabilirne il corretto funzionamento, che verrà confermato dallo state "OK"
 
 ##### **Informazioni sui cron-job dei sottosistemi**
 
-Ogni tenant effettua, durante la giornata, diverse operazioni di recupero delle informazioni disponibili per tutti i sottosistemi configurati, così da permettere all’utente di visualizzare tutti i dati necessari utilizzando la sola SCMP.
+Ogni tenant effettua, durante la giornata, diverse operazioni di recupero delle informazioni disponibili per tutti i sottosistemi configurati, così da permettere all’utente di visualizzare tutti i dati necessari utilizzando la sola Movincloud.
 
 Per visualizzare l'esito di queste operazioni, cliccare sulla riga del sottosistema e all' interno della modale selezionare il pulsante "Show discovery info"
 
@@ -63,7 +52,7 @@ Oltre alle quantità di operazioni e il loro esito , scorrendo in basso è possi
 
 ##### Visualizzazione, modifica ed eliminazione di un sottosistema
 
-Per visualizzare i dati di un Cloud Provider, all’interno della lista, cliccare sul kebab menu in corrispondenza del Cloud Provider di interesse e cliccare su “Show” .
+Per visualizzare i dati di un Cloud Provider, all’interno della lista, cliccare sul menu “tre punti” in  corrispondenza del Cloud Provider di interesse e cliccare su “Show” .
 
 ![Accesso al Cloud Provider in modalità visualizzazione](assets/images/extract/media/image43.png)
 
@@ -77,7 +66,7 @@ Se il provider è di tipo “ON-PREMISE” sotto la configurazione sarà visibil
 
 Per tornare alla pagina dei Cloud Provider, in basso a sinistra, cliccare sul pulsante “Close”.
 
-Per modificare i dati di un Cloud Provider, all’interno della lista, cliccare sul kebab menu in corrispondenza di un Cloud Provider, e cliccare su “Edit”
+Per modificare i dati di un Cloud Provider, all’interno della lista, cliccare sul menu “tre punti” in corrispondenza di un Cloud Provider, e cliccare su “edit”
 
 ![Accesso al Cloud Provider in modalità edit](assets/images/extract/media/image46.png)
 
@@ -88,7 +77,7 @@ A questo punto, l’utente si ritroverà all’interno della pagina dei Cloud Pr
 
 ![Avvio per l'eliminazione di un Cloud Provider](assets/images/extract/media/image47.png)
 
-Per eliminare un Cloud Provider, all’interno della lista, cliccare sul kebab menu in corrispondenza di un Cloud Provider, e cliccare su “Delete”
+Per eliminare un Cloud Provider, all’interno della lista, cliccare sul menu “tre punti” in corrispondenza di un Cloud Provider, e cliccare su “Delete”
 
 ![Conferma eliminazione del Cloud Provider](assets/images/extract/media/image48.png)
 
@@ -108,8 +97,10 @@ I provider che utilizzano questa funzionalità sono:
 - VCloud Director
 - RedHat Edge
 - OpenShift
+- Kubernetes
+- Proxmox
 
-Per poter modificare il modello cliccare il pulsante “tre punti” in corrispondenza di un sottosistema e selezionare la voce “Cost model”.
+Per poter modificare il modello cliccare il pulsante “tre punti” in corrispondenza di un sottosistema e selezionare la voce “Cost Model”. La voce è disponibile solo per i provider elencati sopra e solo sui sistemi che non appartengono a un gruppo di sottosistemi; per tutti gli altri, al suo posto, compare la voce “Refresh Costs” descritta nel paragrafo seguente.
 
 ![Accesso al cost model del sottosistema](assets/images/extract/media/image49.png)
 
@@ -120,31 +111,65 @@ Nella pagina del modello troviamo una prima sezione generica dove sarà possibil
 
 ![Modello di costo](assets/images/extract/media/270125002.png)
 
-Successivamente cliccando il pulsante “Add rate” verrà aperta una modale nella quale, dopo aver scelto una metrica (specifica per il provider) e la relativa unità di misura da utilizzare, verrà inserito il prezzo da applicare a tutti gli elementi del sottosistema, infine cliccare il pulsante “Save” per confermare l’inserimento .
+Successivamente cliccando il pulsante “Add Rate” verrà aperta una modale nella quale, dopo aver scelto una metrica (specifica per il provider) e la relativa unità di misura da utilizzare, verrà inserito il prezzo da applicare a tutti gli elementi del sottosistema, infine cliccare il pulsante “Save” per confermare l’inserimento .
 
 ![Selezione della metrica da prezzare](assets/images/extract/media/image51.png)
 
 Per confermare la modifica al modello dopo aver inserito tutte i costi per ogni tipologia di componente disponibile cliccare il pulsante “Apply” in basso.
 
+Il modello di costo ha delle versioni: ogni versione vale dal giorno indicato nel campo “Valid from” fino all’inizio della successiva, così i costi di un giorno passato restano calcolati con i prezzi di quel giorno. La versione iniziale non ha data ed è valida da sempre. Il selettore “Price list version” in alto permette di spostarsi tra le versioni esistenti, il pulsante “New version” di crearne una a partire da una data, e “Delete version” di rimuoverla: i giorni che copriva torneranno a usare la versione precedente.
+
 ![Modello dei costi completo](assets/images/extract/media/image52.png)
+
+!!! info "Metriche disponibili"
+
+    L’elenco delle metriche proposte da “Add Rate” dipende dal tipo di provider e le relative descrizioni vengono mostrate nella lingua selezionata nel portale: cambiando lingua cambiano le descrizioni, non le metriche disponibili.
+
+    Il modello è identificato dalla coppia provider/sottosistema più la versione: due sottosistemi dello stesso provider hanno modelli indipendenti.
 
 ##### **Aggiornamento manuale dei costi**
 
 Viene data la possibilità all’ utente di effettuare un aggiornamento manuale dei costi in caso di necessità, questa operazione asincrona può essere richiesta singolarmente per sottosistema o globalmente su tutto il tenant, che viene propagato automaticamente su tutti i sottosistemi disponibili.
 
-Per richiedere l’aggiornamento di un singolo sottosistema cliccare il pulsante “tre punti” sulla riga del sottosistema e selezionare la voce “Refresh Cost”
+Per richiedere l’aggiornamento di un singolo sottosistema cliccare il pulsante “tre punti” sulla riga del sottosistema e selezionare la voce “Refresh Costs”
 
 ![Aggiornamento manuale dei costi](assets/images/extract/media/image53.png)
 
-All’interno della modale possiamo indicare per quanti giorni, a partire dalla data odierna, devono essere riscaricati e riconfermati i costi del sottosistema selezionato. Dopo la conferma possiamo andare nella sezione “Info dei cron-job” per confermare le operazioni.
+All’interno della modale si indica l’intervallo di date per il quale devono essere riscaricati e riconfermati i costi del sottosistema selezionato; l’intervallo proposto è l’ultimo mese. Le date di estrazione non sempre coincidono con quelle di fatturazione del provider, quindi l’intervallo va scelto con un margine. Dopo la conferma possiamo andare nella sezione “Info dei cron-job” per verificare le operazioni.
 
-Inoltre è possibile richiedere l’aggiornamento dei costi per tutto il tenant: cliccando prima sul pulsante “hamburger menu” disponibile in alto a sinistra e selezionando la voce “refresh cost”, l’attività sarà distribuita su tutti i sottosistemi disponibili nella pagina
+Inoltre è possibile richiedere l’aggiornamento dei costi per tutto il tenant: cliccando prima sul pulsante “hamburger menu” disponibile in alto a destra e selezionando la voce “Refresh Costs”, l’attività sarà distribuita su tutti i sottosistemi disponibili nella pagina
 
 ![Aggiornamento dei costi su tutto tenant](assets/images/extract/media/image54.png)
 
-Una volta selezionato un recupero costi è possibile indicare il numero dei giorni da recuperare e selezionando il box "Reset the cost" la SCMP effettuerà prima una pulizia dei dati (del relativo range selezionato) e successivamente effettua il refresh
+La modale è la stessa del refresh sul singolo sottosistema: si indica l’intervallo di date e si conferma.
 
 ![Configurazione del refresh costi](assets/images/extract/media/20250604001.png)
+
+!!! info "Stato della richiesta e limiti"
+
+    Ogni richiesta genera un’estrazione con un proprio stato: richiesta, in attesa di importazione, importazione in corso e infine completata, fallita o interrotta.
+
+    Le importazioni contemporanee sono limitate (due nella configurazione predefinita): richiedendo l’aggiornamento su molti sottosistemi, le importazioni vengono eseguite in coda e non tutte insieme.
+
+    Per i sottosistemi che utilizzano un modello di costo il menu propone la voce “Cost Model” al posto di “Refresh Costs”: i loro costi derivano dal modello e non vengono riscaricati dal provider.
+
+##### **Configurazione dell’agent**
+
+Per i sottosistemi gestiti tramite agent, nel menu “tre punti” della riga è disponibile la voce “Setup Agent”; la voce compare solo per i sottosistemi configurati in modalità agent e non inseriti in un gruppo di sottosistemi, quindi non è presente nella vista dei gruppi.
+
+![Setup agent](assets/images/extract/media/AD01.png)
+
+Alla prima apertura la pagina chiede di scegliere la versione dell’agent da installare, dalla quale viene generata la configurazione. Da qui è possibile scaricare la configurazione da applicare all’agent sulla macchina, applicarla al sottosistema oppure rimuoverla: prima di rimuoverla è necessario che l’agent sia già stato disinstallato dal sottosistema.
+
+Nella sezione dei parametri si impostano l’intervallo di aggiornamento dell’inventario e l’intervallo di raccolta delle metriche, entrambi espressi in secondi. Lo storico riporta le installazioni e gli aggiornamenti già eseguiti, con la versione di partenza e quella applicata, mentre il monitoraggio mostra la versione in uso, lo stato, l’ultimo aggiornamento e l’ultimo contatto dell’agent.
+
+![Configurazione del agent](assets/images/extract/media/AD02.png)
+
+!!! info "Vincoli della configurazione"
+
+    - La versione scelta deve essere tra quelle supportate per il tipo di sottosistema e i due intervalli devono essere valori maggiori di zero: con un intervallo nullo o negativo la configurazione viene rifiutata.
+    - Il download del pacchetto è possibile solo dopo aver salvato la configurazione. Il pacchetto contiene le informazioni di connessione dell’agent, quindi va trattato come materiale riservato.
+    - Per ogni sottosistema esiste una sola installazione attiva. Finché l’installazione esiste non è possibile togliere la modalità agent al sottosistema: va prima disinstallato l’agent e rimossa l’installazione.
 
 ##### Processo di recupero e calcolo dei costi
 
@@ -153,13 +178,13 @@ Una volta selezionato un recupero costi è possibile indicare il numero dei gior
 Il processo di recupero dei costi viene effettuato dal modulo “Abstraction Layer”, questo modulo è composto da:
 
 - Un sotto-modulo di ABS chiamato “layer” per ogni tipologia di provider (ad esempio “CMP-ABS-VMWare-layer”)
-- ABS Gateway: è il sotto-modulo che si occupa di gestire la comunicazione e l’omologazione delle informazioni recuperate dai vari Layer dei diversi provider e le rende disponibili per gli altri moduli del sistema SCMP.
+- ABS Gateway: è il sotto-modulo che si occupa di gestire la comunicazione e l’omologazione delle informazioni recuperate dai vari Layer dei diversi provider e le rende disponibili per gli altri moduli del sistema Movincloud.
 
 Il processo di recupero dei costi viene effettuato da un cron-job, che viene lanciato una volta per provider, automaticamente durante le ore notturne.
 
-Per i provider di tipo ON-Premise vengono generati automaticamente dalla SCMP dei valori di usage basandosi sulla quantità risorse disponibili in inventario utilizzando gli stessi moduli “ABS”. Successivamente, come per gli alti provider, i valori di usage verranno utilizzati per calcolare i costi tramite il modello di costo descritto nella sezione Administration.
+Per i provider di tipo ON-Premise vengono generati automaticamente dalla Movincloud dei valori di usage basandosi sulla quantità risorse disponibili in inventario utilizzando gli stessi moduli “ABS”. Successivamente, come per gli altri provider, i valori di usage verranno utilizzati per calcolare i costi tramite il modello di costo descritto nella sezione Administration.
 
-In caso di fallimento il processo viene schedulato automaticamente fino al raggiungimento di 3 tentativi. Nel caso in cui il sistema non dovesse riuscire a risolvere in maniera automatica è necessario l’intervento manuale. Inoltre, è possibile richiede un aggiornamento dei costi manuale utilizzando i pulsanti disponibili nella sezione Administration.
+In caso di fallimento il processo viene schedulato automaticamente fino al raggiungimento di 3 tentativi. Nel caso in cui il sistema non dovesse riuscire a risolvere in maniera automatica è necessario l’intervento manuale. Inoltre, è possibile richiedere un aggiornamento dei costi manuale utilizzando i pulsanti disponibili nella sezione Administration.
 
 In basso i dettagli specifici per tipologia di sottosistema
 
@@ -167,70 +192,71 @@ In basso i dettagli specifici per tipologia di sottosistema
 
 **Modalità di recupero:**
 
-- **Modello "standard"**: Il modulo ABS richiede tramite le REST API messe a disposizione da Azure i costi per gli ultimi 2 giorni che vengono salvati all' interno del database SCMP.
-- **Modello "Storage Account"**:Il modulo ABS recupera un file che contiene le estrazioni dei costi effettuate suddivise per sottosistema,he vengono salvati all' interno del database SCMP.
-- **Modello "Billing storage**: il modulo ABS recupera un file che contiene le estrazioni di tutte le sottoscrizioni disponibili nel "billing account", i risultati vengono divisi per sottosistema e salvati sul database
+- **Modello "standard"**: Il modulo ABS richiede tramite le REST API messe a disposizione da Azure i costi per gli ultimi 2 giorni che vengono salvati all'interno del database Movincloud.
+- **Modello "Storage Account"**: Il modulo ABS recupera un file che contiene le estrazioni dei costi effettuate suddivise per sottosistema, che vengono salvate all'interno del database Movincloud.
+- **Modello "Billing storage"**: il modulo ABS recupera un file che contiene le estrazioni di tutte le sottoscrizioni disponibili nel "billing account", i risultati vengono divisi per sottosistema e salvati sul database
 
 **Calcolo dei costi per singola risorsa:**
 
 1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati.
-2. Il modulo costi verifica la configurazione del sottosistema per individuare la "tipologia di aggregazione", questo parametro indica quale catalogo utilizzare ([RISORSE](Catalog.md#risorse-e-relazioni-tra-risorse).
- o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) cosi da calcolarne correttamente il prezzo
-3. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo SCMP](Catalog.md#gestione-elementi-di-catalogo-scmp), se presente il sistema moltiplica lo usage per il costo di catalogo
-4. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la SCMP applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-azure)
+2. Il modulo costi verifica la configurazione del sottosistema per individuare la "tipologia di aggregazione", questo parametro indica quale catalogo utilizzare ([RISORSE](Catalog.md#risorse-e-relazioni-tra-risorse)
+ o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) così da calcolarne correttamente il prezzo
+3. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo Movincloud](Catalog.md#gestione-elementi-di-catalogo-Movincloud), se presente il sistema moltiplica lo usage per il costo di catalogo
+4. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la Movincloud applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-azure)
 
 ###### Recupero e calcolo costi cliente per il provider *AWS*
 
-- **Modello "standard"**: Il modulo ABS interroga le API di AWS Cost Explorer per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database SCMP.
-- **Modello "ARN ROLE"**: Il modulo ABS assume un ruolo IAM specifico ([ARN ROLE](Administration.md#parametri-amazon-web-services)) per accedere ai dati di billing di AWS. I costi vengono estratti e suddivisi per sottosistema, quindi salvati nel database SCMP.
+- **Modello "standard"**: Il modulo ABS interroga le API di AWS Cost Explorer per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database Movincloud.
+- **Modello "ARN ROLE"**: Il modulo ABS assume un ruolo IAM specifico ([ARN ROLE](Administration.md#parametri-amazon-web-services)) per accedere ai dati di billing di AWS. I costi vengono estratti e suddivisi per sottosistema, quindi salvati nel database Movincloud.
 
 **Calcolo dei costi per singola risorsa:**
 
 1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati.
 2. Il modulo costi verifica la configurazione del sottosistema per individuare la "tipologia di aggregazione", questo parametro indica quale catalogo utilizzare ([RISORSE](Catalog.md#risorse-e-relazioni-tra-risorse)
- o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) cosi da calcolarne correttamente il prezzo
-3. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo SCMP](Catalog.md#gestione-elementi-di-catalogo-scmp), se presente il sistema moltiplica lo usage per il costo di catalogo.
-4. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la SCMP applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-amazon-web-services)
+ o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) così da calcolarne correttamente il prezzo
+3. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo Movincloud](Catalog.md#gestione-elementi-di-catalogo-Movincloud), se presente il sistema moltiplica lo usage per il costo di catalogo.
+4. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la Movincloud applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-amazon-web-services)
 
 ###### Recupero e calcolo costi cliente per il provider *Google*
 
-- **Modello "standard"**: Il modulo ABS interroga le API di Google Cloud Billing per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database SCMP.
-- **Modello "Dataset Export"**: Il modulo ABS accede ai dati di billing esportati da **BigQuery**. I costi vengono estratti, suddivisi per sottosistema e salvati nel database SCMP.
+- **Modello "standard"**: Il modulo ABS interroga le API di Google Cloud Billing per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database Movincloud.
+- **Modello "Dataset Export"**: Il modulo ABS accede ai dati di billing esportati da **BigQuery**. I costi vengono estratti, suddivisi per sottosistema e salvati nel database Movincloud.
 
 **Calcolo dei costi per singola risorsa:**
 
 1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati.
 2. Il modulo costi verifica la configurazione del sottosistema per individuare la "tipologia di aggregazione", questo parametro indica quale catalogo utilizzare ([RISORSE](Catalog.md#risorse-e-relazioni-tra-risorse)
- o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) cosi da calcolarne correttamente il prezzo
-3. Se il campo "Cost from USD" è stato selezionato il sistema utilizzerà per il calcolo il prezzo in USD(restituito dal provider), al quale viene applicata una percentuale di sconto/ricarico definita nella sezione administration, altrimenti viene utilizzato il prezzo gia convertito in EUR.
-4. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo SCMP](Catalog.md#gestione-elementi-di-catalogo-scmp), se presente il sistema moltiplica lo usage per il costo di catalogo.
-5. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la SCMP applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-google-cloud)
+ o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) così da calcolarne correttamente il prezzo
+3. Se il campo "Cost from USD currency" è stato selezionato il sistema utilizzerà per il calcolo il prezzo in USD (restituito dal provider), al quale viene applicata una percentuale di sconto/ricarico definita nella sezione administration, altrimenti viene utilizzato il prezzo già convertito in EUR.
+4. Il modulo costi verifica se l'identificativo della risorsa (UUID) è presente nel [catalogo Movincloud](Catalog.md#gestione-elementi-di-catalogo-Movincloud), se presente il sistema moltiplica lo usage per il costo di catalogo.
+5. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la Movincloud applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-google-cloud)
 
-###### Recupero e calcolo costi cliente per i provider *Oracle, OracleEXAcc*
+###### Recupero e calcolo costi cliente per i provider *Oracle, OracleExAcc, OracleOCI*
 
-- **Modello "standard"**: Il modulo ABS interroga le API ORACLE per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database SCMP.
+- **Modello "standard"**: Il modulo ABS interroga le API ORACLE per ottenere i costi degli ultimi 2 giorni, salvando i dati all'interno del database Movincloud.
 
 **Calcolo dei costi per singola risorsa:**
 
 1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati.
 2. Il modulo costi verifica la configurazione del sottosistema per individuare la "tipologia di aggregazione", questo parametro indica quale catalogo utilizzare ([RISORSE](Catalog.md#risorse-e-relazioni-tra-risorse)
- o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) cosi da calcolarne correttamente il prezzo
-3. Se il campo "Cost from USD" è stato selezionato il sistema utilizzerà per il calcolo il prezzo in USD(restituito dal provider), al quale viene applicata una percentuale di sconto/ricarico definita nella sezione administration, altrimenti viene utilizzato il prezzo gia convertito in EUR.
-4. Il modulo costi verifica se l'identificativo della risorsa(UUID) è presente nel [catalogo SCMP](Catalog.md#gestione-elementi-di-catalogo-scmp), se presente il sistema moltiplica lo usage per il costo di catalogo.
-5. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la SCMP applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-oracle)
+ o [SKU](Catalog.md#risorse-e-relazioni-tra-sku)) così da calcolarne correttamente il prezzo
+3. Il modulo costi verifica se l'identificativo della risorsa (UUID) è presente nel [catalogo Movincloud](Catalog.md#gestione-elementi-di-catalogo-Movincloud), se presente il sistema moltiplica lo usage per il costo di catalogo.
+4. Se la risorsa non è presente a catalogo (quindi non rientra nello step precedente) la Movincloud applicherà la percentuale di sconto/ricarico configurata [nel sottosistema](Administration.md#parametri-oracle)
 
-###### Recupero e calcolo costi cliente per i provider *Kubernetes, OpenShift, vcloudDirector , VMWare, Red Hat Edge*
+I tipi "OracleExAcc" e "OracleOCI" usano le stesse credenziali OCI del tipo "Oracle", ma non prevedono il parametro di aggregazione: per questi due tipi lo step 2 non si applica (vedi [Parametri OracleExAcc](#parametri-oracleexacc) e [Parametri OracleOCI](#parametri-oracleoci)).
 
-- *Modello "standard"*: Il  modulo ABS genera dei dati di Usage su base di 24 ore per tutte le risorse disponibili nell' inventario, poiché i provider sono On-premise e le risorse sono tutte allocate al cliente.
+###### Recupero e calcolo costi cliente per i provider *Kubernetes, OpenShift, VCloud Director, VMWare, RedHat Edge, Proxmox*
+
+- *Modello "standard"*: Il modulo ABS genera dei dati di Usage su base di 24 ore per tutte le risorse disponibili nell'inventario, poiché i provider sono On-premise e le risorse sono tutte allocate al cliente.
 
 **Calcolo dei costi per singola risorsa:**
 
-1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati .
-2. la SCMP applicherà la percentuale di sconto/ricarico configurata [nel modello di costo](Administration.md#modello-di-costo-per-i-provider-on-premise)
+1. Il modulo ABS invia al modulo costi le informazioni di costo e le info sulla risorsa che li ha generati.
+2. la Movincloud applicherà la percentuale di sconto/ricarico configurata [nel modello di costo](Administration.md#modello-di-costo-per-i-provider-on-premise)
 
 #### Creazione nuovo sottosistema
 
-Per inserire un nuovo sottosistema all’ interno del portale bisogna cliccare sul “menu” disponibile in alto a destra e selezionare “+ Aggiungi nuovo cloud provider”
+Per inserire un nuovo sottosistema all’ interno del portale bisogna cliccare sul “menu” disponibile in alto a destra e selezionare “Add Cloud Provider/Subsystem Group”
 
 ![Aggiunta di un nuovo Cloud Provider](assets/images/extract/media/image56.png)
 
@@ -252,17 +278,26 @@ Tutti i provider richiedono un’autenticazione, che può variare in base al sis
 
 Queste informazioni sensibili, come password o certificati, vengono salvati in maniera sicura su un elemento infrastrutturale che si occupa della sicurezza dei dati <https://www.vaultproject.io/>.
 
+!!! info "Come vengono conservate le credenziali"
+
+    Le credenziali dei sottosistemi non sono salvate con la configurazione, ma in un documento dedicato del sistema di gestione dei segreti; la configurazione del sottosistema conserva soltanto il riferimento. Ogni credenziale è indicizzata dall’identificativo del sottosistema, così i segreti dei diversi sottosistemi e dei diversi tenant restano separati.
+
+    Per i tenant per i quali è attiva la gestione con chiave propria (BYOK), le credenziali vengono cifrate con la chiave del tenant e conservate in un documento distinto. Due aspetti utili da conoscere:
+
+    - l’attivazione della chiave propria riguarda le credenziali scritte da quel momento in poi: quelle già salvate restano dove si trovavano finché il sottosistema non viene modificato e salvato di nuovo;
+    - la rimozione del tenant comporta la cancellazione della sua chiave e dei relativi segreti.
+
 ##### Verifica della connessione e salvataggio, condiviso tra i provider
 
 Per tutti i sottosistemi sono disponibili in basso nella pagina 3 pulsanti
 
-Il tasto “Chiudi” che permette di annullare l’inserimento di un nuovo sottosistema.
+Il tasto “Close” che permette di annullare l’inserimento di un nuovo sottosistema.
 
-Il tasto “Test Connection” serve ad effettuare un test di connessione utilizzando i parametri inseriti, in caso di errori il sistema ritorna un messaggio di errore che indica “Error: Unauthorized system” e il pulsante diventa di colore rosso, in caso contrario il pulsante diventerà verde e sarà possibile salvare il sottosistema utilizzando il tasto “Salva”.
+Il tasto “Test Connection” serve ad effettuare un test di connessione utilizzando i parametri inseriti, in caso di errori il sistema ritorna un messaggio di errore che indica “Error: Unauthorized system” e il pulsante diventa di colore rosso, in caso contrario il pulsante diventerà verde e sarà possibile salvare il sottosistema utilizzando il tasto “Save”.
 
 ![Pulsanti di connessione](assets/images/extract/media/image58.png)
 
-Al salvataggio, la SCMP comunicherà al modulo che gestisce quella tipologia di provider, di caricare all’interno del nostro bus (Kafka) tutti gli item relativi all’inventario, metriche, costi ed elementi di security.
+Al salvataggio, la Movincloud comunicherà al modulo che gestisce quella tipologia di provider, di caricare all’interno del nostro bus (Kafka) tutti gli item relativi all’inventario, metriche, costi ed elementi di security.
 
 Lo stesso modulo, si occuperà successivamente di schedulare dei job per l’aggiornamento periodico di tutti gli asset presenti.
 
@@ -301,10 +336,14 @@ Vengono indicati con \* i parametri obbligatori
 | Rate Code Aggregation (solo se useAggregation è false) | Boolean | Indica se l’aggregazione degli sku avviene per sku ID o per rate code. | true |
 | catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione CMP | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 [Link a Compute Family](#compute-family)
 [Link a Pool Confidential Services](#pool-confidential-services)
+
+!!! info "Nota sul campo dayCost"
+
+    Il valore indicato in `dayCost` deve essere maggiore di zero: se viene lasciato vuoto, oppure impostato a zero o a un valore negativo, il primo recupero considera gli ultimi 2 giorni. Il valore massimo accettato è 365 giorni.
 
 !!! info "Configurazioni sul provider"
     1. Configurazione S3
@@ -443,22 +482,22 @@ Vengono indicati con \* i parametri obbligatori
 | clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
 | clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
 | tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
-| subscriptionId \* | string | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud. La sottoscrizione è un contratto per l'utilizzo dei servizi Azure. | 884147733-ff13-4783-a765-834183773083 |
+| subscriptionId \* | select | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud, da scegliere tra quelle disponibili per il client indicato | 884147733-ff13-4783-a765-834183773083 |
 | usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
 | Storage account ID\*\* | String | Inserire il percorso dove vengono effettuate le esportazioni dei costi | /subscriptions/{{sottoscrizione}}/resourceGroups/{{resourcegroup}}/providers/Microsoft.Storage/storageAccounts/{{storage account}} |
 | Cost from Billing storage\*\* | boolean | Selezionare questa casella per recuperare i costi in formato "billing Account" | true |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 !!! warning "Variabili per il calcolo dei costi"
 
-    Le variabili indicate con \*\* sono esclusive, quindi è possibile selezionarne solo una alla volta. Ogni variabile attiva un sistema diverso per il calcolo dei costi e, se ne vengono impostate più di una, verrà impedito il salvataggio del sottosistema.
+    Le variabili indicate con \*\* sono esclusive: ognuna attiva un sistema diverso per il calcolo dei costi, quindi se ne può utilizzare una sola. Attivando “Cost from Billing storage” il campo “Storage account ID” viene nascosto e svuotato, per cui non è possibile impostarli entrambi.
     Nello specifico possiamo:
 
     - Utilizzare il campo "Storage account ID" per recuperare i costi tramite le estrazioni automatiche effettuate singolarmente per sottosistema (solo se lo storage appartiene allo stesso tenant)
     - Utilizzare il campo "Cost from Billing storage" per recuperare i costi a livello di billing account, quindi utilizzando un solo file per tutte le sottoscrizioni disponibili (Sono necessari i permessi di Contributor e Blob Contributor )
-    - Lasciando vuoto il campo "Cost from Billing storage" e il campo "Cost from billing storage" la SCMP recupererà i costi utilizzando le API Azure predisposte per i costi giornalieri.
+    - Lasciando vuoti il campo "Storage account ID" e il campo "Cost from Billing storage" la Movincloud recupererà i costi utilizzando le API Azure predisposte per i costi giornalieri.
 
     Questa distinzione è necessaria per evitare che le API Azure rispondano con un errore 429 legato al grande numero di richieste effettuate, inoltre per utilizzare i metodi descritti precedentemente è necessario che il sistema Azure sia configurato correttamente e le utenze inserite abbiano tutti i permessi necessari
 
@@ -477,22 +516,29 @@ Funzionalità abilitate:
 
 I parametri specifici del sottosistema AzureStack da inserire sono esposti nella tabella:
 
-![Maschera di configurazione AzureStack](assets/images/extract/media/image61.png)
-
 Vengono indicati con \* i parametri obbligatori
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
-| clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
-| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
-| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
-| subscriptionId \* | string | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud. La sottoscrizione è un contratto per l'utilizzo dei servizi Azure. | 884147733-ff13-4783-a765-834183773083 |
-| usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| clientId \* | string | L'ID univoco del client che si connette al sottosistema. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
+| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
+| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema | 884147733-ff13-4783-a765-834183773083 |
+| url \* | string | L'url del manager di AzureStack | <https://portal.azurestack.local> |
+| armEndpoint \* | string | L'indirizzo ARM al quale vengono inviate le richieste | <https://management.azurestack.local> |
+| subscriptionId \* | select | L'ID della sottoscrizione utilizzata per accedere al sottosistema, da scegliere tra quelle disponibili per il client indicato | 884147733-ff13-4783-a765-834183773083 |
+| costClientId \* | string | L'ID del client utilizzato per il recupero dei costi | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
+| costClientSecret \* | password | La chiave segreta del client utilizzato per il recupero dei costi | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
+| costTenantId \* | string | L'ID del tenant utilizzato per il recupero dei costi | 884147733-ff13-4783-a765-834183773083 |
+| costSubscriptionId \* | select | L'ID della sottoscrizione dalla quale vengono recuperati i costi | 884147733-ff13-4783-a765-834183773083 |
+| location \* | select | La regione del sottosistema, da scegliere tra quelle disponibili | Roma |
+| totalCPU \* | int | Il numero totale di CPU virtuali del sottosistema | 128 |
+| totalRAM \* | int | La RAM totale del sottosistema, in MB | 262144 |
+| totalStorage \* | int | Lo spazio disco totale del sottosistema, in GB | 4096 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
-Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la SCMP possa effettuare dei calcoli preliminari in molteplici scenari.
+Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la Movincloud possa effettuare dei calcoli preliminari in molteplici scenari.
 
 Per esempio, durante il provisioning, in modo tale da non superare la capacità massima consentita del provider.
 
@@ -511,22 +557,26 @@ Funzionalità abilitate:
 
 I parametri specifici del sottosistema AzureStack HCI da inserire sono esposti nella tabella:
 
-![Maschera di configurazione AzureStack HCI](assets/images/extract/media/image62.png)
-
 Vengono indicati con \* i parametri obbligatori
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
-| clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
-| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
-| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
-| subscriptionId \* | string | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud. La sottoscrizione è un contratto per l'utilizzo dei servizi Azure. | 884147733-ff13-4783-a765-834183773083 |
-| usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| username \* | string | L'username della macchina bridge | administrator |
+| password \* | password | La password della macchina bridge | … |
+| bridgeIp \* | string | L'indirizzo IP della macchina bridge | 10.0.0.15 |
+| clientId \* | string | L'ID univoco del client che si connette al sottosistema. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
+| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
+| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema | 884147733-ff13-4783-a765-834183773083 |
+| subscriptionId \* | select | L'ID della sottoscrizione utilizzata per accedere al sottosistema, da scegliere tra quelle disponibili per il client indicato | 884147733-ff13-4783-a765-834183773083 |
+| location \* | select | La regione del sottosistema, da scegliere tra quelle disponibili | Roma |
+| totalCPU \* | int | Il numero totale di CPU virtuali del sottosistema | 128 |
+| totalRAM \* | int | La RAM totale del sottosistema, in MB | 262144 |
+| totalStorage \* | int | Lo spazio disco totale del sottosistema, in GB | 4096 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
-Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la SCMP possa effettuare dei calcoli preliminari in molteplici scenari.
+Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la Movincloud possa effettuare dei calcoli preliminari in molteplici scenari.
 
 Per esempio, durante il provisioning, in modo tale da non superare la capacità massima consentita del provider.
 
@@ -543,22 +593,24 @@ Funzionalità abilitate:
 
 I parametri specifici del sottosistema AzureStack Hybrid cloud da inserire sono esposti nella tabella:
 
-![Maschera di configurazione AzureStack Hybrid cloud](assets/images/extract/media/image63.png)
-
 Vengono indicati con \* i parametri obbligatori
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
-| clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
-| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
-| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
-| subscriptionId \* | string | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud. La sottoscrizione è un contratto per l'utilizzo dei servizi Azure. | 884147733-ff13-4783-a765-834183773083 |
-| usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| username \* | string | L'username della macchina bridge | administrator |
+| password \* | password | La password della macchina bridge | … |
+| bridgeIp \* | string | L'indirizzo IP della macchina bridge | 10.0.0.15 |
+| needBridge | boolean | Da attivare se la macchina bridge non si trova all'interno del cluster | false |
+| clusterName | string | Il nome del cluster sul quale stabilire la sessione PowerShell, necessario se la macchina bridge non è nel cluster | cluster01 |
+| ncUri | string | L'URI del controllore di rete | <https://nc.dominio.local> |
+| totalCPU \* | int | Il numero totale di CPU virtuali del sottosistema | 128 |
+| totalRAM \* | int | La RAM totale del sottosistema, in MB | 262144 |
+| totalStorage \* | int | Lo spazio disco totale del sottosistema, in GB | 4096 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
-Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la SCMP possa effettuare dei calcoli preliminari in molteplici scenari.
+Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la Movincloud possa effettuare dei calcoli preliminari in molteplici scenari.
 
 Per esempio, durante il provisioning, in modo tale da non superare la capacità massima consentita del provider.
 
@@ -575,7 +627,7 @@ Funzionalità abilitate:
 - Provisioning di servizi
 - Provisioning di blueprint complesse
 
-I parametri specifici del sottosistema Google Cloud da inserire sono esposti nella tabella.
+I parametri specifici del sottosistema RedHat Edge da inserire sono esposti nella tabella.
 
 ![Maschera di configurazione Edge](assets/images/extract/media/image64.png)
 
@@ -583,15 +635,15 @@ Vengono indicati con \* i parametri obbligatori
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
-| client_id \* | string |  | 104822473261100667392 |
+| clientId \* | string | L'id del client generato dal service account sul portale del provider | 104822473261100667392 |
 | clientSecret \* | string | Secret del cliente utilizzato per la connessione | 82hg7ds1h0sds7392 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 10 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 10 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 !!! info "Configurazione lato PROVIDER"
 
-    Per poter inserire il sistema nella SCMP sono necessarie alcune configurazioni da effettuare sul portale del provider.
+    Per poter inserire il sistema nella Movincloud sono necessarie alcune configurazioni da effettuare sul portale del provider.
 
     Nello specifico :
 
@@ -642,14 +694,14 @@ Vengono indicati con \* i parametri obbligatori (disponibili in basso sotto la s
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
 | serviceAccount \* | object | File di connessione generato dalla console Google | service_account.json |
-| discoveryProjectId \* | string | Identificativo del progetto di cui si effettuerà il discovery | Theproject-547280 |
+| discoveryProjectId \* | select | Identificativo del progetto di cui si effettuerà il discovery, da scegliere tra quelli del service account | Theproject-547280 |
 | costExportProjectId | string | Dataset id del service account di esportazione costi se il dataset è differente dal ProjectID | test-customer.test_customer.gcp_billing_export_resource_v1_01527DF_51B683_EB2A9 |
 | usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| Cost from USD Currency | boolean | Indica se il costo finale è calcolato dal prezzo in USD o EUR | true |
-| providerPriceDiscount \*\* (solo se costFromUSDCurrency è true) | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi in USD del provider per tutte le risorse | 30 |
-| catalogPriceDiscount \*\* | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | -5 |
+| Cost from USD currency | boolean | Indica se il costo finale è calcolato dal prezzo in USD o EUR | true |
+| providerPriceDiscount \*\* (solo se costInUSD è true) | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi in USD del provider per tutte le risorse | 30 |
+| catalogPriceDiscount \*\* | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | -5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 [Link a Compute Family](#compute-family)
 [Link a Pool Confidential Services](#pool-confidential-services)
@@ -657,14 +709,11 @@ Vengono indicati con \* i parametri obbligatori (disponibili in basso sotto la s
 
 !!! warning "Variabili per il calcolo dei costi"
 
-    Le variabili indicate con \*\* Vengono utilizzate in maniera differente, per il calcolo del costo "cliente" a seconda della presenza del campo "Cost from USD Currency".
+    Le variabili indicate con \*\* Vengono utilizzate in maniera differente, per il calcolo del costo "cliente" a seconda della presenza del campo "Cost from USD currency".
     Nello specifico :
 
     - Se il campo è disattivato il valore inserito in "catalogPriceDiscount"v viene utilizzato come percentuale aggiunta al prezzo recuperato dal provider(o scontata se il valore è negativo) come per gli altri provider
     - Se il campo è attivato il valore inserito in "catalogPriceDiscount" e il valore di "providerPriceDiscount" viene utilizzato come coefficiente moltiplicato per il costo in USD recuperato dal provider
-
-
-    Questa distinzione è necessaria per evitare che le API Azure rispondano con un errore 429 legato al grande numero di richieste effettuate, inoltre per utilizzare i metodi descritti precedentemente è necessario che il sistema Azure sia configurato correttamente e le utenze inserite abbiano tutti i permessi necessari
 
 ![Caricamento del file di configurazione](assets/images/extract/media/image66.png)
 
@@ -676,7 +725,7 @@ Effettuando l’upload del file il form viene completato automaticamente con i p
 | project_id \* | string | Inserisci qui l'id univoco del progetto associato al service account | Theproject-367810 |
 | private_key_id \* | string | Inserisci qui l'id univoco della chiave privata del service account | 55cb5cf903ee93ea1e9c294a07e46e0af0633e6 |
 | private_key \* | password | Contiene la chiave privata del service account in formato PEM. È fondamentale per l'autenticazione del service account alle API di Google Cloud | -----BEGIN PRIVATE KEY-----MIIJQgIBADANB… |
-| client_e-mail \* | string | L'indirizzo e-mail univoco del service account. È utilizzato per identificare il service account quando si autentica alle API di Google Cloud | <user@dominio.com> |
+| client_email \* | string | L'indirizzo e-mail univoco del service account. È utilizzato per identificare il service account quando si autentica alle API di Google Cloud | <user@dominio.com> |
 | client_id \* | string | L'ID client del service account. È un identificatore univoco utilizzato per identificare il service account in Google Cloud | 104822473261100667392 |
 | auth_uri \* | string | L'URI utilizzato per l'autenticazione del service account alle API di Google Cloud | <https://accounts.google.com/o/oauth2/auth> |
 | token_uri \* | string | L'URI utilizzato per ottenere un token di accesso per il service account | <https://oauth2.googleapis.com/token> |
@@ -701,7 +750,7 @@ Effettuando l’upload del file il form viene completato automaticamente con i p
 
         Nella stessa pagina degli account di servizio, trova l'account appena creato e clicca sul suo nome.
         Vai alla sezione Permissions e nella tabella in basso, in corrispondenza del service account, nella colonna Inheritance clicca su Edit principal.
-        Nel menù a comparsa, seleziona i ruoli appropriati per l'account di servizio. Di seguito l'elenco minimale dei ruoli per la SCMP:
+        Nel menù a comparsa, seleziona i ruoli appropriati per l'account di servizio. Di seguito l'elenco minimale dei ruoli per la Movincloud:
             - App Engine Admin
             - BigQuery Data Transfer Service Agent
             - Cloud OS Config Service Agent
@@ -718,7 +767,7 @@ Effettuando l’upload del file il form viene completato automaticamente con i p
         Vai su APIs and services
         In alto cliccare su + Enable APIs and services
         Cerca nella barra di ricerca i servizi API da abilitare e clicca sul loro nome
-        Una volta dentro il servizio API, seleziona Enable per abilitarlo; di seguito i servizi API per la SCMP:
+        Una volta dentro il servizio API, seleziona Enable per abilitarlo; di seguito i servizi API per la Movincloud:
             - Cloud Monitoring API
             - Compute Engine API
             - Cloud Asset API
@@ -732,7 +781,7 @@ Effettuando l’upload del file il form viene completato automaticamente con i p
 
     5. Dataset dei costi
 
-        Se il dataset dei costi è situato in un service account diverso da quello da voler integrare, specificare nella casello di testo Cost Export Dataset ID (mel modulo di creazione sottosistema presente in administration della SCMP)la completa stringa di connessione al relativo dataset (es: projectId.datasetName.tableName)
+        Se il dataset dei costi è situato in un service account diverso da quello da voler integrare, specificare nella casello di testo Cost Export Dataset ID (mel modulo di creazione sottosistema presente in administration della Movincloud)la completa stringa di connessione al relativo dataset (es: projectId.datasetName.tableName)
 
 ##### Parametri Kubernetes
 
@@ -757,13 +806,16 @@ Vengono indicati con \* i parametri obbligatori
 |----|----|----|----|
 | Certificate authority data \* | string | Inserire i dati relativi al certificato utilizzato dall’ utenza utilizzata per la connessione | Sgeijesf90434n7u3h97ef |
 | Kubernetes API server URI \* | string | Inserire l’ URL del server al quale connettersi | <https://www.google.com/infos> |
-| User certificate Data \* | String | Inserire il certificato relativo all’ utenza utilizzata per la connessione | ---begin private key--- fnbsujffsfoije … |
-| User key Data \* | String | Inserire la key relativa all’ utenza utilizzata per la connessione | Sf8j9jts4ewht7h3wfwj908w |
-| User token \* | String | Token segreto relativo all’ utenza utilizzata per la connessione al provider | Sf8eufce9sfber4543jh8ddsfh89r43 |
+| Authentication method \* | string | Il metodo di autenticazione da utilizzare: token oppure certificato. I campi richiesti nel seguito dipendono dalla scelta | token |
+| User certificate Data \* | String | Solo per l’autenticazione a certificato. Inserire il certificato relativo all’ utenza utilizzata per la connessione | ---begin private key--- fnbsujffsfoije … |
+| User key Data \* | String | Solo per l’autenticazione a certificato. Inserire la key relativa all’ utenza utilizzata per la connessione | Sf8j9jts4ewht7h3wfwj908w |
+| User token \* | String | Solo per l’autenticazione a token. Token segreto relativo all’ utenza utilizzata per la connessione al provider | Sf8eufce9sfber4543jh8ddsfh89r43 |
 | User name \* | String | Inserire l’username utilizzato per l’autenticazione | administrator |
-| Label selector | string | Inserisci qui un selettore per filtrare le risorse recuperate dalla SCMP | Name=rossi |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | -10 |
+| Label selector | string | Inserisci qui un selettore per filtrare le risorse recuperate dalla Movincloud, nel formato chiave=valore | Name=rossi |
+| Discover all namespaces | boolean | Se attivo vengono recuperati tutti i namespace del cluster (richiede il permesso di elencarli); se spento vengono usati solo i namespace indicati | false |
+| Namespaces Selector (utilizzato solo se "Discover all namespaces" è spento) | chips | Inserire qui la lista dei namespace dai quali recuperare le risorse | demo,infos,production |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 !!! info "Configurazione sul provider"
 
@@ -823,10 +875,11 @@ Vengono indicati con \* i parametri obbligatori
 | Password \* | password | La password del client, utilizzata per autenticare il client con il sottosistema. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6KcXmbqfMGQLOEzfMt |
 | API server port \* | integer | La porta sulla quale sono in ascolto le API OpenShift | 8090 |
 | API url \* | string | L'url OpenShift sul quale effettuare le richieste | www.google.com |
+| Label selector | string | Inserisci qui un selettore per filtrare le risorse recuperate dalla Movincloud, nel formato chiave=valore | Name=rossi |
 | discover all Namespaces | boolean | Se l'utenza possiede permessi di amministratore su tutti i "progetti" di OpenShift verranno recuperati tutti i namespaces| false |
-| Namespace selector (visibile solo se attivo "discover all namespaces) | selection | Se l'utente utilizzato ha visibilità di un numero limitato di namespace è necessario inserire qui la lista dei namespaces abilitati | demo,infos,production |
+| Namespace selector (utilizzato solo se "discover all namespaces" è spento) | selection | Se l’utente utilizzato ha visibilità di un numero limitato di namespace è necessario inserire qui la lista dei namespaces abilitati | demo,infos,production |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 !!! warning "Autorizzazioni utente"
 
@@ -848,6 +901,25 @@ Vengono indicati con \* i parametri obbligatori
 
         Le utenze possono essere sia umane (nominali) che tecniche (impersonali).
 
+##### Parametri Proxmox
+
+Funzionalità abilitate:
+
+- Recupero elementi di inventario
+- Recupero dei costi delle risorse
+
+Il sottosistema Proxmox si collega indicando l’endpoint del server e le credenziali di accesso. Va indicata anche la capacità totale del sottosistema — CPU virtuali, RAM in GB e spazio disco in GB — perché Proxmox è un sistema on-premise e la capacità non può essere dedotta dal provider. Completano la maschera la porta dell’endpoint, la location e l’id dell’ordine di lavoro da associare al sottosistema.
+
+L’unico campo sempre obbligatorio è la modalità agent. Quando la modalità agent non è attiva diventano però obbligatori tutti gli altri dati di collegamento: endpoint, utenza e password, Token ID e Token Secret e le tre capacità totali.
+
+Tre spunte governano il comportamento del sottosistema:
+
+- La modalità agent indica che il sottosistema viene gestito tramite agent; solo in questo caso, sul menu “tre punti” della riga, compare la voce “Setup Agent” descritta sopra.
+- Una spunta indica di utilizzare le API di Proxmox VE.
+- La modalità console nasconde all’utente gran parte dei dettagli infrastrutturali.
+
+![Maschera di configurazione Proxmox](assets/images/extract/media/AD03.png)
+
 ##### **Parametri Oracle**
 
 Funzionalità abilitate:
@@ -867,14 +939,17 @@ Vengono indicati con \* i parametri obbligatori
 |----|----|----|----|
 | username \* | string | Il nome utente utilizzato per l'autenticazione con OCI. | ocid5.user.oc77.aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
 | fingerprint \* | string | è un valore univoco che identifica il dispositivo, utilizzato per l'autenticazione con OCI. | 6a:f4:6e:9a:73:95:27:d5:64:8d11:a3:f5:0e:fb:f4: |
-| tenantId \* | string | L'ID del tenant OCI a cui ci si vuole connettere | ocid5.tenancy.oc77...aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
-| region \* | string | La regione è ls posizione geografica specifica in cui si trovano le risorse OCI. | eu-dcc-rome-1 |
-| Realm | string | Il nome del contenitore logico che raggruppa le risorse OCI e i relativi costi. | personal-realm.it |
+| tenantId | string | L'ID del tenant OCI a cui ci si vuole connettere | ocid5.tenancy.oc77...aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
+| region \* | string | La regione è la posizione geografica specifica in cui si trovano le risorse OCI. | eu-dcc-rome-1 |
+| realm | string | Il nome del contenitore logico che raggruppa le risorse OCI e i relativi costi. | personal-realm.it |
 | keyFile \* | password | un file PEM che contiene la chiave pubblica e privata utilizzata per l'autenticazione. | " -----BEGIN PRIVATE KEY-----MIIJQgIBADANB…" |
-| usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | -10 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | -10 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+
+!!! info "Ocid Tenant"
+
+    Nella maschera l’“Ocid Tenant” (`tenantId`) non risulta marcato come obbligatorio, ma va comunque indicato: senza di esso la verifica della connessione non va a buon fine. Lo stesso vale per i tipi “OracleExAcc” e “OracleOCI”, che condividono la stessa maschera.
 
 !!! info "Configurazione sul provider"
 
@@ -930,13 +1005,13 @@ Vengono indicati con \* i parametri obbligatori
     Riassunto dei parametri e dove reperirli
 
     
-    Parametro	Dove trovarlo / come ottenerlo
-    Ocid Utente	Identity > Users > seleziona utente > OCID
-    Fingerprint	Identity > Users > API Keys > fingerprint
-    Ocid Tenant	Identity > Tenancy > OCID
-    Regione	In alto a destra della console (es. eu-frankfurt-1)
-    Realm	Generalmente oc1 (standard OCI realm)
-    Key File	Chiave privata .pem generata al momento dell’API Key
+    Parametro    Dove trovarlo / come ottenerlo
+    Ocid Utente    Identity > Users > seleziona utente > OCID
+    Fingerprint    Identity > Users > API Keys > fingerprint
+    Ocid Tenant    Identity > Tenancy > OCID
+    Regione    In alto a destra della console (es. eu-frankfurt-1)
+    Realm    Generalmente oc1 (standard OCI realm)
+    Key File    Chiave privata .pem generata al momento dell’API Key
 
 ##### Parametri OracleExAcc
 
@@ -947,7 +1022,7 @@ Funzionalità abilitate:
 - Recupero dei costi delle risorse
 - Recupero delle informazioni di sicurezza
 
-I parametri specifici del sottosistema OracleExAcc da inserire sono esposti nella tabella:
+I parametri specifici del sottosistema OracleExAcc sono gli stessi del tipo “Oracle” e sono esposti nella tabella:
 
 ![Maschera di configurazione OracleExAcc](assets/images/extract/media/image70.png)
 
@@ -957,12 +1032,31 @@ Vengono indicati con \* i parametri obbligatori
 |----|----|----|----|
 | username \* | string | Il nome utente utilizzato per l'autenticazione con OCI. | ocid5.user.oc77.aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
 | fingerprint \* | string | è un valore univoco che identifica il dispositivo, utilizzato per l'autenticazione con OCI. | 6a:f4:6e:9a:73:95:27:d5:64:8d11:a3:f5:0e:fb:f4: |
-| tenantId \* | string | L'ID del tenant OCI a cui ci si vuole connettere | ocid5.tenancy.oc77...aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
-| region \* | string | La regione è ls posizione geografica specifica in cui si trovano le risorse OCI. | eu-dcc-rome-1 |
-| Private key \* | password | un file PEM che contiene la chiave pubblica e privata utilizzata per l'autenticazione. | " -----BEGIN PRIVATE KEY-----MIIJQgIBADANB…" |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | -10 |
+| tenantId | string | L'ID del tenant OCI a cui ci si vuole connettere | ocid5.tenancy.oc77...aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
+| region \* | string | La regione è la posizione geografica specifica in cui si trovano le risorse OCI. | eu-dcc-rome-1 |
+| realm | string | Il nome del contenitore logico che raggruppa le risorse OCI e i relativi costi. | personal-realm.it |
+| keyFile \* | password | un file PEM che contiene la chiave pubblica e privata utilizzata per l'autenticazione. | " -----BEGIN PRIVATE KEY-----MIIJQgIBADANB…" |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | -10 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| dataFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+
+##### Parametri OracleOCI
+
+I parametri del sottosistema OracleOCI sono gli stessi del tipo “Oracle”: la maschera è identica, compreso il parametro “realm” e i campi marcati come obbligatori.
+
+Vengono indicati con \* i parametri obbligatori
+
+| **Nome** | **Tipo** | **Descrizione** | **Esempio** |
+|----|----|----|----|
+| username \* | string | Il nome utente utilizzato per l'autenticazione con OCI. | ocid5.user.oc77.aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
+| fingerprint \* | string | è un valore univoco che identifica il dispositivo, utilizzato per l'autenticazione con OCI. | 6a:f4:6e:9a:73:95:27:d5:64:8d11:a3:f5:0e:fb:f4: |
+| tenantId | string | L'ID del tenant OCI a cui ci si vuole connettere | ocid5.tenancy.oc77...aaabnbthaj6pnvsb2gqnaaaaait3mqzekefmlhwkige2wxna6hfaj3f6njma |
+| region \* | string | La regione è la posizione geografica specifica in cui si trovano le risorse OCI. | eu-dcc-rome-1 |
+| realm | string | Il nome del contenitore logico che raggruppa le risorse OCI e i relativi costi. | personal-realm.it |
+| keyFile \* | password | un file PEM che contiene la chiave pubblica e privata utilizzata per l'autenticazione. | " -----BEGIN PRIVATE KEY-----MIIJQgIBADANB…" |
+| catalogPriceDiscount | number | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | -10 |
+| odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
+| dayCost | integer | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema (massimo 365, 2 come valore predefinito) | 15 |
 
 ##### **Parametri VCloud**
 
@@ -986,10 +1080,12 @@ Vengono indicati con \* i parametri obbligatori
 | tenantId \* | string | L'ID del tenant del VCloudDirector è l'identificatore univoco del tenant a cui ci si vuole connettere. | org-zzg-435832 |
 | Use providerPermission | boolean | Da attivare se l'utenza ha tutte le autorizzazioni a livello provider , non attivandola non vengono recuperate tutte le informazioni ma delle sole organization abilitate | true |
 | token \* | password | Il token di autenticazione per il VCloudDirector è una stringa segreta che viene utilizzata per autenticare l'utente con il VCloudDirector | aesZo6LextKTQx92VoRpyzaesZo6LextKT |
-| Location | String | Inserire la regione di appartenenza delle risorse VCloudDirector | Eu west |
-| Location | string | inserire la posizione geografica del sistema | OnPremise |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| Location | string | Inserire la posizione geografica del sistema | OnPremise |
+| Total VCPU Capacity | int | Il numero totale di CPU virtuali del sottosistema | 128 |
+| Total RAM Capacity (MB) | int | La RAM totale del sottosistema, in MB | 262144 |
+| Total Storage Size Capacity (GB) | int | Lo spazio di storage totale del sottosistema, in GB | 4096 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 ##### **Parametri VMWare**
 
@@ -1012,34 +1108,40 @@ Vengono indicati con \* i parametri obbligatori
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
-| clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
-| clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
-| tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
-| subscriptionId \* | string | L'ID della sottoscrizione Azure utilizzata per accedere al sottosistema Azure Cloud. La sottoscrizione è un contratto per l'utilizzo dei servizi Azure. | 884147733-ff13-4783-a765-834183773083 |
-| usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| username \* | string | Il nome utente utilizzato per l’accesso al vCenter | administrator@vsphere.local |
+| password \* | password | La password utilizzata per l’accesso al vCenter | … |
+| url \* | string | L’url del vCenter a cui connettersi | <https://vcenter.dominio.local> |
+| Location | string | La posizione del sottosistema on-premise, da scegliere tra quelle disponibili | Roma |
+| Total VCPU Capacity \* | int | Il numero totale di CPU virtuali del sottosistema | 128 |
+| Total RAM Capacity (MB) \* | int | La RAM totale del sottosistema, in MB | 262144 |
+| Total Storage Size Capacity (GB) \* | int | Lo spazio di storage totale del sottosistema, in GB | 4096 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| datsFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| Tags | string | Le tag utilizzate per la multitenancy del sottosistema | ambiente=produzione |
 
-Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la SCMP possa effettuare dei calcoli preliminari in molteplici scenari.
+!!! info "Tags e versione del vCenter"
+
+    Il campo “Tags” è obbligatorio soltanto per i sottosistemi di versione 7.0.0, dove serve alla multitenancy; dalla versione 8.0.2 è facoltativo. Sul tenant di default il campo non viene proposto.
+
+Per i provider on Premise, in particolare, vengono richiesti dati sulla capacità della infrastruttura, in modo tale che la Movincloud possa effettuare dei calcoli preliminari in molteplici scenari.
 
 Per esempio, durante il provisioning, in modo tale da non superare la capacità massima consentita del provider.
 
-#### Folders
+#### Gruppi di sottosistemi
 
-##### Azure Folder
+##### Gruppo di sottosistemi Azure
 
-Per consentire alla SCMP di sfruttare tutte le potenzialità offerte dal provider “Azure” è stata inserita la possibilità di configurare delle “Folders”
+Per consentire alla Movincloud di sfruttare tutte le potenzialità offerte dal provider “Azure” è stata inserita la possibilità di configurare dei gruppi di sottosistemi
 
-Durante la creazione di un provider selezionando la tipologia “Azure”  possiamo notare la presenza di un campo esclusivo per il provider :
+Durante la creazione di un provider selezionando la tipologia “Azure” possiamo notare la presenza di un campo esclusivo per il provider :
 
-- Un box di conferma per indicare alla SCMP se il provider in inserimento è una “Folder”.
+- Un box di conferma per indicare alla Movincloud se il provider in inserimento è un gruppo di sottosistemi.
 
-![Opzione folder Azure](assets/images/extract/media/image73.png)
+![Opzione gruppo di sottosistemi Azure](assets/images/extract/media/image73.png)
 
 I parametri specifici del sottosistema Azure da inserire sono esposti nella tabella seguente:
 
-![Maschera di configurazione Azure Folder](assets/images/extract/media/image74.png)
+![Maschera di configurazione del gruppo di sottosistemi Azure](assets/images/extract/media/image74.png)
 
 Vengono indicati con \* i parametri obbligatori
 
@@ -1048,35 +1150,37 @@ Vengono indicati con \* i parametri obbligatori
 | clientId **\*** | string | L'ID univoco del client che si connette al sottosistema Azure Cloud. Questo ID viene utilizzato per identificare il client e per autorizzare l'accesso alle risorse del sottosistema. | 5a85c16c6ad-49db-a58e-e209-ee11f53d6c6b |
 | clientSecret \* | password | La chiave segreta del client, utilizzata per autenticare il client con il sottosistema Azure Cloud. La chiave segreta deve essere tenuta segreta e non deve essere condivisa con nessuno. | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
 | tenantId \* | string | L'ID del tenant Azure a cui appartiene il sottosistema Azure Cloud. Il tenant è un'entità organizzativa in Azure che rappresenta un'azienda o un'organizzazione. | 884147733-ff13-4783-a765-834183773083 |
+| Storage account ID | string | L'ID dello storage account da cui vengono letti i costi esportati | mystorageaccount |
+| Cost from Billing storage | boolean | Da attivare se i costi vengono letti dallo storage di billing | false |
 | usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | 5 |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | 5 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| datsFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
-##### Google Cloud Folders
+##### Gruppo di sottosistemi Google Cloud
 
-Per consentire alla SCMP di sfruttare tutte le potenzialità offerte dal provider “Google Cloud” è stata inserita la possibilità di configurare delle “Folders” e la possibilità di importare il file generato dalla console del provider così da semplificare l’inserimento dello stesso.
+Per consentire alla Movincloud di sfruttare tutte le potenzialità offerte dal provider “Google Cloud” è stata inserita la possibilità di configurare dei gruppi di sottosistemi e la possibilità di importare il file generato dalla console del provider così da semplificare l’inserimento dello stesso.
 
 Durante la creazione di un provider selezionando la tipologia “Google Cloud”  possiamo notare la presenza di 2 campi esclusivi per il provider:
 
-1. Un box di conferma per indicare alla SCMP se il provider in inserimento è una “Folder”.
+1. Un box di conferma per indicare alla Movincloud se il provider in inserimento è un gruppo di sottosistemi.
 2. Un box dove, cliccando all’ interno sarà possibile, tramite la finestra di selezione file di windows inserire il file di tipo “JSON” esportato direttamente dalla console Google.
 
 ![Parametri specifici di Google Cloud](assets/images/extract/media/image75.png)
 
-I parametri specifici della Google Folder da inserire sono esposti nella tabella:
+I parametri specifici del gruppo di sottosistemi Google da inserire sono esposti nella tabella:
 
 | **Nome** | **Tipo** | **Descrizione** | **Esempio** |
 |----|----|----|----|
 | serviceAccount | object | File di connessione generato dalla console Google | service_account.json |
-| costExportDatasetID | string | Inserire l’id del dataset da utilizzare per il recupero delle informazioni | Projectid.dataset.table |
+| costExportProjectId | string | Inserire l’id del dataset da utilizzare per il recupero delle informazioni | Projectid.dataset.table |
 | usageAggregation | boolean | Indica se l'aggregazione per "usage" è abilitata per la sottoscrizione. Quando questa spunta viene abilitata i costi del sottosistema verranno raggruppati per Tipologia risorsa | false |
-| Cost from USD Currency | Boolean | Indica se il costo finale è calcolato dal prezzo in USD o EUR | true |
-| providerPriceDiscount (solo se costFromUSDCurrency è true) | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi in USD del provider per tutte le risorse | 30 |
-| Cost cross project | Boolean | Indica se recuperare i costi di tutti i progetti dell’account di fatturazione o solamente del progetto corrente | true |
-| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione SCMP | -20 |
+| Cost from USD currency | Boolean | Indica se il costo finale è calcolato dal prezzo in USD o EUR | true |
+| providerPriceDiscount (solo se costInUSD è true) | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi in USD del provider per tutte le risorse | 30 |
+| generateByCMP | Boolean | Indica se recuperare i costi di tutti i progetti dell’account di fatturazione o solamente del progetto corrente | true |
+| catalogPriceDiscount | integer | Inserisci qui uno sconto/maggiorazione da applicare sui prezzi del catalogo per tutte le risorse che non hanno una relazione Movincloud | -20 |
 | odlID | string | Inserisci qui l'id dell'ordine di lavoro che verrà associato al sottosistema e verrà inserito come tag su tutte le risorse del sottosistema | ODL001 |
-| datsFirstCostRecover | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
+| dayCost | int | Inserire il numero di giorni precedenti alla data di creazione dei quali bisogna recuperare i costi al primo avvio del sottosistema | 15 |
 
 !!! warning "Abilitazioni obbligatorie"
 
@@ -1092,30 +1196,30 @@ I parametri specifici della Google Folder da inserire sono esposti nella tabella
 
 Il campo “ServiceAccount” può essere inserito automaticamente effettuando l’upload del file o manualmente inserendo i campi disponibili nel form.
 
-Dopo aver configurato un sistema di tipo “Folder” esso verrà visualizzato sia nella lista dei cloud provider, sia nella pagina delle folder.
+Dopo aver configurato un gruppo di sottosistemi esso verrà visualizzato sia nella lista dei cloud provider, sia nella pagina dei gruppi.
 
-![Visualizzazione delle folder](assets/images/extract/media/image76.png)
+![Visualizzazione dei gruppi di sottosistemi](assets/images/extract/media/image76.png)
 
-Dalla pagina di “Cloud System” del modulo di “Administration” cliccare in alto a destra il tab “Folders”  dove verrà visualizzata la lista delle folder configurate nel tenant.
+Dalla pagina di “Cloud System” del modulo di “Administration” portare il selettore “Show” su “Subsystem groups”, dove verrà visualizzata la lista dei gruppi configurati nel tenant.
 
-All’interno della pagina è possibile effettuare le stesse operazioni di visualizzazione modifica e eliminazione delle folder effettuate sulla pagina dei “Cloud Provider” .
+All’interno della pagina è possibile effettuare le stesse operazioni di visualizzazione modifica e eliminazione dei gruppi effettuate sulla pagina dei “Cloud Provider” .
 
-![Accesso a Folders](assets/images/extract/media/image77.png)
+![Accesso ai gruppi di sottosistemi](assets/images/extract/media/image77.png)
 
-Accedendo ad una “Folder” in modalità “View” scorrendo in basso nella pagina possiamo visualizzare la lista dei sottosistemi presenti nel provider e le relative informazioni sullo status:
+Accedendo ad un gruppo di sottosistemi in modalità “View” scorrendo in basso nella pagina possiamo visualizzare la lista dei sottosistemi presenti nel provider e le relative informazioni sullo status:
 
-- In verde possiamo notare un sottosistema configurato correttamente nel provider e che la SCMP provvede ad inserire automaticamente nel sistema e sarà visibile nella sezione “Cloud Providers” e in tutte le funzionalità della SCMP.
-- In rosso possiamo notare un sottosistema configurato in maniera errata che, dopo le opportune modifiche dalla console di “Google Cloud”, potrà essere accettato dalla SCMP.
+- In verde possiamo notare un sottosistema configurato correttamente nel provider e che la Movincloud provvede ad inserire automaticamente nel sistema e sarà visibile nella sezione “Cloud Providers” e in tutte le funzionalità della Movincloud.
+- In rosso possiamo notare un sottosistema configurato in maniera errata che, dopo le opportune modifiche dalla console di “Google Cloud”, potrà essere accettato dalla Movincloud.
 
-![Visualizzazione sottosistemi della Folder](assets/images/extract/media/image78.png)
+![Visualizzazione sottosistemi del gruppo](assets/images/extract/media/image78.png)
 
 ### SIEM
 
-L’utente può creare un provider di tipo SIEM, cliccando sul tab che raffigura uno scudo, posizionato nella barra in alto, d0opo aver effettuato l’accesso alla pagina “Cloud SIEMs”, in alto a destra, cliccare sull'hamburger menu e poi cliccare su “Attach a SIEM”
+L’utente può creare un provider di tipo SIEM selezionando la voce dedicata ai SIEM nel menu della funzionalità “Administration”. Dalla pagina “Cloud SIEMs”, in alto a destra, cliccare sull'hamburger menu e poi cliccare su “Attach a SIEM”
 
 ![Creazione di un cloud provider SIEM](assets/images/extract/media/image79.png)
 
-All’interno della pagina “Add SIEM” , compilare tutti i campi della sezione “General properties”. Dopo aver fatto questo, compilare tutti i campi della sezione “SIEM’s properties” seguendo la tabella:
+All’interno della pagina “Add SIEM” , compilare il nome e selezionare il tipo nella sezione “General properties”; l’unico tipo disponibile è “SENTINEL”. Dopo aver fatto questo, compilare tutti i campi della sezione “SIEM’s properties”, tutti obbligatori, seguendo la tabella:
 
 ![Compilazione del form per la creazione di un provider SIEM](assets/images/extract/media/image80.png)
 
@@ -1135,23 +1239,22 @@ Infine, in basso a destra, cliccare sul pulsante “Save”. Dopodiché, in bass
 
 #### Visualizzazione, modifica ed eliminazione
 
-Per visualizzare un SIEM, in corrispondenza di un suddetto, cliccare sul kebab menu e poi cliccare su “Show” . A questo punto, l’utente si ritrova all’interno della pagina “Show SIEM” in cui è possibile visualizzare ma non modificare i dati . Dopo aver visualizzato i dati, in basso a destra, cliccare sul pulsante “Close”.
+Per visualizzare un SIEM, in corrispondenza di un suddetto, cliccare sul menu “tre punti” e poi cliccare su “Show” . A questo punto, l’utente si ritrova all’interno della pagina “Show SIEM” in cui è possibile visualizzare ma non modificare i dati . Dopo aver visualizzato i dati, in basso a destra, cliccare sul pulsante “Close”.
 Fatto questo, l’utente si ritrova all’interno della lista dei SIEM.
 
 ![Accesso al SIEM in modalità visualizzazione](assets/images/extract/media/image81.png)
 
 ![SIEM in modalità visualizzazione](assets/images/extract/media/image82.png)
 
-Per modificare un SIEM, in corrispondenza di un suddetto, cliccare sul kebab menu e poi cliccare su “Edit” . A questo punto, ci si ritrova all’interno della pagina “Edit SIEM” in cui è possibile modificare i campi .
+Per modificare un SIEM, in corrispondenza di un suddetto, cliccare sul menu “tre punti” e poi cliccare su “Edit” . A questo punto, ci si ritrova all’interno della pagina “Edit SIEM” in cui è possibile modificare i campi .
 
 Dopo aver modificato i campi di interesse, in basso a destra, cliccare sul pulsante “Update”. Fatto ciò, in basso appare un popup di avvenuta modifica del SIEM e l’utente si ritrova all’interno della lista dei SIEM.
 
 ![Accesso al SIEM in modalità edit](assets/images/extract/media/image83.png)
 
-![](assets/images/extract/media/image84.png)
 ![SIEM in modalità edit](assets/images/extract/media/image85.png)
 
-Per eliminare un SIEM, in corrispondenza di un suddetto, cliccare sul kebab menu e poi cliccare su “Delete” . A questo punto appare una modale in cui è necessario cliccare sul pulsante “Remove” . Fatto questo, il SIEM non è più presente all’interno della lista.
+Per eliminare un SIEM, in corrispondenza di un suddetto, cliccare sul menu “tre punti” e poi cliccare su “Delete” . A questo punto appare una modale in cui è necessario cliccare sul pulsante “Remove” . Fatto questo, il SIEM non è più presente all’interno della lista.
 
 ![Opzione per eliminare un SIEM "Delete"](assets/images/extract/media/image86.png)
 
@@ -1159,14 +1262,18 @@ Per eliminare un SIEM, in corrispondenza di un suddetto, cliccare sul kebab menu
 
 ### Secrets Managers
 
-L’utente può creare un secret manager cliccando sul tab che raffigura un lucchetto, posizionato nella barra in alto, come mostrato in figura
+L’utente può creare un secret manager selezionando la voce dedicata ai Secrets Managers nel menu della funzionalità “Administration”.
 
-Dopo aver effettuato l’accesso alla pagina “Secret manager”, in alto a destra, cliccare sull'hamburger menu e poi cliccare su “Add a secret manager”
+Dalla pagina “Secrets Managers list”, in alto a destra, cliccare sull'hamburger menu e poi cliccare su “Add a Secrets Manager”
 ![Aggiunta di un nuovo Secret Manager](assets/images/extract/media/image88.png)
 
 Qui un esempio di form nel caso di aggiunta di un Secret manager dal provider di tipo Azure (selezionabile dal dropdown “Type” in alto nella pagina).
 
 Dopo aver inserito tutti i parametri richiesti, in basso, cliccare il tasto “Save” per concludere l’inserimento e l’utente viene reindirizzato alla lista dei “Secret manager” dove è possibile visualizzare il componente appena creato.
+
+!!! info "Cosa recupera la Movincloud dal secret manager"
+
+    La Movincloud raccoglie l’inventario degli elementi gestiti dal secret manager — segreti, chiavi, certificati e set di cifratura dei dischi — rendendoli consultabili nelle funzionalità di sicurezza. Vengono raccolti i metadati degli elementi, non i valori dei segreti.
 
 #### Azure key vault
 
@@ -1182,10 +1289,8 @@ Vengono indicati con \* i parametri obbligatori
 | clientSecret \* | password | Una chiave segreta utilizzata per autenticare l'applicazione con il Key Vault | np6Kc\_.xwsvhR8Q~rP05fCqYNXmbqfMGQLOEzfMt |
 | resourceGroup \* | string | Il gruppo di risorse Azure in cui è ospitato il Key Vault | resoruceGroupName |
 | subscriptionId \* | string | L'ID sottoscrizione Azure associata al Key Vault | 09f8985-9f89d0-4623-98982-5a510fd3d2 |
-| tenantId | string | L'ID tenant Azure associato al Key Vault | 09f8985-9f89d0-4623-98982-5a510fd3d2 |
-| privateUrl | string | URL privato di accesso al key Vault | <https://vault.azure.net/vault> |
-
-Tabella 25 – Campi specifici Azure key vault
+| tenantId \* | string | L'ID tenant Azure associato al Key Vault | 09f8985-9f89d0-4623-98982-5a510fd3d2 |
+| privateUrl \* | string | URL privato di accesso al key Vault | <https://vault.azure.net/vault> |
 
 #### Google Secret Manager
 
@@ -1208,7 +1313,7 @@ Vengono indicati con \* i parametri obbligatori
 | project_id \* | string | Inserisci qui l'id univoco del progetto associato al service account | Theproject-367810 |
 | private_key_id \* | string | Inserisci qui l'id univoco della chiave privata del service account | 55cb5cf903ee93ea1e9c294a07e46e0af0633e6 |
 | private_key \* | password | Contiene la chiave privata del service account in formato PEM. È fondamentale per l'autenticazione del service account alle API di Google Cloud | -----BEGIN PRIVATE KEY-----MIIJQgIBADANB… |
-| client_e-mail \* | string | L'indirizzo email univoco del service account. È utilizzato per identificare il service account quando si autentica alle API di Google Cloud | <user@dominio.com> |
+| client_email \* | string | L'indirizzo email univoco del service account. È utilizzato per identificare il service account quando si autentica alle API di Google Cloud | <user@dominio.com> |
 | client_id \* | string | L'ID client del service account. È un identificatore univoco utilizzato per identificare il service account in Google Cloud | 104822473261100667392 |
 | auth_uri \* | string | L'URI utilizzato per l'autenticazione del service account alle API di Google Cloud | <https://accounts.google.com/o/oauth2/auth> |
 | token_uri \* | string | L'URI utilizzato per ottenere un token di accesso per il service account | <https://oauth2.googleapis.com/token> |
@@ -1217,7 +1322,7 @@ Vengono indicati con \* i parametri obbligatori
 
 #### Visualizzazione, modifica ed eliminazione di un sistema
 
-È possibile visualizzare i dati di un Secret manager, all’interno della lista, cliccando sul kebab menu in corrispondenza di un manager, e successivamente su “Show” .
+È possibile visualizzare i dati di un Secret manager, all’interno della lista, cliccando sul menu “tre punti” in corrispondenza di un manager, e successivamente su “Show” .
 
 ![Accesso al manager in modalità visualizzazione](assets/images/extract/media/image91.png)
 
@@ -1229,13 +1334,13 @@ Per tornare alla pagina dei Secret manager, in basso a sinistra, cliccare sul pu
 
 A questo punto, l’utente si ritroverà all’interno della pagina dei Secret manager.
 
-Per modificare i dati di un Secret manager all’interno della lista, cliccare sul kebab menu in corrispondenza di un Cloud Provider, e cliccare su “Edit” .
+Per modificare i dati di un Secret manager all’interno della lista, cliccare sul menu “tre punti” in corrispondenza di un Cloud Provider, e cliccare su “Edit” .
 
 ![Accesso al manager in modalità edit](assets/images/extract/media/image93.png)
 
 Fatto ciò, l’utente si ritroverà all’interno della pagina del Cloud Provider in modalità edit in cui è possibile modificare i dati. Per tornare alla pagina dei Cloud Provider, in basso a sinistra, cliccare sul pulsante “Save”. A questo punto, l’utente si ritroverà all’interno della pagina dei Cloud Provider.
 
-Per eliminare un "Secret manager", all’interno della lista, cliccare sul kebab menu in corrispondenza di un Secret manager, e cliccare su “Delete” .
+Per eliminare un "Secret manager", all’interno della lista, cliccare sul menu “tre punti” in corrispondenza di un Secret manager, e cliccare su “Delete” .
 ![Avvio per l'eliminazione di un Secret manager](assets/images/extract/media/image94.png)
 
 Fatto ciò, apparirà una modale in cui è necessario cliccare sul pulsante “Remove”
@@ -1245,28 +1350,50 @@ A questo punto, il Secret manager non sarà più presente all’interno della li
 
 ### Backup
 
-Viene data la possibilità all’ utente di inserire all’ interno della SCMP una connessione con un CommVault per permettere successivamente il recupero e la visualizzazione delle informazioni relative ai backup e alle operazioni effettuate dal Vault.
+Viene data la possibilità all’ utente di inserire all’ interno della Movincloud una connessione con un sistema di backup per permettere successivamente il recupero e la visualizzazione delle informazioni relative ai backup e alle operazioni effettuate.
 
-Per accedere a questa funzionalità è necessario selezionare il tab “CommVault” disponibile in alto nella funzionalità “Administration” .
+Per accedere a questa funzionalità è necessario selezionare la voce dedicata ai sistemi di backup nel menu della funzionalità “Administration” .
 
-Verremo riportati alla pagina che contiene la lista di tutti i “CommVault” configurati e cliccando sul menù presente sulla destra sarà possibile aggiungere un nuovo CommVault
+Verremo riportati alla pagina “Backup Systems' list”, che contiene la lista di tutti i sistemi di backup configurati; cliccando sul menù presente sulla destra e selezionando “Add Backup System” sarà possibile aggiungerne uno nuovo
 
-![Accesso a CommVault](assets/images/extract/media/image96.png)
+![Accesso ai sistemi di backup](assets/images/extract/media/image96.png)
 
-In questa pagina , dopo aver inserito le credenziali di accesso (indirizzo ip, utenza e password) possiamo cliccare sul pulsante “Test connection” per confermare il corretto inserimento dei dati e successivamente confermare l’inserimento tramite il pulsante “Save”.
+In questa pagina si assegna un nome al sistema di backup e se ne sceglie il tipo. Per il tipo “CommVault” i parametri di connessione sono l’IP privato, il nome utente e la password; per il tipo “PSN CommVault” si aggiungono la porta, il database e il nome della tabella. Dopo averli inseriti possiamo cliccare sul pulsante “Test Connection” per confermare il corretto inserimento dei dati e successivamente confermare l’inserimento tramite il pulsante “Save”.
 
-![Creazione della connessione ad un CommVault](assets/images/extract/media/image97.png)
+![Creazione della connessione ad un sistema di backup](assets/images/extract/media/image97.png)
 
 ### Confidential computing
 
-Nella sezione di Confidential Computing viene data la possibilità all’ utente di inserire all’ interno della SCMP una connessione ad un servizio di “Remote Attestation” per il controllo e la visualizzazione delle informazioni relative allo stato di confidenzialità delle macchine gestite dal servizio
+Nella sezione di Confidential Computing viene data la possibilità all’ utente di inserire all’ interno della Movincloud una connessione ad un servizio di “Remote Attestation” per il controllo e la visualizzazione delle informazioni relative allo stato di confidenzialità delle macchine gestite dal servizio
 
-Per accedere a questa funzionalità è necessario selezionare il tab “Confidential computing” disponibile in alto nella funzionalità “Administration” .
+Per accedere a questa funzionalità è necessario selezionare la voce “Confidential Computing” nel menu della funzionalità “Administration” .
 
 Verremo riportati alla pagina che contiene la lista di tutti i servizi di “Remote attestation” configurati e cliccando sul menù presente sulla destra sarà possibile aggiungere un a nuova connessione .
 
 ![Accesso a Confidential Computing](assets/images/extract/media/image98.png)
 
-In questa pagina , dopo aver inserito le credenziali di accesso (indirizzo ip, utenza e password) possiamo cliccare sul pulsante “Test connection” per confermare il corretto inserimento dei dati e successivamente confermare l’inserimento tramite il pulsante “Save”.
+In questa pagina , dopo aver inserito il nome da assegnare al servizio e i parametri di connessione (url del server di remote attestation, utenza e password) possiamo cliccare sul pulsante “Test Connection” per confermare il corretto inserimento dei dati e successivamente confermare l’inserimento tramite il pulsante “Save”.
 
 ![Creazione della connessione ad un servizio “Remote Attestation”](assets/images/extract/media/image99.png)
+
+### Progetti
+
+La sezione “Projects” permette di organizzare i sottosistemi in un albero di nodi, per rappresentare la struttura con cui vengono suddivise le risorse del tenant.
+
+![Accesso a “Projects”](assets/images/extract/media/AD04.png)
+
+L’albero parte dal tenant e utilizza tre tipologie di nodo: cartella, progetto e sottosistema. Le regole di composizione sono:
+
+- Nel tenant si possono inserire cartelle e progetti.
+- In una cartella si possono inserire altre cartelle e altri progetti.
+- In un progetto si possono inserire solo i sottosistemi già configurati nella sezione “Cloud Systems”.
+
+Il campo in alto filtra l’albero per nome. Cliccando sul menu “tre punti” di un nodo è possibile aggiungere un nodo figlio, visualizzarlo, modificarlo ed eliminarlo: sui sottosistemi non sono disponibili l’aggiunta e la modifica, perché dipendono dalla configurazione del sottosistema, e il nodo del tenant non può essere eliminato né modificato. Dopo la creazione il nodo può richiedere qualche secondo prima di comparire nell’albero.
+
+![Menu di un progetto](assets/images/extract/media/AD05.png)
+
+!!! info "A cosa serve l’albero dei progetti"
+
+    L’albero non è soltanto una rappresentazione: i permessi assegnati sui suoi nodi determinano quali sottosistemi un utente vede nelle altre funzionalità della Movincloud (inventario, costi, sicurezza). Assegnare un utente a un progetto equivale quindi a dargli visibilità sui sottosistemi contenuti in quel progetto, mentre un permesso su un nodo non si estende né ai nodi superiori né a quelli allo stesso livello.
+
+    Quando un nodo viene creato, l’utente che lo ha creato riceve il permesso su quel nodo, senza propagazione ai nodi sottostanti: gli altri utenti, e i nodi figli aggiunti successivamente, richiedono assegnazioni esplicite.

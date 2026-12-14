@@ -1,4 +1,5 @@
-site_name: 'Super Project Documentation (EN)'
+site_name: 'Documentazione Movincloud (EN)'
+site_url: 'https://vostro-sito.it/en/'
 docs_dir: '../../docs/en'                           # Where to find the markdown files
 site_dir: '../../generated/en'                           # Where to put the HTML files
 
@@ -13,7 +14,7 @@ theme:
     - search.highlight
     - search.suggest
 extra_css:
-  - assets/stylesheets/eng-standard-theme.css                   # CSS is shared by all languages
+  - assets/stylesheets/eng-standard-theme.css
   - assets/stylesheets/fabric.min.css 
   - assets/stylesheets/toc.css 
   - assets/stylesheets/language-switcher.css                    # Language switcher styles
@@ -26,7 +27,7 @@ plugins:
   - search:
       lang: en                       # Set language for search
   - render_swagger:
-      css: personalization/swagger-ui.css           # Correctly indented plugin config
+      css: swagger-ui.css           # Correctly indented plugin config
   - print-site:
       add_to_navigation: false
       print_page_title: 'Stampa'
@@ -43,10 +44,36 @@ plugins:
       enabled: true
 
 nav:
-- Home: index.md
-- Developers: developers.md
-- Administration: Administration.md
-- PDF: ../pdf/SCMP_SUM_en.pdf
+- "<span class='ms-Icon ms-Icon--Home'></span> Home": index.md
+- "<span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard": Dashboard.md
+- "<span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication": Authentication.md
+- "<span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management": Gestione Tenant.md
+- "<span class='ms-Icon ms-Icon--Admin'></span> Administration": Administration.md
+- "<span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory": Inventory.md
+- "<span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog": Catalog.md
+- "<span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring": Monitoring.md
+- "<span class='ms-Icon ms-Icon--Money'></span> Costs & Usage": Costs e Usage.md
+- "<span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning": Provisioning.md
+- "<span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security": Security.md
+- "<span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery": Backup Disaster Recovery.md
+- "<span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features": Funzionalità condivise.md
+- "<span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design": Service Detail Design.md
+- "<span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API":
+  - "Finops": api/finopsAPI.md
+  - "Provisioning": api/provisioningAPI.md
+  - "Inventory / Catalog": api/rmAPI.md
+  - "Abstraction Layer": api/absAPI.md
+  - "Report manager": api/rmreportAPI.md
+  - "Cost": api/rmcostsAPI.md
+  - "Monitoring": api/rmmonitoringAPI.md
+  - "Security": api/rmsecurityAPI.md
+  - "Services": api/rmserviceAPI.md
+  - "SIEM": api/siemAPI.md
+  - "Taxonomy Manager": api/txmAPI.md
+  - "Tenant Manager": api/tenantAPI.md
+  - "Service detail design": api/api.md
+- "<span class='ms-Icon ms-Icon--PDF'></span> Complete PDF Version": Movincloud_SUM_en.pdf
+- "<span class='ms-Icon ms-Icon--DependencyAdd'></span> Installation": Getting started.md
 
 
 markdown_extensions:

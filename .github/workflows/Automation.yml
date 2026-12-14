@@ -100,6 +100,33 @@ jobs:
         mkdir -p documentation/pdfGeneration
         python preConfiguration/pdf/pdf_config.py
 
+    - name: Prepare Swagger pages from local JSON files
+      if: env.RUN_SWAGGER == 'true'
+      run: |
+        shopt -s nullglob
+        SWAGGER_FILES=(includes/swagger/*.json)
+
+        if [ ${#SWAGGER_FILES[@]} -eq 0 ]; then
+          echo "No Swagger JSON files found in includes/swagger; skipping Swagger page generation"
+        else
+          for SWAGGER_FILE in "${SWAGGER_FILES[@]}"; do
+            API_NAME="$(basename "$SWAGGER_FILE" .json)"
+            if [ "$API_NAME" = "api" ]; then
+              PAGE_NAME="api.md"
+            else
+              PAGE_NAME="${API_NAME}API.md"
+            fi
+
+            for LANG in en it; do
+              API_DIR="docs/$LANG/api"
+              mkdir -p "$API_DIR"
+              cp "$SWAGGER_FILE" "$API_DIR/${API_NAME}.json"
+              printf '!!swagger %s.json!!\n' "$API_NAME" > "$API_DIR/$PAGE_NAME"
+              echo "Prepared $API_DIR/$PAGE_NAME from $SWAGGER_FILE"
+            done
+          done
+        fi
+
     # ----------------------------
     # 🟢 BUILD + PDF ITALIANO
     # ----------------------------
@@ -145,7 +172,7 @@ jobs:
           --margin-right 13 \
           "file://$(pwd)/documentation/pdfGeneration/pdf-firstPage.html" \
           "file://$(pwd)/generated/it/print_page/index.html" \
-          "$(pwd)/generated/pdf/SCMP_SUM_it.pdf"; \
+          "$(pwd)/generated/pdf/Movincloud_SUM_it.pdf"; \
         else echo "print_page.html IT non generato"; fi
 
     # ----------------------------
@@ -188,81 +215,12 @@ jobs:
           --margin-right 13 \
           "file://$(pwd)/documentation/pdfGeneration/pdf-firstPage.html" \
           "file://$(pwd)/generated/en/print_page/index.html" \
-          "$(pwd)/generated/pdf/SCMP_SUM_en.pdf"; \
+          "$(pwd)/generated/pdf/Movincloud_SUM_en.pdf"; \
         else echo "print_page.html EN non generato"; fi
 
     # ----------------------------
     # 🔹 SWAGGER + IMAGE OPTIMIZATION
     # ----------------------------
-    - name: Login API(EDIT)
-      if: env.RUN_SWAGGER == 'true'
-      id: api_login
-      run: |
-        response=$(curl -s --location 'https://www.movincloud.com//api/iam/login' \
-        -H "Content-Type: application/json" \
-        -d '{
-              "user": "cmp_api_test",
-              "psw": "${{ secrets.PSW }}",
-              "get_routes": true,
-              "routes_for_module": "IAM/IAM_FE",
-              "app_to_use": "TUTTE",
-              "iam_fe_login": true,
-              "error_on_iam_routes": false
-            }')
-        token=$(echo "$response" | jq -r '.access_token')
-        if [ "$token" == "null" ] || [ -z "$token" ]; then
-          echo "Login fallita: token non ricevuto"
-          exit 1
-        fi
-        echo "::add-mask::$token"
-        echo "API_TOKEN=$token" >> $GITHUB_ENV
-        echo "api_token=$token" >> $GITHUB_OUTPUT
-
-    - name: Fetch authenticated Swagger specs (shared for EN/IT)
-      if: env.RUN_SWAGGER == 'true'
-      run: |
-        API_TOKEN=${{ steps.api_login.outputs.api_token }}
-        VARS=("finops" "provisioning" "rm" "abs" "rmreport" "rmcosts" "rmmonitoring" "rmsecurity" "rmservice" "siem" "txm" "tenant")
-        mkdir -p includes/swagger
-        for var in "${VARS[@]}"; do
-          echo "🔄 Fetching Swagger for API: $var"
-          HTTP_RESPONSE=$(curl --location --silent --show-error --write-out "HTTPSTATUS:%{http_code}" \
-            -H "Authorization: Bearer $API_TOKEN" \
-            -H "x-Tenant: Default" \
-            "https://www.movincloud.com/api/${var}/v3/api-docs" \
-            -o "includes/swagger/${var}.json")
-          HTTP_BODY=$(cat includes/swagger/${var}.json || echo '{}')
-          HTTP_STATUS=$(echo "$HTTP_RESPONSE" | tr -d '\n' | sed -e 's/.*HTTPSTATUS://')
-          echo "✅ Saved includes/swagger/${var}.json (HTTP $HTTP_STATUS)"
-          echo "📄 Preview: $(echo "$HTTP_BODY" | head -c 160)"
-
-          # Copy .json and create .md file for MkDocs build in docs/<lang>/swagger
-          for LANG in en it; do
-            mkdir -p docs/$LANG/swagger
-            cp includes/swagger/${var}.json docs/$LANG/swagger/${var}.json
-            echo "!!swagger ${var}.json!!" > docs/$LANG/swagger/${var}.md
-            echo "✅ Copied ${var}.json and created docs/$LANG/swagger/${var}.md"
-          done
-        done
-        echo "📁 Swagger specs centralizzati in includes/swagger e docs/<lang>/swagger"
-
-    - name: Copy all swagger artifacts into docs (EN + IT) before build
-      if: env.RUN_SWAGGER == 'true'
-      run: |
-        if [ -d includes/swagger ]; then
-          echo "➡️ Copying swagger artifacts from includes/swagger to docs/<lang>/swagger"
-          for LANG in en it; do \
-            mkdir -p docs/$LANG/swagger; \
-            # Copy everything (json, md, yaml, images, etc.)
-            cp -a includes/swagger/. docs/$LANG/swagger/ 2>/dev/null || true; \
-          done; \
-          echo "✅ Copiati tutti i file swagger in docs/<lang>/swagger"; \
-          ls -1 docs/en/swagger || true; \
-          ls -1 docs/it/swagger || true; \
-        else
-          echo "⚠️ Directory includes/swagger non presente, nulla da copiare";
-        fi
-
     - name: Update nav configs for HTML links and rebuild
       if: env.RUN_SWAGGER == 'true'
       run: |
@@ -296,13 +254,13 @@ jobs:
 
         # Copy PDF files to respective language directories
         echo "🔄 Copying PDF files to language directories..."
-        if [ -f generated/pdf/SCMP_SUM_it.pdf ]; then
-          cp generated/pdf/SCMP_SUM_it.pdf generated/it/
-          echo "✅ Copied SCMP_SUM_it.pdf to generated/it/"
+        if [ -f generated/pdf/Movincloud_SUM_it.pdf ]; then
+          cp generated/pdf/Movincloud_SUM_it.pdf generated/it/
+          echo "✅ Copied Movincloud_SUM_it.pdf to generated/it/"
         fi
-        if [ -f generated/pdf/SCMP_SUM_en.pdf ]; then
-          cp generated/pdf/SCMP_SUM_en.pdf generated/en/
-          echo "✅ Copied SCMP_SUM_en.pdf to generated/en/"
+        if [ -f generated/pdf/Movincloud_SUM_en.pdf ]; then
+          cp generated/pdf/Movincloud_SUM_en.pdf generated/en/
+          echo "✅ Copied Movincloud_SUM_en.pdf to generated/en/"
         fi
 
         echo "✅ Documentation rebuilt with HTML links, nav configs restored"
@@ -313,7 +271,7 @@ jobs:
     - name: Copy swagger-ui.css into all API folders (EN/IT)
       run: |
         for LANG in en it; do
-          SWAGGER_DIR="generated/$LANG/swagger"
+          SWAGGER_DIR="generated/$LANG/api"
           if [ -d "$SWAGGER_DIR" ]; then
             for API in "$SWAGGER_DIR"/*; do
               if [ -d "$API" ]; then

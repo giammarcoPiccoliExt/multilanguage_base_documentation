@@ -1,12 +1,13 @@
 {
+  "base_url": "https://vostro-sito.it",
   "languages": {
     "it": {
       "path": "config/it/mkdocs.yml",
-      "site_name": "Documentazione Super Progetto",
-      "author": "Mario Rossi",
-      "numeroDocumento": "C000CMP01SUM01/09.00-SUM",
-      "revisione": "08.00",
-      "data": "22/12/2025",
+      "site_name": "Documentazione Movincloud (IT)",
+      "author": "Piccoli Giammarco",
+      "numeroDocumento": "C000CMP01SUM01/10.00-SUM",
+      "revisione": "10.00",
+      "data": "22/07/2026",
       "cageCode": "A0069",
       "language_code": "it",
       "docs_dir": "../../docs/it",
@@ -17,8 +18,8 @@
       
       "titoli": {
         "titolo1": "Digital Security",
-        "titolo2": "Secure Cloud Management Platform", 
-        "titolo3": "Secure Cloud Management Platform"
+        "titolo2": "Movincloud", 
+        "titolo3": "Software User Manual (SUM)"
       },
 
       "autori": {
@@ -28,19 +29,19 @@
           "area": "R. Cloud Product | Digital Systems & Engineering Technologies | Engineering"
         },
         "verifica1": {
-          "nome": "Andrea Giorgio Busà",
-          "qualifica": "PEM IPT di Prodotto",
-          "area": "R. Digital Systems & Engineering Technologies | Engineering"
+          "nome": "Daniele Leone",
+          "qualifica": "Responsabile UO Digital Platforms ",
+          "area": "R. Digital Platform | Digital Systems & Engineering Technologies | Engineering"
         },
         "verifica2": {
-          "nome": "Simonetta De Biase",
+          "nome": "Simone Giuseppe Fuscaldo",
           "qualifica": "PAM IPT Sviluppo",
           "area": "Quality Cyber Security, Intelligence & Digital Solutions"
         },
         "approvazione1": {
-          "nome": "Daniele Leone",
-          "qualifica": "IPT Leader IPT di Sviluppo",
-          "area": "R. Digital Platform | Digital Systems & Engineering Technologies | Engineering"
+          "nome": "Davide Mela",
+          "qualifica": "PEM IPT di Sviluppo",
+          "area": "Digital Platforms"
         },
         "approvazione2": {
           "nome": "Susanna Fortunato",
@@ -72,16 +73,16 @@
         "clausola": "",
         "diffusione": "Informazioni a diffusione esclusiva",
         "copyright": " © Copyright Leonardo S.p.a. – Tutti i diritti riservati",
-        "template": "Template:DEV183-T-IT-S rev.02 it"
+        "template": "Template:DEV200-T-IT-S rev.01.00 it"
       }
     },
 
     "en": {
       "path": "config/en/mkdocs.yml",
-      "site_name": "Super Project Documentation (EN)",
-      "author": "Mario Rossi",
-      "numeroDocumento": "C000CMP01STP01",
-      "revisione": "08.00",
+      "site_name": "Documentazione Movincloud (EN)",
+      "author": "Piccoli Giammarco",
+      "numeroDocumento": "C000CMP01SUM01/09.00-SUM",
+      "revisione": "09.00",
       "data": "22/12/2025",
       "cageCode": "A0069",
       "language_code": "en",
@@ -93,8 +94,8 @@
       
       "titoli": {
         "titolo1": "Digital Security",
-        "titolo2": "Secure Cloud Management Platform", 
-        "titolo3": "Secure Cloud Management Platform"
+        "titolo2": "Movincloud", 
+        "titolo3": "Software User Manual (SUM)"
       },
 
       "autori": {
@@ -148,7 +149,7 @@
         "clausola": "",
         "diffusione": "Information for exclusive distribution",
         "copyright": " © Copyright Leonardo S.p.a. – All rights reserved",
-        "template": "Template:DEV183-T-EN-S rev.02 en"
+        "template": "Template:DEV200-T-EN-S rev.01.00 en"
       }
     }
   }

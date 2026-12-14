@@ -93,21 +93,19 @@
 <button id="sidebar-toggle">☰</button>
 <div id="sidebar">
   <h3>File disponibili:</h3>
-  <div id="file-list-container">
-    <ul id="file-list-ul"></ul>
-  </div>
-  
-  <h3>Immagini disponibili:</h3>
-  <div id="image-list-container">
-    <ul id="image-list-ul"></ul>
-  </div>
 
-  <!-- Pannello Staging Locale -->
-  <div id="stagingPanel" class="staging-panel" style="display: none;">
-    <h4>📦 Modifiche in Staging</h4>
-    <div id="stagingCount" class="staging-count">0 elementi</div>
-    <div id="stagingList" class="staging-list"></div>
-  </div>
+    <button id="refreshRepoBtn" class="sidebar-btn">Aggiorna repo</button>
+  <ul id="file-list-ul"></ul>
+    <button id="newFileBtn" class="sidebar-btn">Nuovo file Markdown</button>
+      <button id="pushAllBtn" class="sidebar-btn">Push All Changes</button>
+    <button id="deployBtn" class="sidebar-btn">Esegui Deploy Docs</button>
+    <button id="deleteFileBtn" class="sidebar-btn delete-btn">Elimina file</button>
+  <div id="uploadBox" class="upload-box">
+    <label class="upload-label">Carica Immagine:</label><br>
+    <input type="file" id="uploadImage" accept="image/*" class="upload-input" />
+    <button id="uploadBtn" class="sidebar-btn">Carica Immagine</button>
+    <button id="showImagesBtn" class="sidebar-btn">Vedi Immagini</button>
+    <button id="deleteImageBtn" class="sidebar-btn delete-btn">Elimina immagine</button>
 <!-- Modale elimina immagine -->
 <div id="deleteImageModal" class="modal-bg">
   <div class="modal-box version-editor-modal">
@@ -242,6 +240,37 @@
   </div>
 </div>
 
+<!-- Modale Version Editor -->
+<div id="versionEditorModal" class="modal-bg">
+  <div class="modal-box version-editor-modal">
+    <button id="closeVersionEditorModal" class="modal-close">&times;</button>
+    <h3>🗂️ Version Editor - Gestione Versioni gh-pages</h3>
+    <div id="versionEditorContent">
+      <div id="versionLoadingIndicator" style="text-align: center; padding: 20px;">
+        <div style="display: inline-block; animation: spin 1s linear infinite;">⏳</div>
+        <p>Caricamento versioni dal branch gh-pages...</p>
+      </div>
+      <div id="versionsList" style="display: none;">
+        <div style="margin-bottom: 15px; padding: 10px; background: #f0f8ff; border-radius: 5px;">
+          <p><strong>📋 Istruzioni:</strong></p>
+          <ul style="margin: 5px 0; padding-left: 20px; font-size: 14px;">
+            <li>Seleziona una o più versioni da eliminare</li>
+            <li>Le versioni selezionate verranno rimosse definitivamente dal branch gh-pages</li>
+            <li>La cartella "latest" non può essere eliminata per sicurezza</li>
+          </ul>
+        </div>
+        <div id="versionsCheckboxList"></div>
+        <div style="margin-top: 20px; text-align: center;">
+          <button id="selectAllVersionsBtn" class="modal-btn" style="margin-right: 10px;">Seleziona tutto</button>
+          <button id="unselectAllVersionsBtn" class="modal-btn" style="margin-right: 10px;">Deseleziona tutto</button>
+          <button id="deleteSelectedVersionsBtn" class="modal-btn delete-btn">🗑️ Elimina versioni selezionate</button>
+        </div>
+      </div>
+      <div id="versionsError" style="display: none; color: red; text-align: center; padding: 20px;"></div>
+    </div>
+  </div>
+</div>
+
 
 
 <div id="editor" class="wising-section">
@@ -264,10 +293,48 @@
 // File management functions moved to app.js
 
 /* ================== GESTIONE IMMAGINI ================== */
-// Image management functions moved to app.js
-
-/* ================== VERSION EDITOR ================== */
-// All Version Editor functions moved to app.js
+function loadImagesList(callback) {
+  $.ajax({
+    url: `https://api.github.com/repos/${currentUsername}/${currentRepo}/contents/documentation/docs/images/media`,
+    headers: { Authorization: `token ${currentToken}` },
+    success: files => {
+      cachedImages = files.filter(f => f.type === "file").map(f => ({
+        name: f.name, local: "images/media/" + f.name, download_url: f.download_url, dataUrl: null
+      }));
+      let pending = cachedImages.length;
+      cachedImages.forEach((img, idx) => {
+        $.ajax({
+          url: img.download_url, xhrFields: { responseType: "blob" },
+          success: blob => {
+            const reader = new FileReader();
+            reader.onloadend = () => {
+              cachedImages[idx].dataUrl = reader.result;
+              if (--pending === 0 && callback) callback(cachedImages);
+            };
+            reader.readAsDataURL(blob);
+          },
+          error: () => { if (--pending === 0 && callback) callback(cachedImages); }
+        });
+      });
+    },
+    error: () => { cachedImages = []; if (callback) callback([]); }
+  });
+}
+function uploadImage(file) {
+  const reader = new FileReader();
+  reader.onload = e => {
+    const base64 = e.target.result.split(",")[1];
+    $.ajax({
+      url: `https://api.github.com/repos/${currentUsername}/${currentRepo}/contents/documentation/docs/images/media/${file.name}`,
+      type: "PUT",
+      headers: { Authorization: `token ${currentToken}` },
+      data: JSON.stringify({ message: "Aggiunta immagine da editor web", content: base64 }),
+      success: () => alert("Immagine caricata!"),
+      error: () => alert("Errore nel caricamento immagine.")
+    });
+  };
+  reader.readAsDataURL(file);
+}
 
 /* ================== DEPLOY ================== */
 // Deploy functions moved to app.js
@@ -276,7 +343,86 @@
 // Repository status functions moved to app.js
 
 /* ================== EVENTI ================== */
-// All event handlers moved to app.js
+$(document).on("click", ".open-md-file", function(e) {
+  e.preventDefault();
+  const path = $(this).data("path");
+  loadFile(path, currentUsername, currentRepo, currentToken);
+});
+$("#pushAllBtn").on("click", pushAllChanges);
+$("#newFileBtn").on("click", createNewFile);
+$("#uploadBtn").on("click", () => { const file = $("#uploadImage")[0].files[0]; if (file) uploadImage(file); });
+$("#deployBtn").on("click", () => { editAutomationYaml(true, () => setTimeout(() => editAutomationYaml(false), 5000)); });
+$("#startBtn").on("click", () => {
+  currentUsername = $("#username").val(); currentRepo = $("#repo").val(); currentToken = $("#token").val();
+  if (!currentUsername || !currentRepo || !currentToken) return alert("Compila tutti i campi!");
+  $("#configurator").hide(); $("#editor,#file-list").show(); initEditor(); loadFiles(currentUsername, currentRepo, currentToken);
+});
+$("#sidebar-toggle").on("click", function() {
+  $("#sidebar").toggleClass("collapsed");
+  if($("#sidebar").hasClass("collapsed")) {
+    $("#sidebar").css("left", "-280px");
+    $("#editor").css("margin-left", "0");
+  } else {
+    $("#sidebar").css("left", "0");
+    $("#editor").css("margin-left", "280px");
+  }
+});
+// Mostra modale elimina immagine
+$("#deleteImageBtn").on("click", function() {
+  loadImagesList(function(files) {
+    if (!files || files.length === 0) {
+      alert("Nessuna immagine disponibile da eliminare.");
+      return;
+    }
+    let html = '<ul class="delete-image-list">';
+    files.forEach(f => {
+      html += `<li class='delete-image-item'><label><input type='radio' name='deleteImageRadio' value='${f.local}' class='delete-image-radio'>${f.local}</label></li>`;
+    });
+    html += '</ul>';
+    $("#deleteImageList").html(html);
+    window.selectedImageToDelete = null;
+    $("#deleteImageModal").css("display", "block");
+  });
+});
+// Chiudi modale elimina immagine
+$("#closeDeleteImageModal").on("click", function() {
+  $("#deleteImageModal").css("display", "none");
+});
+// Mostra modale immagini come accordion
+$("#showImagesBtn").on("click", function() {
+  loadImagesList(function(files) {
+    let html = '<div id="images-accordion">';
+    files.forEach((f, idx) => {
+      html += `
+        <div class="img-accordion">
+          <span class="img-title" data-idx="${idx}" style="cursor:pointer;">${f.name}</span>
+          <button class="img-btn copy-img-name" data-name="${f.name}" title="Copia nome">📋</button>
+        </div>
+        <div class="img-panel" style="display:none;">
+          <img src='${f.dataUrl || f.download_url}' alt='${f.name}' class="img-preview-large">
+        </div>
+      `;
+    });
+    html += '</div>';
+    $("#imagesList").html(html);
+    $("#imagesModal").css("display", "block");
+  });
+});
+// Toggle accordion
+$(document).on("click", ".img-title", function() {
+  $(this).closest('.img-accordion').next('.img-panel').slideToggle(180);
+});
+// Copia nome immagine
+$(document).on("click", ".copy-img-name", function() {
+  const name = $(this).data("name");
+  navigator.clipboard.writeText(name);
+  $(this).text('✔️');
+  setTimeout(() => $(this).text('📋'), 900);
+});
+// Chiudi modale immagini
+$("#closeImagesModal").on("click", function() {
+  $("#imagesModal").css("display", "none");
+});
 </script>
 
 </body>

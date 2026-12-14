@@ -84,41 +84,25 @@ function setupLanguageSwitcherEvents() {
 
     // Get current URL and detect language
     function getCurrentLanguage() {
-        const path = window.location.pathname;
-        if (path.includes('/en/')) {
-            return 'en';
-        } else if (path.includes('/it/')) {
-            return 'it';
-        }
-        // Default fallback - check if we're in a subdirectory structure
-        return 'it'; // Default to Italian
+        const match = window.location.pathname.match(/\/(it|en)(\/|$)/);
+        return match ? match[1] : 'it'; // Default a 'it'
     }
 
-    // Switch language function
     function switchLanguage(targetLang) {
-        let currentUrl = window.location.href;
-        let newUrl;
+        if (getCurrentLanguage() === targetLang) return;
+
+        const path = window.location.pathname;
+        const langRegex = /\/(it|en)(\/|$)/;
         
-        const currentLang = getCurrentLanguage();
-        
-        if (currentLang === 'en' && targetLang === 'it') {
-            // Switch from English to Italian
-            newUrl = currentUrl.replace('/en/', '/it/');
-        } else if (currentLang === 'it' && targetLang === 'en') {
-            // Switch from Italian to English
-            newUrl = currentUrl.replace('/it/', '/en/');
-        } else {
-            // Fallback: construct new URL
-            const baseUrl = window.location.origin;
-            const pathWithoutLang = window.location.pathname.replace(/^\/(en|it)\//, '/');
-            newUrl = `${baseUrl}/${targetLang}${pathWithoutLang}`;
-        }
-        
-        console.log(`Switching from ${currentLang} to ${targetLang}: ${newUrl}`);
-        window.location.href = newUrl;
+        // Se trova /it/ o /en/ lo sostituisce
+        const newPath = langRegex.test(path) 
+            ? path.replace(langRegex, `/${targetLang}$2`)
+            : `/${targetLang}${path}`; // Altrimenti aggiunge la lingua all'inizio 
+
+        window.location.href = newPath.replace(/\/+/g, '/');
     }
 
-    // Event listeners for language switches
+
     switchToIt.addEventListener('click', function(e) {
         e.preventDefault();
         switchLanguage('it');

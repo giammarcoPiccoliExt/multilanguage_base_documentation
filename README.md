@@ -40,10 +40,11 @@ The main automation pipeline is defined in `Automation.yml` and orchestrates the
 
 ### d. Swagger API Integration
 
-- Authenticates and fetches Swagger specs for multiple APIs.
-- Saves each API's JSON spec in `includes/swagger/`.
-- For each API, creates a Markdown file in `docs/en/swagger` and `docs/it/swagger` with the format `!!swagger **nomeapi**.json!!` for MkDocs integration.
-- Copies all Swagger artifacts into the respective language documentation folders before build.
+- Does not authenticate to or download specs from the APIs.
+- Add the Swagger JSON files manually to `includes/swagger/` (for example, `finops.json`).
+- Before building, copies each JSON into `docs/en/api/` and `docs/it/api/` and creates the matching MkDocs page using `!!swagger nomeapi.json!!`.
+- The generated page names match the navigation entries (for example, `finopsAPI.md`). A file named `api.json` creates `api.md`.
+- If `includes/swagger/` contains no JSON files, Swagger page generation is skipped and the rest of the documentation pipeline continues.
 
 ### e. Navigation Config Switching
 
@@ -70,7 +71,8 @@ The main automation pipeline is defined in `Automation.yml` and orchestrates the
 
 - **generated/pdf/**: Central location for all generated PDFs.
 - **generated/en/**, **generated/it/**: Language-specific output folders containing HTML, PDFs, and assets.
-- **docs/en/swagger/**, **docs/it/swagger/**: Contains Swagger JSON specs and Markdown references for API documentation.
+- **includes/swagger/**: Input folder for manually supplied Swagger JSON specs.
+- **docs/en/api/**, **docs/it/api/**: Contains copied Swagger JSON specs and generated Markdown references for API documentation.
 - **documentation/pdfGeneration/**: Contains custom HTML templates for PDF export.
 
 ## 4. Key Features
@@ -78,7 +80,7 @@ The main automation pipeline is defined in `Automation.yml` and orchestrates the
 - Fully automated multilingual documentation build and deployment.
 - Dynamic navigation config switching for print-site plugin compatibility.
 - Centralized and language-specific PDF placement for easy access.
-- Automated Swagger API documentation integration.
+- Multilingual Swagger API documentation integration from manually supplied JSON files.
 - Image optimization for web and PDF outputs.
 
 ## 5. How to Run Locally
