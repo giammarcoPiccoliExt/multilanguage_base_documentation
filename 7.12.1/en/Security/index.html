@@ -1,0 +1,1384 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vostro-sito.it/en/Security/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Security - Documentazione Movincloud (EN)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#security" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Documentazione Movincloud (EN)" class="md-header__button md-logo" aria-label="Documentazione Movincloud (EN)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentazione Movincloud (EN)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Security
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentazione Movincloud (EN)" class="md-nav__button md-logo" aria-label="Documentazione Movincloud (EN)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Documentazione Movincloud (EN)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Home'></span> Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Dashboard/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Authentication/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Gestione Tenant/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Admin'></span> Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catalog/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Monitoring/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Costs e Usage/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Money'></span> Costs & Usage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Backup Disaster Recovery/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Funzionalità condivise/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Service Detail Design/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/finopsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/provisioningAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory / Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/absAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abstraction Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmreportAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmcostsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmmonitoringAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmsecurityAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmserviceAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/siemAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SIEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/txmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/tenantAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/api/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service detail design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Movincloud_SUM_en.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--PDF'></span> Complete PDF Version
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Getting started/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--DependencyAdd'></span> Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#general-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resource-type-dashboards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resource-type dashboards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#siem-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SIEM dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-vaults-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Vaults dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clusters-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clusters dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compliance-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compliance dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#confidential-computing-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Confidential Computing dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="security">Security</h1>
+<p>The Movincloud security feature shows the security and compliance status of the inventory assets available on the platform.</p>
+<p>To reach the “Security” feature, click the menu icon at the top left: the menu bar opens, where the “Security” entry must be selected. As shown in the figure:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image268.png" /><figcaption>Opening Security</figcaption>
+</figure>
+</p>
+<p>The menu of the feature covers the general dashboard, the detail dashboards per resource type (virtual machines, storage, edge devices, network and security with their subtypes), the “Compliance” dashboard, the “Cloud SIEMs” dashboard, the “Key Vaults” dashboard, the “Cluster” dashboard with the cluster alerts and the “Confidential Computing” dashboard.</p>
+<h3 id="general-dashboard">General dashboard</h3>
+<p>On entering the feature, the user lands on the “Dashboard” page, which shows the security data of the resources aggregated across all the configured providers.</p>
+<p>At the top is a filter bar that narrows the results by policy name (“Filter by policy name”), “Subsystem” and “Resources Status” (“Healthy”, “Unhealthy”, “Not Applicable”); the two buttons at the right of the bar run the search and clear the filters. The active filters are listed above the bar and can be removed one by one.</p>
+<p>Below the filters, three cards summarise the results: the overall compliant state (“Healthy” or “Unhealthy”), the overall resource compliance as a percentage together with the number of healthy resources out of the total, and the number of unhealthy policies.</p>
+<p>Next comes the bar chart showing the compliance state of the resources assigned to the policies, broken down by subsystem. Hovering over a section of the chart updates the values in the cards with a preview of the detail; clicking a section of the chart automatically applies the “Subsystem” and “Resources Status” filters to the page.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image269.png" /><figcaption>Security dashboard</figcaption>
+</figure>
+</p>
+<p>Under the chart is the policies table, automatically filtered according to the selected filters. For each policy it reports the name, the severity, the subsystem, the user impact, the risks, the compliance state and the number of occurrences.</p>
+<p>Next to the table, a doughnut chart reports the distribution of the resources by state: the legend entries show the amount and the percentage of each state and, when clicked, filter the page on that state. The chart button at the top right of the table shows or hides the chart column, to give the table more room.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image270.png" /><figcaption>Policies table</figcaption>
+</figure>
+</p>
+<p>Clicking a row of the table opens a detail window with all the information about the selected policy. The lower part of the window lists the resources involved, with the “Show resources which status is:” selector to narrow the list to a single state. Next to each resource a “link” button is available: once clicked, the user is redirected to the Movincloud inventory resource in “view” mode.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image271.png" /><figcaption>Policy detail</figcaption>
+</figure>
+</p>
+<p>To leave the detail, click the “X” at the top right of the window or press “Esc”.</p>
+<h3 id="resource-type-dashboards">Resource-type dashboards</h3>
+<p>The policies can be narrowed further by resource type, using the tabs at the top of the page.</p>
+<p>Once the resource type is selected, the pages are navigated as described in the previous paragraph.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image272.png" /><figcaption>Virtual Machine compliance dashboard</figcaption>
+</figure>
+</p>
+<h3 id="siem-dashboard">SIEM dashboard</h3>
+<div class="admonition info">
+<p class="admonition-title">Note</p>
+<p>The figures in this section have not been updated: as of this revision there is no environment with SIEM and Key Vault configured from which to take new screenshots.</p>
+</div>
+<p>To view the SIEM dashboard, select the “Cloud SIEMs” entry of the menu. At the top is the filter bar, where the SIEMs of interest and the time range (“1 Day” or “30 Days”) can be selected; the two buttons at the right run the search and clear the filters. The button at the top right of the page offers the “Refresh Analytics” entry, which forces the statistics to be recomputed and reports the outcome with a message.</p>
+<p>Below is the “Summary” section, containing the number of alerts, the number of high severity incidents, the total number of incidents with the share of new ones, and the number of total events; the “Summary” section also contains the “Incidents by status” chart, shown when there are incidents; the “Alerts by severity” and “Incidents by severity” charts follow, and can be clicked to filter the page.</p>
+<p>Under the “Summary” section, the “Stats” sections report the analytics returned by the SIEM.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image273.png" /><figcaption>SIEM dashboard</figcaption>
+</figure>
+</p>
+<p>Scrolling the SIEM dashboard, the charts report the event types detected over the period.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image274.png" /><figcaption>“Event types" of the SIEM dashboard</figcaption>
+</figure>
+</p>
+<p>Finally, at the bottom of the page, there are two tables: on the left the “Alert rules” table, which shows a set of alarm rules, and on the right the “Incidents” table, which shows the incidents.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image275.png" /><figcaption>“Alert rules” and “Incidents” tables</figcaption>
+</figure>
+</p>
+<p>Clicking a row of the table opens a detail window with all the information about the selected rule or incident.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image276.png" /><figcaption>“Incidents” detail</figcaption>
+</figure>
+</p>
+<h3 id="key-vaults-dashboard">Key Vaults dashboard</h3>
+<div class="admonition info">
+<p class="admonition-title">Note</p>
+<p>The figures in this section have not been updated: as of this revision there is no environment with SIEM and Key Vault configured from which to take new screenshots.</p>
+</div>
+<p>To view the Key Vaults dashboard, select the “Key Vaults” entry of the menu. At the top is the filter bar, where the vault of interest can be selected; the button at the top right of the page offers the “Refresh Analytics” entry.</p>
+<p>Under the filters, the collapsible “Summary” panel reports the chart with the totals of the resources held in the selected vault.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image277.png" /><figcaption>Key Vault dashboard</figcaption>
+</figure>
+</p>
+<p>Further down, the resources of the vault are organised in tabs:</p>
+<ul>
+<li>“Secrets”</li>
+<li>“Keys”</li>
+<li>“Certificates”</li>
+<li>“Disk Encryption Sets”, shown only when the vault holds some</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image278.png" /><figcaption>Available resources</figcaption>
+</figure>
+</p>
+<p>Clicking a row of the table shows the detail of the selected resource.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image279.png" /><figcaption>Key detail</figcaption>
+</figure>
+</p>
+<h3 id="clusters-dashboard">Clusters dashboard</h3>
+<p>The “Cluster” entry of the menu shows, in aggregated form, all the alerts raised by the “Cluster” subsystems configured in Movincloud.</p>
+<p>At the top is a filter bar that narrows the results by name (“Filter results”), “Subsystem” and “Namespace”; the two buttons at the right of the bar run the search and clear the filters.</p>
+<p>Below the filters, three summary cards report the share of “Info”, “Warning” and “Critical” alerts, each with its count out of the total.</p>
+<p>Next, the user sees the bar chart reporting the total number of alerts received, broken down by subsystem. Hovering over a section of the chart updates the values shown in the page with a preview of the detail. A section of the chart can be clicked to apply the “Subsystem” filter automatically.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image280.png" /><figcaption>“Cluster alerts” dashboard</figcaption>
+</figure>
+</p>
+<p>Scrolling the page down, there is the “alerts” table, automatically filtered according to the selected filters.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image281.png" /><figcaption>Alerts table</figcaption>
+</figure>
+</p>
+<p>Clicking a row of the table opens a detail window with all the information about the selected alert.</p>
+<p>To leave the detail, click the “X” at the top right of the window or press “Esc”.</p>
+<h3 id="compliance-dashboard">Compliance dashboard</h3>
+<p>To view the compliance dashboard, select the “Compliance” entry of the menu.</p>
+<p>
+<figure><img src="../assets/images/extract/media/120325001.png" /><figcaption>Compliance dashboard</figcaption>
+</figure>
+</p>
+<p>The page is made of 4 sections.
+The first section holds the filters, which allow searching by policy name, subsystem and/or compliance status.
+The second section, always active, holds the summary cards with the doughnut charts reporting the overall state of the filtered resources and policies, the overall compliance as a percentage and the number of unhealthy policies.</p>
+<p>
+<figure><img src="../assets/images/extract/media/120325002.png" /><figcaption>“Filters” and “pie charts” sections</figcaption>
+</figure>
+</p>
+<p>The third section, active only when the results span more than one subsystem, shows a bar chart of the compliance state of the resources, broken down by provider; here too hovering updates the cards and clicking applies the subsystem filter.
+The last section holds a table with the general information about the policy groups: the name, with the icon that tells a policy set from a single policy, the compliance status and, for resources and policies, the percentage of non-compliant ones with the related count.</p>
+<p>
+<figure><img src="../assets/images/extract/media/120325003.png" /><figcaption>“Bar charts” and “table” sections</figcaption>
+</figure>
+</p>
+<p>Clicking a row of the table opens a modal where the list of all the policies configured in the group can be seen, with the related resource count; the fields at the top of the modal filter the list by name and by compliance status.
+Still inside the modal, one of the listed policies can be clicked; doing so shows, at the bottom, the list of all the machines assigned to the policy and their state.
+Next to each resource a “link” button is available; once clicked, the user is redirected to the inventory page of the selected resource.</p>
+<p>
+<figure><img src="../assets/images/extract/media/120325004.png" /><figcaption>Policy detail</figcaption>
+</figure>
+</p>
+<h3 id="confidential-computing-dashboard">Confidential Computing dashboard</h3>
+<p>To view the confidential computing dashboard, select the “Confidential Computing” entry of the menu. The page lists the instances known to the configured remote attestation servers, together with the state of their memory encryption (SEV).</p>
+<p>
+<figure><img src="../assets/images/extract/media/SE001.png" /><figcaption>Confidential Computing dashboard</figcaption>
+</figure>
+</p>
+<p>At the top is the filter bar, where the remote attestation of interest can be selected; the two buttons at the right run the search and clear the filters.</p>
+<p>Below the filters, the table reports for each instance its remote attestation, the host name, the KH backend type and the “Security Encryption Verification” state: a closed green padlock means SEV is active, an open red padlock means SEV is not active and a question mark means the state is unknown.</p>
+<p>Clicking a row of the table opens a detail window with the general and technical information of the instance (UUID, remote attestation, host name, KH backend type, SEV state, SEV proof, OS version, estimated boot time and boot time), the “Backup Locations”, the last unlock log and the last SEV log.</p>
+<p>
+<figure><img src="../assets/images/extract/media/SE002.png" /><figcaption>Confidential Computing detail</figcaption>
+</figure>
+</p>
+<p>To leave the detail, click the “X” at the top right of the window or press “Esc”.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

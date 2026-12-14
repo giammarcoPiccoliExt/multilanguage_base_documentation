@@ -1,0 +1,1742 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vostro-sito.it/it/Inventory/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Inventory - Documentazione Movincloud (IT)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#inventory" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-header__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentazione Movincloud (IT)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Inventory
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-nav__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Documentazione Movincloud (IT)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Home'></span> Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Dashboard/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Authentication/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Gestione Tenant/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Admin'></span> Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catalog/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Monitoring/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Costs e Usage/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Money'></span> Costs & Usage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Backup Disaster Recovery/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Funzionalità condivise/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Service Detail Design/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/finopsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/provisioningAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory / Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/absAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abstraction Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmreportAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmcostsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmmonitoringAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmsecurityAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmserviceAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/siemAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SIEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/txmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/tenantAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/api/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service detail design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Movincloud_SUM_it.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--PDF'></span> Versione PDF completa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Getting started/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--DependencyAdd'></span> Installazione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resources-di-inventario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources di inventario
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Resources di inventario">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#visualizzazione-dettaglio-risorsa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualizzazione dettaglio risorsa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#azioni-sulle-macchine-di-inventario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Azioni sulle macchine di inventario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#console-della-macchina-virtuale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Console della macchina virtuale
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#funzionalita-di-cluster-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funzionalità di “Cluster explorer”
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funzionalita-what-if" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funzionalità “WHAT IF”
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Funzionalità “WHAT IF”">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scenario-what-if-provider-migration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scenario “What If”: Provider Migration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scenario-what-if-change-resource-capacity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scenario “What If”: Change Resource Capacity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#esportazione-scenario-what-if" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Esportazione scenario What If
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#strumenti-di-reportistica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Strumenti di reportistica
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Strumenti di reportistica">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tipologie-di-report-disponibili" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipologie di report disponibili
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creazione-di-un-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione di un report
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creazione di un report">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schedulazione-del-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schedulazione del report
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lista-dei-report-schedulati" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lista dei report schedulati
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utilizzo-dei-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Utilizzo dei report
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="inventory">Inventory</h1>
+<p>La funzionalità di inventario raccoglie i metadati degli asset installati all’interno di tutti i provider presenti sulla Movincloud.</p>
+<p>Gli asset attualmente presenti sono:</p>
+<ul>
+<li>Virtual Machine</li>
+<li>Data Stores</li>
+<li>Networks</li>
+<li>Clusters</li>
+<li>Kubernetes</li>
+<li>Edge</li>
+<li>Security</li>
+<li>Others</li>
+</ul>
+<p>I metadati eterogenei, provenienti da diverse fonti vengono poi normalizzati dalla Movincloud per permettere una visualizzazione standard.</p>
+<p>L’inventario è accessibile dalla voce di menu “Inventory”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image104.png" /><figcaption>Accesso a Inventory</figcaption>
+</figure>
+</p>
+<h3 id="resources-di-inventario">Resources di inventario</h3>
+<p>La pagina “Resources” permette di avere una visione globale e aggregata di tutte le risorse, mentre le voci del menu di Inventory danno la possibilità di filtrare per tipologia di risorsa (Virtual Machines, Networks, Clusters, Kubernetes, Data Stores, Security, Edge Devices, Other). Le funzionalità disponibili nelle varie pagine sono identiche tra loro.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image105.png" /><figcaption>dashboard di inventario</figcaption>
+</figure>
+</p>
+<p>In alto nella pagina, accanto al titolo, è presente il numero totale delle risorse trovate e tre comandi:</p>
+<ul>
+<li>“Distribution”, che mostra o nasconde i grafici di riepilogo;</li>
+<li>“Export”, che esporta l’elenco corrente in formato CSV, JSON o PDF;</li>
+<li>“Force Sync”, che richiede una sincronizzazione immediata delle risorse dai sottosistemi; al termine appare un messaggio di conferma.</li>
+</ul>
+<p>In alto nella pagina è presente un campo di ricerca libera per nome, gruppo di risorse, provider, ecc.: premendo “Invio” o il pulsante “Search” la lista si aggiorna. Accanto, il pulsante “Filters” mostra i filtri aggiuntivi e indica in un badge quanti sono attivi: “Search by tags”, “Search by type”, “Search by provider” e “Search by Subsystem”; scegliendo un tipo compaiono anche i relativi sottotipi.</p>
+<p>I filtri applicati sono riepilogati come etichette in testa al pannello e si rimuovono singolarmente oppure tutti insieme con il pulsante dell’icona del filtro barrato (“Clear”).</p>
+<p>
+<figure><img src="../assets/images/extract/media/image106.png" /><figcaption>Ricerca generica, per tag, per Provider e Subsystem</figcaption>
+</figure>
+</p>
+<p>Quando i grafici sono visibili vengono mostrate le distribuzioni delle risorse per tipologia, per provider, per regione e, dove l’informazione è disponibile, delle risorse confidenziali. È possibile, inoltre, cliccare sui grafici di tipologie, provider e risorse confidenziali per applicare il relativo filtro.</p>
+<p>La tabella dei risultati riporta provider, nome, nome del sistema, tipologia e sottotipo, size, gruppo di risorse, data di creazione e stato, indicato da un’etichetta colorata (verde per le risorse attive, rossa per quelle spente o in errore, arancione per gli stati intermedi). Tre colonne segnalano inoltre se la risorsa è confidenziale, se è una risorsa cloud oppure on-premise e se è presente nel catalogo Movincloud.</p>
+<h4 id="visualizzazione-dettaglio-risorsa">Visualizzazione dettaglio risorsa</h4>
+<p>Per visualizzare il dettaglio di una risorsa, si può cliccare sulla riga della tabella oppure utilizzare l’opzione “Show” del menu contestuale “tre punti”, come in figura:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image107.png" /><figcaption>Accesso alla risorsa in modalità lettura</figcaption>
+</figure>
+</p>
+<p>Il dettaglio di un asset mostra in alto provider, nome, stato, sottosistema, data di ultimo aggiornamento e, dove disponibile, il link “Open in portal” verso la risorsa sul provider; a destra le proprietà principali, che variano in base alla tipologia.</p>
+<p>Di seguito la visualizzazione dei dettagli di una VM:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image108.png" /><figcaption>Dettaglio risorsa</figcaption>
+</figure>
+</p>
+<p>Il resto della pagina è organizzato in pannelli che si aprono e si chiudono: “Properties”, “Tags &amp; Notes” e, se la risorsa ha relazioni, “Relations” e “Relations Chart”.</p>
+<p>E in calce le relazioni dell’asset con altri elementi di Movincloud, come mostrato in figura:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image109.png" /><figcaption>Grafico delle relazioni</figcaption>
+</figure>
+</p>
+<p>Il grafico delle relazioni permette di navigare tra le risorse cliccando direttamente sul tondino della risorsa concatenata in relazione, al fine di atterrare sul dettaglio di quest’ultima. Oltre alle risorse di infrastruttura, il grafico rappresenta anche gli elementi dei cluster Kubernetes (namespace, deployment, StatefulSet, servizi, secret, config map, volumi, ingress, network policy, pod e nodi).</p>
+<p>Inoltre, è possibile editare alcuni attributi, come ad esempio i tags, come da figura:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image110.png" /><figcaption>Selezione del tag</figcaption>
+</figure>
+</p>
+<p>Per il campo “Provider tags...” non è possibile selezionare un tag, in quanto i tag in questa sezione vengono recuperati direttamente dal sottosistema</p>
+<p>Il campo “Add CMP tag...” permette di selezionare da un elenco o inserirne uno manualmente. All’interno del tag è presente il simbolo “X” per eliminare il suddetto.</p>
+<p>È possibile inserire più tag per la risorsa e aggiungere una nota libera.</p>
+<p>Successivamente, in basso a destra della sezione “Tags &amp; Notes”, cliccare sul pulsante “Save” per salvare la modifica ed apparirà un banner di avvenuto salvataggio del tag.</p>
+<p>Scorrere la pagina verso il fondo, e cliccare sul pulsante “Close” posizionato a destra per tornare alla lista delle risorse; in alternativa è possibile utilizzare la freccia indietro accanto al titolo della risorsa.</p>
+<h4 id="azioni-sulle-macchine-di-inventario">Azioni sulle macchine di inventario</h4>
+<p>Per le risorse dei provider supportati è possibile utilizzare un pulsante disponibile nel menu contestuale delle tabelle chiamato “Manage” per effettuare delle operazioni di base. L’opzione è disponibile per le macchine virtuali, per le reti virtuali e per i dispositivi Edge.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image111.png" /><figcaption>Accesso alla funzionalità di "management"</figcaption>
+</figure>
+</p>
+<p>Da questa pagina di dettaglio della risorsa è possibile effettuare le seguenti operazioni utilizzando il menu in alto nella pagina, le operazioni disponibili possono variare a seconda del provider:</p>
+<p>Azure Stack HCI</p>
+<ul>
+<li>Avvio della macchina</li>
+<li>Stop della macchina</li>
+<li>Ridimensionamento della macchina</li>
+<li>Gestione dei dischi: aggiunta di un disco nuovo o esistente, ridimensionamento, scollegamento e rimozione (il disco contenente il sistema operativo non può essere scollegato né rimosso)</li>
+<li>Gestione delle reti: aggiunta di una interfaccia di rete, modifica dell’interfaccia (rete, subnet, indirizzo IP, DNS primario e secondario) e rimozione</li>
+<li>Eliminazione della risorsa</li>
+<li>Eliminazione di una rete virtuale: l’operazione non può essere annullata e rimuove anche le risorse collegate (subnet, interfacce di rete, ...)</li>
+</ul>
+<p>Red Hat Edge</p>
+<ul>
+<li>Aggiornamento dell’immagine di un dispositivo EDGE</li>
+</ul>
+<p>Dove previsto per l’ambiente è inoltre disponibile l’operazione “Manage EDR”, che permette di attivare l’EDR sulla macchina virtuale e di seguirne lo stato di avanzamento fino al completamento.</p>
+<p>Le operazioni vengono indicate in bianco quando possono essere eseguite e in grigio quando non sono supportate o non disponibili per la risorsa.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image112.png" /><figcaption>Operazioni sulle macchine di inventario</figcaption>
+</figure>
+</p>
+<h4 id="console-della-macchina-virtuale">Console della macchina virtuale</h4>
+<p>Per le macchine virtuali dei provider che la supportano, il menu della tabella mette a disposizione la voce “Console”, che apre la console grafica della macchina.</p>
+<p>Nella pagina della console sono disponibili i comandi “Ctrl+Alt+Del”, “Fit to window”, “Actual size”, “Full screen”, “Reconnect” e “Disconnect”. La sessione si chiude lasciando la pagina o dopo due ore, nel qual caso è sufficiente riconnettersi.</p>
+<p>In alcuni ambienti la voce “Console” propone invece le due modalità “noVNC” e “Xterm.js”, che aprono la console in una nuova finestra del browser.</p>
+<h4 id="funzionalita-di-cluster-explorer">Funzionalità di “Cluster explorer”</h4>
+<p>Il Cluster Explorer è una funzionalità potente che consente agli utenti di visualizzare in modo dettagliato i namespace all'interno di un cluster. Questa funzione offre una panoramica completa dell'organizzazione dei dati e delle risorse all'interno del cluster, facilitando la navigazione e la gestione di ambienti complessi.</p>
+<p>Con Cluster Explorer, gli utenti possono:</p>
+<ul>
+<li>Visualizzare l'elenco completo dei namespace in un cluster: Ottenere una rapida panoramica di tutti i namespace disponibili nel   cluster.</li>
+<li>Esaminare i dettagli di ogni namespace: Accedere a informazioni complete su ciascun namespace, tra cui nome, descrizione, etichette e quote di risorse.</li>
+<li>Filtrare e cercare i namespace: Trovare rapidamente i namespace specifici utilizzando criteri di filtro e ricerca avanzati.</li>
+</ul>
+<p>Per accedere alla funzionalità bisogna selezionare dal menù di Inventory la voce “Kubernetes”, che elenca i cluster e le risorse Kubernetes presenti nei sottosistemi configurati. La voce “Clusters” elenca invece i cluster degli altri provider, per i quali l’esplorazione dei namespace non è disponibile; la pagina è divisa nei tab “Clusters” e “Nodes”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image113.png" /><figcaption>Accesso alla funzionalità di cluster explorer</figcaption>
+</figure>
+</p>
+<p>All’ interno della pagina verrà visualizzata la lista dei cluster presenti all’ interno dei sottosistemi configurati nel sistema, cliccando su uno di essi si aprirà una modale con i dettagli generali del cluster .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image114.png" /><figcaption>Finestra di dettaglio del cluster</figcaption>
+</figure>
+</p>
+<p>Possiamo notare che in basso a destra della modale sono presenti i pulsanti “Più Dettagli” e “Cluster Explorer”: premendo quest’ultimo verremo reindirizzati alla dashboard del cluster. È possibile accedere a questa pagina anche utilizzando la voce “Cluster Explorer” disponibile nel menu contestuale “tre punti” presente per ogni cluster nella lista di risultati.</p>
+<p>La pagina è organizzata in due tab, “Overview” ed “Explore namespaces”.</p>
+<p>All’interno del tab “Overview” possiamo visualizzare il numero di namespace, di nodi, di pod e di pod in esecuzione, insieme a un grafico che rappresenta la distribuzione dei namespace all’interno del cluster; sulla destra viene visualizzata la legenda dei namespace con il numero di pod attivi.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image115.png" /><figcaption>Dashboard del “cluster explorer”</figcaption>
+</figure>
+</p>
+<p>Possiamo scendere nel dettaglio dei namespace utilizzando diversi componenti nella pagina:</p>
+<p>è possibile cliccare sul pulsante in alto a destra “Explore namespaces” o cliccare sul numero di namespace visualizzato in alto a sinistra per visualizzare la pagina di esplorazione dei namespace senza filtri, se vogliamo visualizzare direttamente il dettaglio di un namespace presente nel grafico è possibile cliccare sulla relativa fetta e la pagina di dettaglio verrà filtrata automaticamente per namespace selezionato.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image116.png" /><figcaption>Pagina "Namespace explorer"</figcaption>
+</figure>
+</p>
+<p>Il campo namespaces presente in alto permette di effettuare una ricerca tra i namespace disponibili inserendo un testo libero. Se viene trovata una corrispondenza, è possibile selezionare il namespace dalla lista così da visualizzarne il dettaglio.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image117.png" /><figcaption>Dettaglio dei namespace</figcaption>
+</figure>
+</p>
+<p>Il contenuto del namespace è suddiviso nelle categorie “Workload”, “Networking”, “Storage” e “Configuration”. Utilizzando i comandi “Freccia in basso” sarà possibile navigare tra le categorie e sotto-categorie di elementi disponibili, infine selezionando un risultato sarà possibile visualizzarne i dettagli nella sezione destra della pagina, che verrà popolata automaticamente con il risultato selezionato sulla sinistra .</p>
+<p>L’elenco degli elementi può essere visualizzato come “Grid” o come “List”, filtrato per nome e, quando i risultati sono numerosi, ampliato con il pulsante “Show more”. Dove previsto, il pannello di destra riporta anche i pod assegnati alla risorsa, con accesso al dettaglio del singolo pod e alla vista delle sue configurazioni, i cui valori possono essere copiati.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image118.png" /><figcaption>Dettagli del contenuto del namespace</figcaption>
+</figure>
+</p>
+<h3 id="funzionalita-what-if">Funzionalità “WHAT IF”</h3>
+<p>Questa funzionalità permette di eseguire delle simulazioni per la migrazione degli asset da un provider a un altro, o all’ interno dello stesso provider in modo da poter confrontare i costi di gestione e mantenimento.</p>
+<p>Per eseguire una simulazione, selezionare dal menù di Inventory la voce ‘What If’ .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image119.png" /><figcaption>Accesso a “What If”</figcaption>
+</figure>
+</p>
+<p>Nella parte alta della pagina sono presenti due riquadri, uno per ciascuna tipologia di simulazione disponibile: “Migrate to another provider”, per confrontare i costi attuali con un altro cloud provider, e “Change resources capacity”, per valutare l’impatto sui costi di un cambio di capacità.</p>
+<p>Più in basso, la sezione “Previous simulations” elenca le simulazioni già salvate. I due tab posti sotto al titolo permettono di filtrare la lista per tipologia di simulazione: all’apertura della pagina è selezionato il tab “Provider Migration”, mentre selezionando il tab “Capacity” viene visualizzata la lista delle simulazioni di cambio capacità delle risorse.</p>
+<p>Per ogni simulazione sono riportati nome, data di creazione e stato, indicato con un semaforo: “Saving” quando la simulazione porta un risparmio, “Neutral” quando i costi sono equivalenti e “Worse” quando i costi aumentano. Si aggiungono la colonna “Destination Providers” nel tab “Provider Migration” e “Duration” in quello “Capacity”.</p>
+<p><img alt="" src="../assets/images/extract/media/image120.png" />
+<figure><img src="../assets/images/extract/media/image121.png" /><figcaption>Pagina di “What If”</figcaption>
+</figure>
+</p>
+<h4 id="scenario-what-if-provider-migration">Scenario “What If”: Provider Migration</h4>
+<p>Per effettuare una simulazione del “What If: Migrate Provider”, cliccare nel riquadro intitolato “Migrate to another provider”</p>
+<p>
+<figure><img src="../assets/images/extract/media/image122.png" /><figcaption>Accesso alla funzionalità "What If: Migrate Provider"</figcaption>
+</figure>
+</p>
+<p>Dopo aver fatto ciò, l’utente si ritrova all’interno della pagina “Start” dello step 1 per la simulazione della migrazione delle risorse da un cloud provider ad un altro.</p>
+<p>A sinistra nel riquadro “Select Resources to migrate”, l’utente può ricercare le risorse tramite tre tipi di filtri tra cui:</p>
+<ul>
+<li>“Search” che consente di cercare una risorsa per nome;</li>
+<li>“Search by Type” di ottenere le risorse tramite la selezione del tipo di risorsa;</li>
+<li>“Search by tags” che consente di ricercare le risorse tramite uno o più tag</li>
+</ul>
+<p>All’interno della tabella delle risorse verranno visualizzate solo risorse che abbiano una relazione nel catalogo</p>
+<p>All’interno della tabella delle risorse, cliccare su una di essa e tramite la tecnica del “drag and drop”, trascinarla a destra, all’interno nel riquadro intitolato “Currently selected”.</p>
+<p>È possibile inserire un numero massimo di tre risorse per simulazione.</p>
+<p>Successivamente, in basso a destra, cliccare sul pulsante “Next”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image123.png" /><figcaption>Scelta delle risorse in cui effettuare la migrazione del provider</figcaption>
+</figure>
+</p>
+<p>Dopo aver fatto ciò, l’utente si ritrova all’interno della pagina “Destination Providers” dello step 2 in cui è possibile cliccare sul checkbox in corrispondenza di uno o più provider ove, in base al tipo di provider selezionato, verrà automaticamente compilato in basso a sinistra il valore nel campo ‘Option selected” con i nomi dei providers selezionati</p>
+<p>Successivamente, in basso a destra, cliccare sul pulsante “Next”, mentre per tornare alla pagina “Start” dello step 1, cliccare sul pulsante “Back”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image124.png" /><figcaption>Scelta del Cloud Provider in cui migrare le risorse</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccato sul pulsante “Next”, l’utente si ritroverà all’interno della pagina dello step 3 intitolato “Details” .</p>
+<p>In questa pagina verranno visualizzate delle card, rispettivamente una per sottosistema selezionato nello step 2.</p>
+<p>In ogni card sono presenti, sulla sinistra, una lista di regioni disponibili per il cloud provider e sulla destra viene visualizzata una sezione vuota.</p>
+<p>Selezionando una o più regioni nella sezione di sinistra (in rosso nella figura) compare a destra un menù per la tipologia di costo (in giallo nella figura): “Consumption” non richiede altri parametri, “Reservation” permette di scegliere il periodo della prenotazione.</p>
+<p>Si possono selezionare fino a tre regioni per provider, come indicato accanto al titolo “REGIONS”; oltre il limite compare un messaggio. Se una combinazione provider/regione non è valida viene mostrato un avviso: i provider evidenziati in arancione, proseguendo, verranno esclusi dalla simulazione.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image125.png" /><figcaption>Selezione della "Regione" e del "Cost Model"</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccato sul pulsante “Next”, l’utente si ritroverà all’interno dello step 4 intitolato “Duration” .</p>
+<p>Dalla pagina “Duration” dello step 4, selezionare un intervallo per la simulazione tra:</p>
+<ul>
+<li>“One Month”</li>
+<li>“Six Months”</li>
+<li>“One Year”</li>
+</ul>
+<p>Per tornare indietro alla pagina “Details”, in basso a destra, cliccare sul pulsante “Back”. Invece, per andare avanti con la simulazione, cliccare sul pulsante “Launch Simulation”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image126.png" /><figcaption>Selezione dell'intervallo di tempo</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccato sul pulsante “Launch Simulation”, l’utente si ritroverà all’interno della pagina “Results” dello step 5 .</p>
+<p>All’interno della pagina “Results”, in alto, è possibile visualizzare il riquadro “Simulation parameters” che contiene un riepilogo dei parametri utilizzati. (in giallo nella figura)</p>
+<p>Sotto il riquadro “Summary”,sono presenti diverse sezioni, una per provider di destinazione (in rosso nella figura) e all’ interno potremo visualizzare la lista delle risorse che possono essere migrate sul provider (in verde nella figura), cliccando su una di essere verrà visualizzato un grafico ad istogrammi  in questo grafico possiamo
+notare:</p>
+<ul>
+<li>Una linea parallela all’asse X che indica il costo attuale della risorsa.</li>
+<li>Una serie di barre (una per ogni regione e tipologia di costo selezionata) che avranno colore rosso quando il prezzo di destinazione è superiore a quello di partenza o verde quando il prezzo è inferiore al costo attuale della risorsa, passando il mouse su una di esse verrà visualizzato il suo riferimento.</li>
+<li>Una tabella riassuntiva delle tipologie di costo selezionate, che viene utilizzata per generare il grafico a barre, con i costi stimati, la differenza di costo e la percentuale di risparmio.</li>
+</ul>
+<p>È possibile visualizzare i dettagli per le altre simulazioni (in viola nella figura) utilizzando la procedura appena descritta. Se la simulazione non produce risultati utilizzabili viene mostrato un messaggio dedicato.</p>
+<p>Per uscire dalla simulazione senza salvare, in basso a destra, cliccare sul pulsante “Close”.</p>
+<p>Per salvare la simulazione, cliccare sul pulsante “Save” accanto al pulsante “Close”, e poi cliccare su “Confirm”.</p>
+<p>Dopo aver cliccato un pulsante, l’utente viene reindirizzato nella pagina di “What If”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image127.png" /><figcaption>Pagina dei risultati della simulazione WHAT IF</figcaption>
+</figure>
+</p>
+<p>
+<figure><img src="../assets/images/extract/media/image128.png" /><figcaption>Tabella riassuntiva della/e risorse</figcaption>
+</figure>
+</p>
+<p>È possibile aggiornare e eseguire nuovamente una simulazione senza dover reinserire tutti i dati.</p>
+<p>Per farlo cliccare in corrispondenza della riga da modificare nella lista delle simulazioni precedenti, a questo punto l’utente verrà reindirizzato allo step 1 della simulazione, dove tutti gli step sono stati precompilati utilizzando i parametri salvati.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image129.png" /><figcaption>Avvio per l'aggiornamento della simulazione di tipo "Migrate to another provider"</figcaption>
+</figure>
+</p>
+<h4 id="scenario-what-if-change-resource-capacity">Scenario “What If”: Change Resource Capacity</h4>
+<p>Questa funzionalità permette di confrontare i costi di una risorsa in caso di modifica delle caratteristiche tecniche.</p>
+<p>Sempre dalla pagina di “What If”, cliccare sul riquadro “Change resources capacity“.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image130.png" /><figcaption>Accesso alla funzionalità "What If: Change resources capacity"</figcaption>
+</figure>
+</p>
+<p>Dopo aver fatto ciò, l’utente si ritroverà all’interno della pagina “Start” dello step 1</p>
+<p>A sinistra nel riquadro “Select Resources to change”, l’utente può ricercare le risorse tramite tre tipi di filtri tra cui:</p>
+<ul>
+<li>“Search” che consente di cercare una risorsa per nome;</li>
+<li>“Search by Type” che consente di ottenere le risorse tramite la selezione del tipo di risorsa;</li>
+<li>“Search by tags” che consente di ricercare le risorse tramite uno o più tag associato alle suddette.</li>
+</ul>
+<p>Nella tabella delle risorse verranno riportate solo risorse che, all’interno del catalogo Movincloud, abbiamo più di una “Relazione” con size differenti ma appartenenti alla stessa regione, stesso tipo di prezzo e sistema operativo.</p>
+<p>In basso a sinistra, è presente la tabella delle risorse, che può essere filtrata in base ai parametri inseriti nel o nei filtri. All’interno della tabella delle risorse, cliccare su una di essa e tramite la tecnica del “drag and drop”, trascinarla a destra, all’interno nel riquadro intitolato “Currently selected:”.</p>
+<p>È possibile inserire un numero massimo di tre risorse per simulazione.</p>
+<p>Successivamente, in basso a destra, cliccare sul pulsante “Next”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image131.png" /><figcaption>Selezione delle risorse da cui modificare le capacità</figcaption>
+</figure>
+</p>
+<p>Dopo aver fatto ciò, l’utente si ritrova all’interno della pagina “Resource Provider” dello step 2 in cui è possibile modificare la size di una o più risorse .</p>
+<p>All’interno della pagina “Resource Provider” dello step 2, in corrispondenza di una risorsa, cliccare sul menu a tendina della colonna “Size” e selezionare una size diversa da quella iniziale tra quelle disponibili, per le quali vengono indicati numero di CPU e RAM. Se per la risorsa non esistono size alternative viene mostrato un messaggio dedicato.</p>
+<p>Dopodiché, in basso a destra, cliccare sul pulsante “Next” per proseguire la simulazione.</p>
+<p>Per tornare alla pagina “Start” dello step 1, cliccare sul pulsante “Back”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image132.png" /><figcaption>Modifica della size di una risorsa</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccato sul pulsante “Next”, l’utente si ritroverà all’interno della pagina “Duration” dello step 3 .</p>
+<p>All’interno della suddetta pagina, è necessario selezionare un intervallo per la simulazione.</p>
+<p>Dopodiché, in basso a destra, cliccare sul pulsante “Launch Simulation”.</p>
+<p>Per tornare indietro, cliccare sul pulsante “Back”, in questo modo l’utente si ritrova all’interno della pagina “Resource Provider” dello step 2.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image133.png" /><figcaption>Selezione dell'intervallo per la simulazione</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccato sul pulsante “Launch Simulation”, l’utente si ritrova all’interno della pagina “Results dello step 4</p>
+<p>All’interno della pagina “Results”, in alto è presente il riquadro “Summary” che consiglia se modificare la size delle risorse. Sotto, è presente un grafico di istogrammi, in cui la barra viola rappresenta i costi attuali, mentre la barra verde rappresenta i costi target, seguito dalla tabella con vecchia e nuova size, costi stimati e percentuale di risparmio.</p>
+<p>Per salvare la simulazione, cliccare sul pulsante “Save” accanto al pulsante “Close”, e poi cliccare su “Confirm”. Fatto ciò, l’utente viene reindirizzato nella pagina di “What If”.</p>
+<p>Per uscire dalla simulazione senza salvare la suddetta, in basso a destra, cliccare sul pulsante “Close”. Fatto ciò, l’utente si ritrova all’interno della pagina “What If”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image136.png" /><figcaption>Parametri di configurazione e consiglio sulla simulazione</figcaption>
+</figure>
+</p>
+<h4 id="esportazione-scenario-what-if">Esportazione scenario What If</h4>
+<p>Ogni simulazione salvata può essere esportata in formato PDF, CSV o JSON; l’export è disponibile per entrambe le tipologie di simulazione.</p>
+<p>All’interno della pagina di “What If”, nella sezione “Previous simulations”, selezionare il tab della tipologia desiderata: “Provider Migration” oppure “Capacity”.</p>
+<p>In corrispondenza della simulazione da esportare, nella colonna “Export”, cliccare sul pulsante con l’icona di download.</p>
+<p>A questo punto si aprirà un sotto-menu con i tre formati disponibili: “Pdf”, “Csv” e “Json”. Selezionando una voce, il file viene generato dal sistema e scaricato automaticamente.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image137.png" /><figcaption>Export della simulazione</figcaption>
+</figure>
+</p>
+<p>Sempre per una simulazione, di entrambe le tipologie, è possibile effettuare la stampa della suddetta.</p>
+<p>In corrispondenza di una simulazione, cliccare sul kebab menu, e a quel punto cliccare sull'opzione “Print” .</p>
+<p>A questo punto, apparirà una modale dell’anteprima del documento da stampare. Infine, cliccare sul pulsante “Stampa” per avviare la stampa del documento.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image138.png" /><figcaption>Stampa della simulazione</figcaption>
+</figure>
+</p>
+<p>In corrispondenza di una simulazione, cliccare sul kebab menu.</p>
+<p>Dalla lista delle opzioni, cliccare su “Delete” .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image139.png" /><figcaption>Opzione per eliminare una simulazione</figcaption>
+</figure>
+</p>
+<p>Dopo aver cliccare sull'opzione “Delete”, apparirà una modale in cui è necessario confermare l’eliminazione della simulazione cliccando sul pulsante “Yes”</p>
+<p>Fatto ciò, la simulazione non è più presene all’interno della tabella.</p>
+<p>Se invece non si vuole dare la conferma per l’eliminazione della simulazione, cliccare sul pulsante “No”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image140.png" /><figcaption>Conferma dell'eliminazione della simulazione</figcaption>
+</figure>
+</p>
+<h3 id="strumenti-di-reportistica">Strumenti di reportistica</h3>
+<p>La funzionalità di reportistica, specifica per funzionalità, permette di generare dei report globali delle informazioni disponibili per i vari
+provider, all’ interno delle pagine verrà data anche la possibilità di creare dei file per facilitare la condivisione delle informazioni.</p>
+<p>Per accedere alla funzionalità, selezionare dal menù di Inventory la voce “Reports”</p>
+<p>
+<figure><img src="../assets/images/extract/media/image141.png" /><figcaption>Accesso al report di Catalogo</figcaption>
+</figure>
+</p>
+<h4 id="tipologie-di-report-disponibili">Tipologie di report disponibili</h4>
+<ul>
+<li><strong>INVENTORY Summary</strong> – Sommario sulla quantità delle principali risorse d'inventario in base alla combinazione provider/sottosistema selezionata.</li>
+</ul>
+<h4 id="creazione-di-un-report">Creazione di un report</h4>
+<p>In alto sulla destra della pagina possiamo cliccare sul pulsante “New Report” per avviare la creazione di un report, nello specifico viene visualizzata una modale che contiene la lista delle tipologie di report disponibili.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image142.png" /><figcaption>Creazione nuovo report</figcaption>
+</figure>
+</p>
+<p>Una volta selezionata la tipologia di report cliccare sul pulsante “Configure” per selezionare i provider da includere nel report, nella finestra appena aperta troviamo il campo “Provider” che permette di selezionare uno o più provider preesistenti nel sistema, successivamente è possibile selezionare uno o più sottosistemi da includere nel report, se non vengono selezionati dei provider non sarà possibile selezione nessun sottosistema. Infine è presente una sezione “tag” per includere le sole risorse che presentano il tag inserito</p>
+<p>I campi della sezione “Report Data” dipendono dalla tipologia di report: per l’INVENTORY Summary sono “Provider”, “Subsystem” e “Tags”, più “Date Range” se la tipologia prevede un intervallo di date. La scelta di un intervallo temporale predefinito è disponibile solo per i report ricorrenti.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image143.png" /><figcaption>Configurazione del report</figcaption>
+</figure>
+</p>
+<p>A questo punto l'utente può scegliere tra due diverse azioni:</p>
+<ul>
+<li>Creare un report statico che verrà salvato nel sistema.</li>
+<li>Programmare una schedula che generi il report periodicamente.</li>
+</ul>
+<p>Per confermare la creazione di un report statico verificare che per il campo “Report type” sia stato selezionato “One-Shot” e cliccare il pulsante “Submit” presente in basso.</p>
+<p>Dopo un periodo di caricamento sarà possibile visualizzare nella lista il report appena generato .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image144.png" /><figcaption>Lista dei report effettuati</figcaption>
+</figure>
+</p>
+<h5 id="schedulazione-del-report">Schedulazione del report</h5>
+<p>Se invece si vuole programmare l’esecuzione dei report automatica sarà necessario selezionare “Recurring” per il campo “Report Type”, in questo caso la finestra si aggiorna per mostrare i parametri aggiuntivi per la configurazione del report periodico .</p>
+<p>I parametri da inserire sono:</p>
+<ul>
+<li>Schedule Dates Mode: nella sezione “Report Data”, indica quali dati includere in ogni invio: un intervallo predefinito (“Time Period”), gli ultimi N giorni (“Last N days”) oppure date fisse (“Fixed Dates”).</li>
+<li>Period: permette di selezionare la frequenza di invio del report (oraria, giornaliera, ...); scegliendo “Custom” è possibile inserire direttamente un’espressione Cron, che viene validata dal sistema.</li>
+<li>Data e orario della prima schedulazione, con la possibilità di inviare subito la prima occorrenza.</li>
+<li>Data e orario di fine schedulazione, oppure l’opzione per non impostare una data di fine.</li>
+<li>"Receive only if not empty" se selezionato il file non verrà inviato quando all interno non sono presenti informazioni</li>
+<li>"Report's language": permette di selezionare la lingua utilizzata nel report.</li>
+<li>File format: permette di selezionare una o più tipologie di file da includere nella mail.</li>
+<li>User E-mails: permette di inserire una mail alla quale inviare i report, dopo aver inserito una mail è necessario premere “Invio” sulla tastiera per confermarne l’inserimento, una volta premuto la mail appena inserita passerà nel box in fondo e il campo verrà svuotato per permettere l’inserimento, se necessario, di una nuova mail.</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image145.png" /><figcaption>Parametri dei report schedulati</figcaption>
+</figure>
+</p>
+<p>Avendo configurato tutti i parametri il pulsante “Submit” diventerà cliccabile, cliccarlo per confermare l’inserimento e dopo un periodo di caricamento sarà possibile visualizzare nella lista il report appena generato.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image144.png" /><figcaption>Lista dei report effettuati</figcaption>
+</figure>
+</p>
+<h5 id="lista-dei-report-schedulati">Lista dei report schedulati</h5>
+<p>Per visualizzare la lista dei report schedulati, selezionare il tab “Scheduled” presente in alto nella pagina dei report; il tab “Ready” mostra invece i report già generati
+.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image146.png" /><figcaption>Lista dei report schedulati</figcaption>
+</figure>
+</p>
+<p>In questa pagina troviamo la lista e le relative informazioni dei report schedulati presenti nel sistema, per ogni risultato è possibile, cliccando il pulsante “Tre punti” sulla destra sarà possibile effettuare le seguenti operazioni:</p>
+<ul>
+<li>Visualizzare l’ ultimo report generato .</li>
+<li>Editare le impostazioni della schedula, non sarà possibile modificare i provider o sottosistemi selezionati.</li>
+<li>Sospendere o riattivare l’invio delle e-mail, con le opzioni “Disable schedule” e “Enable schedule”.</li>
+<li>Eliminare la schedula per interrompere l’invio delle e-mail.</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image147.png" /><figcaption>Modifica di una schedule</figcaption>
+</figure>
+</p>
+<h5 id="utilizzo-dei-report">Utilizzo dei report</h5>
+<p>Cliccando sulla riga di un report statico, o utilizzando il pulsante “Show report” disponibile per i report schedulati sarà possibile visualizzare la pagina di dettaglio del report selezionato .</p>
+<p>All’interno del sommario del report dell’Inventory è presente la sezione “Stats” in cui sono presenti il numero dei dischi, delle interfacce, delle reti e delle virtual machines appartenenti al provider selezionato.</p>
+<p>Sotto la sezione “Stats”, sono presenti i filtri usati dall'utente per generare il report.</p>
+<p>Sotto i filtri, è presente la tabella riassuntiva delle risorse appartenenti ai provider. A destra sono presenti due pulsanti: “PRINT” ed “EXPORT”. Se il report contiene troppe righe per essere visualizzato interamente a schermo, un avviso invita a scaricare il file per consultarlo per intero.</p>
+<p>Cliccando sul pulsante “PRINT”, appare una modale di anteprima della stampa. Per stampare il report, cliccare sul pulsante in basso a destra “Stampa”, a questo punto si avvierà la stampa del suddetto.</p>
+<p>Cliccando sul pulsante “EXPORT”, è possibile esportare il report in formato “.csv”, “. json” o “.pdf”.</p>
+<p>Per tornare alla lista dei report, in basso a destra, cliccare sul pulsante “CLOSE” oppure in alto a sinistra cliccare sulla freccia che punta verso la sinistra, accanto al titolo del report.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image148.png" /><figcaption>Dettagli dei report</figcaption>
+</figure>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1626 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vostro-sito.it/it/Gestione%20Tenant/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Tenants - Documentazione Movincloud (IT)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tenants" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-header__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentazione Movincloud (IT)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tenants
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-nav__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Documentazione Movincloud (IT)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Home'></span> Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Dashboard/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Authentication/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Gestione Tenant/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Admin'></span> Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catalog/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Monitoring/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Costs e Usage/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Money'></span> Costs & Usage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Backup Disaster Recovery/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Funzionalità condivise/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Service Detail Design/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/finopsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/provisioningAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory / Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/absAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abstraction Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmreportAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmcostsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmmonitoringAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmsecurityAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmserviceAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/siemAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SIEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/txmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/tenantAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/api/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service detail design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Movincloud_SUM_it.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--PDF'></span> Versione PDF completa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Getting started/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--DependencyAdd'></span> Installazione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#creazione-di-un-nuovo-tenant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione di un nuovo tenant
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creazione di un nuovo tenant">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#visualizzazione-modifica-ed-eliminazione-di-un-tenant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualizzazione, Modifica ed Eliminazione di un tenant
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creazione-tenant-e-sottosistemi-automatizzata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione tenant e sottosistemi automatizzata
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creazione tenant e sottosistemi automatizzata">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import-di-tenants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import di Tenants
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-di-sottosistemi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import di Sottosistemi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cataloghi-common" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cataloghi "Common"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cataloghi &#34;Common&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inserimento-nuovo-listino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inserimento nuovo listino
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modifica-validita-e-eliminazione-dei-listini" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifica validità e eliminazione dei listini
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changelog-delle-modifiche-ai-listini" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changelog delle modifiche ai listini
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#strumenti-di-reportistica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Strumenti di reportistica
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Strumenti di reportistica">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tipologie-di-report-disponibili" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipologie di report disponibili
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creazione-di-un-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione di un report
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="tenants">Tenants</h1>
+<p>La Movincloud è stata sviluppata come soluzione Multi-Tenant, ciò offre maggiore sicurezza, personalizzazione, flessibilità e scalabilità, con un'amministrazione più efficiente e costi ridotti.</p>
+<p>Per permettere all’utente di gestire i tenant presenti nell’infrastruttura è stata resa disponibile la funzionalità “Tenant”, funzionalità disponibile non a tutti ma solo per gli utenti abilitati alla Gestione del servizio</p>
+<p>Per accedere alla funzionalità, in alto a sinistra cliccare sul pulsante bento. Dopodiché, cliccare su “Tenant”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image31.png" /><figcaption>Accesso alla gestione Tenant</figcaption>
+</figure>
+</p>
+<h3 id="creazione-di-un-nuovo-tenant">Creazione di un nuovo tenant</h3>
+<p>A questo punto, l’utente si ritrova all’interno della pagina del tab “Tenant” che contiene la lista dei tenant configurati sul sistema, per aggiungere un nuovo tenant cliccare il “menu” disponibile in alto a destra e selezionare la voce “+ Add”,.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image32.png" /><figcaption>Aggiungi nuovo tenant</figcaption>
+</figure>
+</p>
+<p>Una volta premuto viene visualizzata la pagina di configurazione nuovo tenant  divisa in tre sezioni:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image33.png" /><figcaption>Form di creazione nuovo tenant</figcaption>
+</figure>
+</p>
+<ol>
+<li>Parametri generali:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th><strong>Nome</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Obbligatorio</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tenant ID</td>
+<td>ID univoco del nuovo tenant</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Tenant Name</td>
+<td>Nome del tenant che verrà visualizzato all’ utente</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>Una descrizione del tenant</td>
+<td>x</td>
+</tr>
+<tr>
+<td>MarketPlace Subscription ID</td>
+<td>l’id ricevuto dal marketplace Azure alla sottoscrizione del servizio</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Data persistence:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th><strong>Nome</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Obbligatorio</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inventory</td>
+<td>Indica il numero di giorni per cui i dati relativi all ‘inventario saranno conservati nelle collections presenti su DB</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Indica il numero di giorni per cui i dati relativi ai costi saranno conservati nelle collections presenti su DB</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Indica il numero di giorni per cui i dati relativi al monitoring saranno conservati nelle collections presenti su DB</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>Indica il numero di giorni per cui i dati relativi alla security saranno conservati nelle collections presenti su DB</td>
+<td>x</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Init Catalog</li>
+</ol>
+<p>In questa sezione è possibile selezionare gli elementi di catalogo che
+verranno copiati automaticamente sul nuovo tenant.</p>
+<p>La sezione iniziale (1) permette di scegliere una sola opzione tra:</p>
+<ul>
+<li>Empty Catalog: lasciare il catalogo vuoto senza eseguire nessuna copia di informazioni.</li>
+<li>Copy Catalog from Default Tenant: indica che il tenant dal quale recuperare le informazioni da copiare sia il tenant di Default.</li>
+<li>Copy Catalog from other Tenant: se viene selezionato nella sezione in basso verrà visualizzato un nuovo campo contenente la lista dei tenant disponibili così da permette la selezione del tenant dal quale recuperare le informazioni da copiare.</li>
+</ul>
+<p>Successivamente è possibile compilare la sezione successiva (2) inserendo i campi non obbligatori:</p>
+<ul>
+<li><strong>Providers</strong>: lista dei provider configurati nel tenant di partenza, selezionando uno o più provider ne verranno copiati gli elementi di catalogo nel nuovo tenant.</li>
+<li><strong>Copy Movincloud Catalog</strong>: se attivato tutti gli elementi presenti nel catalogo Movincloud verranno aggiunti al nuovo tenant.</li>
+<li><strong>Copy Services</strong>: se attivato tutti gli elementi presenti nel catalogo Movincloud verranno aggiunti al nuovo tenant.</li>
+<li><strong>Copy Custom Services</strong>: se attivato i servizi custom disponibili sul tenant verranno aggiunti al nuovo tenant.</li>
+<li>
+<p><strong>Copy Blueprints</strong>: se attivato tutte le Blueprint disponibili verranno aggiunte al nuovo tenant.</p>
+</li>
+<li>
+<p>Association Catalog</p>
+</li>
+</ul>
+<p>In questa sezione è possibile selezionare il flag per abilitare il tenant all' utilizzo dei listini "Common" analizzati in seguito.
+Selezionando questo campo non sarà piu necessario definire un catalogo specifico per il tenant, esso erediterà i listini comuni.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image34.png" /><figcaption>Sezione di inizializzazione catalogo</figcaption>
+</figure>
+</p>
+<p>Per confermare l’inserimento del nuovo tenant cliccare il pulsante “Save” presente in basso a destra, dopo aver aspettato il caricamento verrà visualizzato un messaggio di conferma creazione e l’utente verrà riportato nella lista dei tenant dove sarà presente il nuovo tenant appena creato.</p>
+<h4 id="visualizzazione-modifica-ed-eliminazione-di-un-tenant">Visualizzazione, Modifica ed Eliminazione di un tenant</h4>
+<p>Nella lista dei tenant, in corrispondenza di ogni risultato è presente un “menù” con tre pulsanti:</p>
+<ul>
+<li>“Show”: permette la visualizzazione delle info sul tenant (indicato con una freccia rossa nell’ immagine).</li>
+<li>“Edit”: permette la modifica delle informazioni base del tenant (indicato con una freccia gialla nell’ immagine).</li>
+<li>“Delete”: permette l’eliminazione dell’utente dopo aver cliccato
+  “conferma” nella modale visualizzata (indicato con una freccia viola nell’immagine).</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image35.png" /><figcaption>Pulsanti di controllo</figcaption>
+</figure>
+</p>
+<h3 id="creazione-tenant-e-sottosistemi-automatizzata">Creazione tenant e sottosistemi automatizzata</h3>
+<p>Viene data la possibilità all' utente di automatizzare l'import di tenant e sottosistemi per velocizzare le operazioni di "onboarding".
+Per accedere alla funzionalità è necessario cliccare il tab "import" disponibile in alto nella funzionalità "Tenants"</p>
+<p>
+<figure><img src="../assets/images/extract/media/082425001.png" /><figcaption>Funzionalità di import tenant</figcaption>
+</figure>
+</p>
+<p>Al centro della pagina troviamo un menu contestuale che permette la selezione della tipologia di import (Tenant o sottosistemi)</p>
+<p>Analizziamo nel dettaglio le 2 pagine.</p>
+<h4 id="import-di-tenants">Import di Tenants</h4>
+<p>La funzionalità è composta da 2 sezioni:</p>
+<ol>
+<li>La sezione "upload file" dove è possibile inserire un file in formato .xlsx (del quale possiamo scaricare un esempio utilizzando il tasto dedicato) {in rosso nella figura}</li>
+<li>La sezione "configurazione" dove è possibile selezionare i parametri condivisi tra i tenant (in giallo nella figura), come descritto nella sezione (<a href="#creazione-di-un-nuovo-tenant">Creazione di un nuovo tenant</a>).</li>
+</ol>
+<p>Una volta inserite tutte le informazioni è possibile cliccare il pulsante "import"  (in verde nella figura) per validare il file inserito e iniziare il processo di import.</p>
+<p>
+<figure><img src="../assets/images/extract/media/082425002.png" /><figcaption>Parametri di configurazione dei tenant</figcaption>
+</figure>
+</p>
+<p>Dopo alcuni minuti è possibile utilizzare il pulsante "Results" (in rosa nell' immagine) per visualizzare il dettaglio delle operazioni eseguite dalla Movincloud.</p>
+<p>
+<figure><img src="../assets/images/extract/media/090425001.png" /><figcaption>Risultati degli import effettuati</figcaption>
+</figure>
+</p>
+<h4 id="import-di-sottosistemi">Import di Sottosistemi</h4>
+<p>Per accedere alla funzionalità di import sottosistemi bisogna cliccare sul tab "subsystems" disponibile nella pagina di "import"</p>
+<p>
+<figure><img src="../assets/images/extract/media/082425003.png" /><figcaption>Funzionalità di import sottosistemi</figcaption>
+</figure>
+</p>
+<p>La funzionalità è composta da 2 sezioni:</p>
+<ol>
+<li>La sezione "upload file" dove è possibile inserire un file in formato .xlsx (del quale possiamo scaricare un esempio utilizzando il tasto dedicato).</li>
+<li>La selezione della tipologia di provider da importare</li>
+</ol>
+<p>Una volta inseriti file e verificato che il provider sia compatibile è possibile cliccare il pulsante "import"  (in verde nella figura) per validare il file inserito e iniziare il processo di import.</p>
+<p>
+<figure><img src="../assets/images/extract/media/082425004.png" /><figcaption>Funzionalità di import tenant e sottosistemi</figcaption>
+</figure>
+</p>
+<p>Dopo alcuni minuti è possibile utilizzare il pulsante "Results" (in rosa nell' immagine) per visualizzare il dettaglio delle operazioni eseguite dalla Movincloud.</p>
+<p>
+<figure><img src="../assets/images/extract/media/090425001.png" /><figcaption>Risultati degli import effettuati</figcaption>
+</figure>
+</p>
+<h3 id="cataloghi-common">Cataloghi "Common"</h3>
+<p>Viene data la possibilità all' utente di importare una serie di cataloghi per gli SKU o le risorse, che verranno poi utilizzati da tutti i tenant che hanno il <a href="#creazione-di-un-nuovo-tenant">flag abilitato</a>.</p>
+<p>Per procedere con l'inserimento dei listini è possibile accedere alla pagina "Price list" disponibile sul modulo di amministrazione tenant</p>
+<p>
+<figure><img src="../assets/images/extract/media/250530001.png" /><figcaption>Accesso a importazione cataloghi</figcaption>
+</figure>
+</p>
+<p>Una volta all' interno della pagina. per visualizzare i dati, possiamo utilizzare il filtro "Provider" per selezionare la tipologia di provider del quale verificare lo stato dei listini.</p>
+<p>
+<figure><img src="../assets/images/extract/media/250530002.png" /><figcaption>Filtro per provider</figcaption>
+</figure>
+</p>
+<p>Possiamo utilizzare gli altri filtri presenti in pagina per:</p>
+<ul>
+<li>Visualizzare i dati di un anno specifico (filtro "Data")</li>
+<li>Visualizzare i cataloghi specifici per tenant selezionato (Filtro "tenant")</li>
+</ul>
+<p>Per visualizzare i dati è necessario selezionare una sola tipologia di provider, cosi da visualizzare il calendario e la lista di listini applicati per un dato anno al tenant specificato e/o common.</p>
+<p>All' interno della pagina troviamo la lista dei listini importati con il loro periodo di validità, per ogni riga viene indicato inoltre un colore, questo colore permette di identificare il listino nella sezione grafica sulla sinistra, questo calendario facilità l'individuazione dei periodi non coperti dal listino.</p>
+<p>Viene visualizzata inoltre la lista dei listini "inattivi" che sono stati sostituiti in precedenza.</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625001.png" /><figcaption>Listini inattivi</figcaption>
+</figure>
+</p>
+<h4 id="inserimento-nuovo-listino">Inserimento nuovo listino</h4>
+<p>Per inserire un nuovo listino è necessario cliccare l’ “hamburger menu” disponibile in alto a destra nella pagina delle risorse di catalogo e selezionare la voce “Import Catalogue”</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625002.png" /><figcaption>Accesso all "Importazione pianificata del catalogo"</figcaption>
+</figure>
+</p>
+<p>Nella modale sono presenti tre parametri:</p>
+<ul>
+<li>Tenant: selezionare il tenant sul quale effettuare l'upload.</li>
+<li>Provider: Selezionare il provider relativo al listino che verrà inserito.</li>
+<li>Valid From: è possibile indicare una data di inizio validità del listino, nel giorno indicato in questa variabile il sistema aggiornerà automaticamente le risorse di catalogo per adeguarle al nuovo listino.</li>
+</ul>
+<p>Se necessario l'utente può inserire un listino "common to all tenants" che verrà utilizzato da tutti i tenant configurati che contengano sistemi del provider di riferimento.</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625003.png" /><figcaption>Campi obbligatori per l'importazione</figcaption>
+</figure>
+</p>
+<p>Inoltre sotto i parametri sono presenti due sezioni per l’upload del file, cliccando sul primo quadrato a sinistra sarà possibile selezionare un file di tipo “XLS” che contiene tutte le risorse da mappare.<br />
+Cliccando sul secondo quadrato sarà possibile inserire un file di mappatura, seguendo le informazioni mostrate nella sezione “Aiuto” indicata con una icona “Punto di domanda”, cliccando su di essa verrà aperto un box, sotto le sezioni per l’upload che contiene tutte le informazioni relative al file di mapping da inserire .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image190.png" /><figcaption>Messaggio di aiuto per il file di Mapping</figcaption>
+</figure>
+</p>
+<p>Dopo aver inserito tutti i parametri sarà possibile cliccare il tasto salva in basso, e verremo riportati nella pagina precedente che, dopo l'importazione visualizzerà il nuovo listino inserito.</p>
+<h4 id="modifica-validita-e-eliminazione-dei-listini">Modifica validità e eliminazione dei listini</h4>
+<p>Per modificare un listino è necessario cliccare il menu in corrispondenza della riga della tabella contenente il listino, come indicato in figura, successivamente selezionare la voce edit per visualizzare la maschera di modifica</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625005.png" /><figcaption>Edit di un listino</figcaption>
+</figure>
+</p>
+<p>All'interno della finestra è possibile modificare la data di validità del listino, sia per ridurne sia per estenderne la durata.
+Se si seleziona l'opzione "Indefinite time", il listino resterà valido fino all'inserimento di un nuovo listino. A quel punto, il listino con validità indefinita verrà automaticamente disattivato e considerato valido fino al giorno di attivazione del nuovo listino.</p>
+<p>Dopo l’aggiornamento, è necessario eseguire un refresh dei costi sui tenant coinvolti, in modo da calcolare correttamente il prezzo cliente in base ai listini aggiornati.</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625006.png" /><figcaption>Edit della validità di un listino</figcaption>
+</figure>
+</p>
+<p>All’utente è inoltre data la possibilità di eliminare un listino. In questo caso, il periodo precedentemente coperto da quel listino rimarrà scoperto, ovvero senza una tariffa associata.</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625007.png" /><figcaption>Eliminazione listino</figcaption>
+</figure>
+</p>
+<h3 id="changelog-delle-modifiche-ai-listini">Changelog delle modifiche ai listini</h3>
+<p>Utilizzando il tab "Price list changelog" disponibile in alto nella sezione "tenant administration" è possibile visualizzare una lista di operazioni effettuate sui listini  con indicazione delle date utilizzate per l'importazione e l'utenza di riferimento che ha effettuato le modifiche.</p>
+<p>
+<figure><img src="../assets/images/extract/media/300625004.png" /><figcaption>Dettaglio dell' errore</figcaption>
+</figure>
+</p>
+<p>Utilizzando il filtro disponibile in pagina possiamo visualizzare i dati di un solo tenant selezionato.</p>
+<h3 id="strumenti-di-reportistica">Strumenti di reportistica</h3>
+<p>La funzionalità di reportistica, specifica per funzionalità, permette di generare dei report globali delle informazioni disponibili per i vari
+provider, all’ interno delle pagine verrà data anche la possibilità di creare dei file per facilitare la condivisione delle informazioni.</p>
+<p>Per accedere alla funzionalità, sopra il path del breadcrumb, cliccare sul tab “Reports”</p>
+<p>
+<figure><img src="../assets/images/extract/media/image141.png" /><figcaption>Accesso al report di Catalogo</figcaption>
+</figure>
+</p>
+<h4 id="tipologie-di-report-disponibili">Tipologie di report disponibili</h4>
+<ul>
+<li><strong>SKU non a Listino</strong> – Elenco delle SKU , che hanno generato costi (recuperate tramite la funzionalità costi per ogni provider) che non sono presenti  nel listino prezzi inserito nella sezione "listini".</li>
+</ul>
+<h4 id="creazione-di-un-report">Creazione di un report</h4>
+<p>In alto sulla destra della pagina possiamo cliccare sul pulsante “New Report” per avviare la creazione di un report, nello specifico viene visualizzata una modale che contiene la lista delle tipologie di report disponibili.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image142.png" /><figcaption>Creazione nuovo report</figcaption>
+</figure>
+</p>
+<p>Una volta selezionata la tipologia di report cliccare sul pulsante “Configure” per selezionare i provider da includere nel report, nella finestra appena aperta troviamo il campo “Provider” che permette di selezionare uno o più provider preesistenti nel sistema, successivamente è possibile selezionare uno o più sottosistemi da includere nel report, se non vengono selezionati dei provider non sarà possibile selezione nessun sottosistema. Infine è presente una sezione “tag” per includere le sole risorse che presentano il tag inserito</p>
+<p>
+<figure><img src="../assets/images/extract/media/image143.png" /><figcaption>Configurazione del report</figcaption>
+</figure>
+</p>
+<p>Per confermare la creazione di un report statico verificare che per il campo “Report type” sia stato selezionato “One-Shot” e cliccare il pulsante “Submit” presente in basso.</p>
+<p>Dopo un periodo di caricamento sarà possibile visualizzare nella lista il report appena generato .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image144.png" /><figcaption>Lista dei report effettuati</figcaption>
+</figure>
+</p>
+<div class="no-print">
+
+Rimosso nella release 8.0.0
+
+### Sincronizzazione dei cataloghi tra tenant differenti
+
+Viene implementata, all’interno della Movincloud una funzionalità che permette all’utente di copiare un listino caricato precedentemente utilizzando un file XML nella funzionalità di catalogo, per farlo è necessario cliccare in corrispondenza del tenant di destinazione e cliccare la voce “Associate tenant”.
+
+![Funzionalità di associazione cataloghi](assets/images/extract/media/image36.png)
+
+Verrà visualizzata una finestra che mostra la lista dei listini precedentemente associati. In basso, cliccando sul pulsante “Associate Catalog”, inizieremo la procedura di associazione.
+
+![Avvio del processo di Associazione](assets/images/extract/media/image37.png)
+
+Il primo step necessario per l’associazione dei listini è la selezione della fonte, in questo caso del tenant che contiene il listino da associare
+
+![Scelta del tenant "Fonte"](assets/images/extract/media/image38.png)
+
+Selezionando il tenant “Fonte” verrà visualizzata a schermo la lista dei listini presenti all’interno del tenant da cui è possibile selezionare uno o più elementi che verranno importati e associati automaticamente cliccando il pulsante “Associate Catalog”.
+
+![Selezione del listino](assets/images/extract/media/image39.png)
+
+Verrà visualizzata una modale di conferma che ci informa di attendere qualche minuto per permettere al sistema di completare le operazioni e verremo riportati alla pagina “tenant”.
+
+![Conferma di avvio del processo di importazione](assets/images/extract/media/image40.png)
+
+Nella lista dei tenant è possibile cliccare sulla riga corrispondente per visualizzare, oltre ai dettagli del tenant, anche la lista con all’interno il nuovo listino che abbiamo importato, sempre in questa pagina è possibile cliccare il tasto “Associate Catalog” per ripetere le operazioni appena descritte.
+
+![Listino importato correttamente](assets/images/extract/media/image41.png)
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

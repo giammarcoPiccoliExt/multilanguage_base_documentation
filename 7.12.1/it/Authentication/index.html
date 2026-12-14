@@ -1,0 +1,1958 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vostro-sito.it/it/Authentication/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Authentication - Documentazione Movincloud (IT)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#authentication" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-header__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentazione Movincloud (IT)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Authentication
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-nav__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Documentazione Movincloud (IT)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Home'></span> Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Dashboard/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Gestione Tenant/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Admin'></span> Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catalog/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Monitoring/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Costs e Usage/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Money'></span> Costs & Usage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Backup Disaster Recovery/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Funzionalità condivise/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Service Detail Design/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/finopsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/provisioningAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory / Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/absAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abstraction Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmreportAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmcostsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmmonitoringAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmsecurityAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmserviceAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/siemAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SIEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/txmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/tenantAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/api/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service detail design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Movincloud_SUM_it.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--PDF'></span> Versione PDF completa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Getting started/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--DependencyAdd'></span> Installazione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#gruppi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gruppi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Gruppi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creazione-gruppi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione Gruppi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gestione-utenti-assegnati-e-attributi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestione utenti assegnati e attributi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visualizzazione-modifica-ed-eliminazione-di-un-gruppo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualizzazione Modifica ed Eliminazione di un Gruppo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#utenti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Utenti
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Utenti">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creazione-nuovi-utenti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione nuovi utenti
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assegnazione-ruoli-e-attributi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assegnazione Ruoli e Attributi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reset-delle-credenziali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reset delle credenziali
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visualizzazione-modifica-ed-eliminazione-di-un-utente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualizzazione modifica ed Eliminazione di un Utente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestione-menu-abilitati-per-utentegruppo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestione menù abilitati per utente/Gruppo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liste-profili-utente-e-attributi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liste profili utente e Attributi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Liste profili utente e Attributi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#attributi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attributi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#amministratore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Amministratore
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gestore-del-servizio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestore del servizio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visualizzatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualizzatore
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autorizzato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autorizzato
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="authentication">Authentication</h1>
+<p>La funzionalità di “Authentication” permette di interagire con lo IAM per modificare la profilatura utenti.</p>
+<p>Per le configurazioni preliminari attenersi alle specifiche indicate nel documento DI-IPSC-81443 inserito nella tabella dei documenti di riferimento.</p>
+<p>Il menu è accessibile dal tasto in alto a destra, come mostrato di seguito.</p>
+<p>In particolare, per accedere alla profilatura utente il menu è “Authentication”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image8.png" /><figcaption>Accesso alla funzionalità Authentication</figcaption>
+</figure>
+</p>
+<p>Visualizzazione dashboard per la profilatura utente:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image10.png" /><figcaption>Dashboard di IAM</figcaption>
+</figure>
+</p>
+<h3 id="gruppi">Gruppi</h3>
+<p>Per semplificare l’assegnazione di menù attributi e autorizzazioni è possibile utilizzare dei gruppi di utenti, cliccare il menù “Groups” nella sezione “Entities” della dashboard IAM.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image11.png" /><figcaption>Accesso alla gestione Gruppi</figcaption>
+</figure>
+</p>
+<p>Una volta cliccato il link verrà mostrata all’utente la lista di tutti i gruppi disponibili sul portale con i rispettivi pulsanti di configurazione</p>
+<p>
+<figure><img src="../assets/images/extract/media/image12.png" /><figcaption>Lista dei gruppi configurati</figcaption>
+</figure>
+</p>
+<h4 id="creazione-gruppi">Creazione Gruppi</h4>
+<p>Per creare un nuovo gruppo all’ interno del sistema, cliccare il pulsante “+” in alto a destra, verrà visualizzata una maschera di creazione del Gruppo.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image13.png" /><figcaption>Aggiunta nuovo Gruppo</figcaption>
+</figure>
+</p>
+<p>Inserire il nome del gruppo e cliccare il tasto “Add Group” per aggiungerlo al sistema. Una volta premuto il sistema ci porta alla lista dei gruppi disponibili dove possiamo trovare il gruppo appena creato.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image14.png" /><figcaption>Parametri di inserimento Gruppo</figcaption>
+</figure>
+</p>
+<h4 id="gestione-utenti-assegnati-e-attributi">Gestione utenti assegnati e attributi</h4>
+<p>Per poter assegnare degli utenti a un gruppo, dalla lista dei gruppi disponibili, cliccare sull'icona “persone” sulla riga corrispondente al gruppo interessato. L’utente verrà reindirizzato nella pagina “Members” dove è possibile visualizzare tutti gli utenti assegnati al gruppo e le loro informazioni di base.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image15.png" /><figcaption>Accesso gestione assegnazione utenti</figcaption>
+</figure>
+</p>
+<p>Possiamo aggiungere un utente al gruppo cliccando il tasto “+” presente in alto a Destra (1), una volta premuto nella lista degli utenti assegnati verrà creata una nuova riga (2) dove all’ interno è possibile selezionare dalla lista degli utenti disponibili un utente (3).</p>
+<p>
+<figure><img src="../assets/images/extract/media/image16.png" /><figcaption>Assegnare un utente al gruppo</figcaption>
+</figure>
+</p>
+<p>Analogamente è possibile rimuovere gli utenti dal gruppo, cliccando il pulsante “Cestino” in corrispondenza dell’utente da rimuovere.</p>
+<p>Dopo aver aggiunto tutti gli utenti al gruppo cliccare il tasto “Save” in basso a sinistra per salvare le modifiche. Verrà visualizzata una modale di conferma salvataggio.</p>
+<p>Possiamo assegnare degli attributi al gruppo che verranno automaticamente utilizzati dagli utenti assegnati, per farlo selezionare il tab “Attributes” in alto nella pagina (1), poi utilizzando il tasto “+” in alto a destra (2) è possibile aggiungere un attributo, nella parte sinistra bisogna inserire la chiave (3) e nella parte bianca sulla destra bisogna inserirne il suo valore (4), durante l’inserimento vedremo sotto al campo una drop down dove cliccando sarà possibile salvare il valore inserito (5).</p>
+<p>
+<figure><img src="../assets/images/extract/media/image17.png" /><figcaption>Inserire Attributi</figcaption>
+</figure>
+</p>
+<p>Una volta inseriti tutti gli attributi necessari è possibile salvare le modifiche utilizzando il tasto “Save” in basso.</p>
+<p>Per tornare alla lista dei Gruppi disponibili cliccare il tasto “Back” presente in ogni pagina.</p>
+<h4 id="visualizzazione-modifica-ed-eliminazione-di-un-gruppo">Visualizzazione Modifica ed Eliminazione di un Gruppo</h4>
+<p>Sempre dalla lista dei Gruppi disponibili per ogni gruppo sono disponibili una serie di pulsanti:</p>
+<ul>
+<li>“Lente di ingrandimento”: permette la visualizzazione delle info sul Gruppo (indicato con una freccia rossa nell’ immagine);</li>
+<li>“Matita”: permette la modifica delle informazioni base del gruppo (indicato con una freccia gialla nell’ immagine);</li>
+<li>“Cestino”: permette l’eliminazione del gruppo dopo aver cliccato
+  “conferma” nella modale visualizzata (indicato con una freccia viola nell’ immagine).</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image18.png" /><figcaption>Pulsanti di controllo</figcaption>
+</figure>
+</p>
+<h3 id="utenti">Utenti</h3>
+<p>Per poter accedere e utilizzare il sistema è necessario che l’utenza da utilizzare sia opportunamente configurata, di seguito vedremo il processo di creazione e gestione di un utente all’interno della Movincloud utilizzando IAM come applicazione per il controllo degli accessi.</p>
+<p>Per accedere alla gestione Utenti cliccare il menù “Users” nella sezione “Entities” della dashboard IAM.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image19.png" /><figcaption>Accesso alla gestione Utenti</figcaption>
+</figure>
+</p>
+<p>Una volta cliccato il link verrà mostrata all’utente la lista di tutti i gruppi disponibili sul portale con i rispettivi pulsanti di configurazione.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image20.png" /><figcaption>Lista degli utenti configurati</figcaption>
+</figure>
+</p>
+<h4 id="creazione-nuovi-utenti">Creazione nuovi utenti</h4>
+<p>Per creare un nuovo utente all’ interno del sistema, cliccare il pulsante “+” in alto a destra, verrà visualizzata una maschera di creazione dell’utente .</p>
+<p>
+<figure><img src="../assets/images/extract/media/image21.png" /><figcaption>Creazione nuovo utente</figcaption>
+</figure>
+</p>
+<p>Verrà visualizzato il form di creazione di un nuovo utente, compilare i campi obbligatori della lista:</p>
+<ul>
+<li>E-mail: l’indirizzo e-mail valido dell’ utente.</li>
+<li>Username: l’username da utilizzare come utenza di accesso al portale.</li>
+<li>First Name: Nome dell’utente.</li>
+<li>Last Name: Cognome dell’utente.</li>
+<li>Password: Password di almeno 8 caratteri da utilizzare per l’accesso.</li>
+<li>Max concurrent connections: Numero di connessioni massime in   contemporanea abilitate per l’utente.</li>
+<li>Default Language: la lingua di base da visualizzare nel sistema.</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image22.png" /><figcaption>Maschera di creazione utente</figcaption>
+</figure>
+</p>
+<p>Una volta inseriti tutti i campi obbligatori cliccare il pulsante “+ Add user” per completare l’inserimento.</p>
+<p>Verrà visualizzato un messaggio di conferma e la pagina si resetta per permettere l’inserimento di un nuovo utente.</p>
+<p>Per visualizzare l’utente appena creato tornare nella pagina contenente la lista degli utenti.</p>
+<h4 id="assegnazione-ruoli-e-attributi">Assegnazione Ruoli e Attributi</h4>
+<p>Per gestire gli utenti è possibile cliccare il tasto “Gruppi” in corrispondenza della riga dell’utente da modificare</p>
+<p>
+<figure><img src="../assets/images/extract/media/image23.png" /><figcaption>Accesso alla gestione utente</figcaption>
+</figure>
+</p>
+<p>Una volta premuto il pulsante, la pagina si aggiorna per mostrare la pagina “Groups”  dove è possibile assegnare o rimuovere uno o più gruppi all’ utente.</p>
+<p>Per aggiungere un nuovo gruppo all’utente bisogna selezionare, nella sezione di sinistra, il gruppo che si vuole assegnare all’utente (1) e, successivamente cliccando il pulsante “Associa” al centro della pagina (2) il gruppo passerà automaticamente nella sezione destra e le modifiche verranno salvate automaticamente.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image24.png" /><figcaption>Associare un utente al gruppo</figcaption>
+</figure>
+</p>
+<p>Analogamente è possibile rimuovere l’utente dal gruppo cliccando prima il gruppo da rimuovere nella sezione di destra e successivamente il tasto “Dissocia” al centro della pagina , le modifiche verranno salvate automaticamente.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image25.png" /><figcaption>Dissociare un utente dal gruppo</figcaption>
+</figure>
+</p>
+<p>È possibile, inoltre, tramite i tasti presenti nella sezione di destra, in corrispondenza di ogni gruppo, modificare la priorità dei vari gruppi.</p>
+<p>Anche per gli utenti è possibile assegnare degli attributi personalizzati, per farlo selezionare il tab “Attributes”  in alto nella pagina (1), poi utilizzando il tasto “+” in alto a destra (2) è possibile aggiungere un attributo, nella parte sinistra bisogna inserire la chiave (3) e nella parte bianca sulla destra bisogna inserirne il suo valore (4), durante l’inserimento vedremo sotto al campo una drop down dove cliccando sarà possibile salvare il valore inserito (5).</p>
+<p>La lista degli attributi disponibili si trova nel paragrafo.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image17.png" /><figcaption>Inserire Attributi</figcaption>
+</figure>
+</p>
+<p>Una volta inseriti tutti gli attributi necessari è possibile salvare le modifiche utilizzando il tasto “Save” in basso.</p>
+<h4 id="reset-delle-credenziali">Reset delle credenziali</h4>
+<p>Come amministratore degli utenti è possibile resettare le password, per farlo bisogna cliccare sul tab “Credentials” visualizzato in alto nella pagina,  in questo tab è possibile inserire una nuova password per l’utente e configurarla come “Temporanea”, la password temporanea dovrà essere modificata dall'utente dopo il primo accesso. Si può inoltre definire un periodo di validità della password espresso in giorni.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image26.png" /><figcaption>Modifica della password per l'utente</figcaption>
+</figure>
+</p>
+<h4 id="visualizzazione-modifica-ed-eliminazione-di-un-utente">Visualizzazione modifica ed Eliminazione di un Utente</h4>
+<p>Sempre dalla lista degli utenti disponibili per ogni gruppo sono disponibili una serie di pulsanti:</p>
+<ul>
+<li>“Lente di ingrandimento”: permette la visualizzazione delle info utente(indicato con una freccia rossa nell’ immagine).</li>
+<li>“Matita”: permette la modifica delle informazioni base dell’ utente (indicato con una freccia gialla nell’ immagine).</li>
+<li>“Cestino”: permette l’eliminazione dell’utente dopo aver cliccato “conferma” nella modale visualizzata (indicato con una freccia viola nell’ immagine).</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image27.png" /><figcaption>Pulsanti di controllo</figcaption>
+</figure>
+</p>
+<h3 id="gestione-menu-abilitati-per-utentegruppo">Gestione menù abilitati per utente/Gruppo</h3>
+<p>Il sistema IAM integrato nella Movincloud permette anche la gestione degli elementi di menù disponibili per i vari utenti e gruppi, per accedere alla funzionalità basta cliccare il link “User management X Pages” disponibile nella sezione “Administration” della dashboard IAM.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image28.png" /><figcaption>Accesso alla gestione dei menù</figcaption>
+</figure>
+</p>
+<p>All’interno della pagina in alto, sono presenti due menu a tendina, il menu a tendina a sinistra consente di selezionare un singolo utente, quello a destra consente di selezionare un gruppo.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image29.png" /><figcaption>Selezione dell'utente/gruppo da modificare</figcaption>
+</figure>
+</p>
+<p>Dopo aver selezionato un’utenza, la pagina verrà aggiornata per mostrare tutti gli “STREAM” disponibili sull'applicazione, è possibile cliccare il tasto “+” in corrispondenza di ogni riga per visualizzarne i “MODULES” e i “COMPONENT” disponibili.</p>
+<p>Le liste delle componenti visualizzate sono generate automaticamente dal sistema utilizzando le configurazioni eseguite durante l’installazione.</p>
+<p>Per ogni component presente è possibile, cliccando il menù a tendina sulla riga corrispondente, indicarne la visibilità o meno all’utente/gruppo che abbiamo selezionato precedentemente.</p>
+<p>I valori selezionabili sono:</p>
+<ul>
+<li>Enabled and default: può essere indicato solo un default per modulo, selezionando questa opzione rendiamo come principale la pagina selezionata; quindi, al click del menù l’utente verrà reindirizzato su questa pagina.</li>
+<li>Enabled: Indica che il menù è visibile e utilizzabile  dall'utente/gruppo.</li>
+<li>Disabled: Indica che il menù non verrà abilitato e non sarà  visibile all’ utente/gruppo.</li>
+<li>N.D: non definito (il menù è disabilitato e non sarà visibile).</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image30.png" /><figcaption>Gestione delle autorizzazioni del menù</figcaption>
+</figure>
+</p>
+<h3 id="liste-profili-utente-e-attributi">Liste profili utente e Attributi</h3>
+<p>In questa sezione vengono evidenziate le diverse tipologie di utente che possono accedere e utilizzare il prodotto descritto.</p>
+<p>Per ognuno di essi, viene riportato un elenco delle funzionalità alle quali l’utente è stato abilitato e con le quali può interagire.</p>
+<p>Vengono indicati qui anche tutti gli attributi che possono essere assegnati a Utenti e Gruppi.</p>
+<h4 id="attributi">Attributi</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Attributo</strong></th>
+<th><strong>Valori accettabili</strong></th>
+<th><strong>Tipologia</strong></th>
+<th><strong>Descrizione</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitoring</td>
+<td>Default, AS01, mase</td>
+<td>String array</td>
+<td>Inserire la lista dei tenant abilitati per l’utente inserendo una virgola tra i nomi di ogni tenant</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>true / false</td>
+<td>Boolean</td>
+<td>Abilitando l’attributo specifichiamo che l’utente può effettuare ricerche per TAG invece di utilizzare il tenant come discriminante</td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>ADMIN  /  LIMITED</td>
+<td>Enumeration</td>
+<td>Inserendo ADMIN come valore l’utente potrà visualizzare sia i costi ricevuti dal provider che i costi calcolati dalla Movincloud Inserendo LIMITED sarà possibile visualizzare solo i costi calcolati dalla Movincloud</td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>Zona1</td>
+<td>String</td>
+<td>Parametro obbligatorio degli strumenti utilizzati da IAM</td>
+</tr>
+</tbody>
+</table>
+<h4 id="amministratore">Amministratore</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Funzionalità</strong></th>
+<th><strong>Create</strong></th>
+<th><strong>Read</strong></th>
+<th><strong>Undo</strong></th>
+<th><strong>Delete</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitoring</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Catalog</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Administration</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Cloud Maturity model</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Provisioning</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Tenant Management</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Service Detail Design</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h4 id="gestore-del-servizio">Gestore del servizio</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Funzionalità</strong></th>
+<th><strong>Create</strong></th>
+<th><strong>Read</strong></th>
+<th><strong>Undo</strong></th>
+<th><strong>Delete</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitoring</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Costs</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Security</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Catalog</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Administration</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cloud Maturity model</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Provisioning</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tenant Management</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Service Detail Design</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+</tbody>
+</table>
+<h4 id="visualizzatore">Visualizzatore</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Funzionalità</strong></th>
+<th><strong>Create</strong></th>
+<th><strong>Read</strong></th>
+<th><strong>Undo</strong></th>
+<th><strong>Delete</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitoring</td>
+<td>x</td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>x</td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>x</td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Security</td>
+<td></td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td></td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Catalog</td>
+<td></td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Administration</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cloud Maturity model</td>
+<td></td>
+<td>x</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Provisioning</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tenant Management</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Service Detail Design</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h4 id="autorizzato">Autorizzato</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Funzionalità</strong></th>
+<th><strong>Create</strong></th>
+<th><strong>Read</strong></th>
+<th><strong>Undo</strong></th>
+<th><strong>Delete</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monitoring</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Security</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Catalog</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Administration</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Cloud Maturity model</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Provisioning</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+</tr>
+<tr>
+<td>Tenant Management</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Service Detail Design</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

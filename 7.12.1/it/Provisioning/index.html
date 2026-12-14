@@ -1,0 +1,1788 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vostro-sito.it/it/Provisioning/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Provisioning - Documentazione Movincloud (IT)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#provisioning" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-header__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentazione Movincloud (IT)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Provisioning
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Documentazione Movincloud (IT)" class="md-nav__button md-logo" aria-label="Documentazione Movincloud (IT)" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Documentazione Movincloud (IT)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Home'></span> Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Dashboard/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ViewDashboard'></span> Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Authentication/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AuthenticatorApp'></span> Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Gestione Tenant/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ModelingView'></span> Tenant Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Administration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Admin'></span> Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--OpenFolderHorizontal'></span> Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catalog/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AddToShoppingList'></span> Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Monitoring/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AreaChart'></span> Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Costs e Usage/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Money'></span> Costs & Usage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--BranchFork2'></span> Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureKeyVault'></span> Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Backup Disaster Recovery/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--Lifesaver'></span> Backup & Disaster Recovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Funzionalità condivise/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--SecondaryNav'></span> Shared Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Service Detail Design/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--ReservationOrders'></span> Service Detail Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <span class='ms-Icon ms-Icon--AzureAPIManagement'></span> REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/finopsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/provisioningAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory / Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/absAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abstraction Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmreportAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmcostsAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cost
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmmonitoringAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmsecurityAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/rmserviceAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/siemAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SIEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/txmAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/tenantAPI/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/api/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service detail design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Movincloud_SUM_it.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--PDF'></span> Versione PDF completa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Getting started/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class='ms-Icon ms-Icon--DependencyAdd'></span> Installazione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifiche-della-tabella-provisioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Specifiche della tabella Provisioning
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Specifiche della tabella Provisioning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#resources-e-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Resources” e “Services”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#disinstallazione-dei-servizi-helm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Disinstallazione dei servizi HELM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blueprints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Blueprints”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Workflows”
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creazione-di-un-provisioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creazione di un provisioning
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creazione di un provisioning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#provisioning-di-risorse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provisioning di risorse
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#provisioning-di-servizi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provisioning di servizi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Provisioning di servizi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#servizi-terraform" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Terraform”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-ansible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Ansible”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-bicep" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Bicep”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-kubernetes-manifests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Kubernetes manifests”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-gitops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “GitOps”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-azure-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Azure Pipeline”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-helm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Helm”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servizi-helm-a-installazione-immediata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servizi “Helm” a installazione immediata
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#managed-service" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Managed Service”
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#provisioning-di-immagini-edge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provisioning di immagini “Edge”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#provisioning-di-blueprints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provisioning di “Blueprints”
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Provisioning di “Blueprints”">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#richiesta-di-esecuzione-di-una-blueprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Richiesta di esecuzione di una blueprint
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pagina-di-gestione-di-una-blueprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pagina di gestione di una blueprint
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Pagina di gestione di una blueprint">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-automatici" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step automatici
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-manuali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step manuali
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modifica-di-un-provisioning-effettuato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifica di un provisioning effettuato
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="provisioning">Provisioning</h1>
+<p>Il provisioning è una delle funzionalità più importanti di Movincloud: attraverso i suoi moduli è possibile allocare risorse runtime all’interno dei provider gestiti dalla piattaforma.</p>
+<p>Perché una risorsa sia provisionabile, nel catalogo Movincloud deve esistere una relazione tra la risorsa e la corrispondente risorsa di catalogo del provider.</p>
+<p>Per accedere alla funzionalità, cliccare sull’icona del menu in alto a sinistra e selezionare la voce “Provisioning”. Come mostrato in figura:</p>
+<p>
+<figure><img src="../assets/images/extract/media/image6.png" /><figcaption>Accesso al Provisioning</figcaption>
+</figure>
+</p>
+<p>Il menu della funzionalità comprende la “Dashboard”, le pagine di provisioning delle risorse (“Virtual Machines”, “Data Stores”, “Kubernetes” e le voci raccolte sotto “Networking” e “Security”), le immagini “Edge”, i “Services” e le “Blueprints”.</p>
+<h3 id="dashboard">Dashboard</h3>
+<p>Entrando nella funzionalità si apre la “Dashboard”, che riepiloga i provisioning effettuati nel sistema. Il pulsante “Refresh” in alto a destra ricarica grafici e tabella.</p>
+<p>In alto sono presenti quattro schede: la prima riporta il totale dei provisioning sottoscritti, le altre tre il totale di “Resources”, “Services” e “Blueprints”. Cliccando una di queste tre schede, la tabella in fondo alla pagina passa alla categoria corrispondente.</p>
+<p>Seguono i grafici: un grafico a barre con il totale dei provisioning suddivisi per tipologia e tre grafici ad anello con lo stato dei provisioning di ciascuna categoria.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image282.png" /><figcaption>Grafici della pagina Provisioning</figcaption>
+</figure>
+</p>
+<p>In fondo alla pagina, la sezione “Subscribed provisioning” mostra i risultati in tabella. Le tab sopra la barra dei filtri scelgono la categoria da visualizzare: “Resources”, “Services”, “Workflows” e “Blueprints”.</p>
+<p>I due pulsanti a destra della barra dei filtri avviano la ricerca e azzerano i filtri, e i filtri attivi vengono riepilogati sotto la barra. I filtri disponibili dipendono dalla tab selezionata:</p>
+<ul>
+<li>su “Resources” si filtra per tipo di risorsa e, per i tipi che li prevedono, con i pulsanti di selezione del sottotipo;</li>
+<li>su “Services” è disponibile la casella “Hide blueprint-related records”, utile per escludere dalla lista i provisioning generati come sottoprocessi di una blueprint;</li>
+<li>su “Workflows” si sceglie il flusso dalla tendina “Flow”.</li>
+</ul>
+<p>
+<figure><img src="../assets/images/extract/media/image283.png" /><figcaption>Filtri e tab della dashboard</figcaption>
+</figure>
+</p>
+<h3 id="specifiche-della-tabella-provisioning">Specifiche della tabella Provisioning</h3>
+<h4 id="resources-e-services">“Resources” e “Services”</h4>
+<p>La tabella riporta le informazioni generali di ogni provisioning effettuato e il suo stato, che può essere “Started”, “Running”, “Completed”, “Failed”, “Canceled” o “Uninstalled”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image284.png" /><figcaption>Tabella dei provisioning</figcaption>
+</figure>
+</p>
+<p>Dalla tabella è possibile:</p>
+<ul>
+<li>cliccare la riga di un provisioning fallito per modificarlo e rieseguirlo;</li>
+<li>cliccare “Output Message” per leggere la risposta ricevuta dal modulo Terraform;</li>
+<li>cliccare “State” per visualizzare il grafo e la lista delle risorse provisionate;</li>
+<li>cliccare “Output Files” per scaricare i file restituiti dalla lavorazione;</li>
+<li>eliminare il provisioning dalla lista, confermando l’operazione nella finestra che viene proposta.</li>
+</ul>
+<p>“Output Message” e “State” aprono il contenuto in un riquadro sotto la riga.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image285.png" /><figcaption>Log restituito da Terraform</figcaption>
+</figure>
+</p>
+<p>
+<figure><img src="../assets/images/extract/media/image286.png" /><figcaption>Grafo delle risorse provisionate</figcaption>
+</figure>
+</p>
+<h4 id="disinstallazione-dei-servizi-helm">Disinstallazione dei servizi HELM</h4>
+<p>Sulla tab “Services”, i servizi installati con Helm e completati correttamente hanno a disposizione il pulsante “Uninstall (only Helm scripts)”, con l’icona “Stop”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/20250605001.png" /><figcaption>Disinstalla servizio HELM</figcaption>
+</figure>
+</p>
+<p>Cliccando il pulsante viene chiesta conferma: confermando, Movincloud elimina tutte le risorse Helm deployate nel namespace indicato e il provisioning passa in stato “Uninstalled”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/20250605002.png" /><figcaption>Conferma della disinstallazione</figcaption>
+</figure>
+</p>
+<h4 id="blueprints">“Blueprints”</h4>
+<div class="admonition info">
+<p class="admonition-title">Nota</p>
+<p>Le immagini di questa sezione non sono state aggiornate: alla data di questa revisione non è disponibile un ambiente da cui acquisire nuovi screenshot.</p>
+</div>
+<p>Sulla tab “Blueprints” i risultati sono divisi in due tab: “To be completed” e “Completed/Failed”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image287.png" /><figcaption>Tabella dei provisioning blueprint</figcaption>
+</figure>
+</p>
+<p>Cliccando una riga si apre il dettaglio del provisioning della blueprint.</p>
+<p>Se la blueprint è da completare, si apre la pagina di gestione descritta nel paragrafo <em>Pagina di gestione di una blueprint</em>, dove si eseguono le operazioni necessarie al completamento.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image288.png" /><figcaption>Blueprint da completare</figcaption>
+</figure>
+</p>
+<p>Se invece la blueprint è completata, si apre la stessa pagina, ma nel pannello “Tasks” non c’è più nulla da lavorare.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image289.png" /><figcaption>Blueprint completata</figcaption>
+</figure>
+</p>
+<h4 id="workflows">“Workflows”</h4>
+<p>Sulla tab “Workflows” i risultati sono divisi nelle tab “Workflows to be completed” e “Completed/Failed Workflows”, e per ogni workflow la tabella indica il flusso e la fase raggiunta. Il pulsante “Continue” riprende un workflow pronto per lo step successivo; la colonna “Launched Provisioning” apre l’elenco dei provisioning già eseguiti dal workflow, da cui si raggiungono il log di Terraform, lo stato Terraform e i file di output.</p>
+<h3 id="creazione-di-un-provisioning">Creazione di un provisioning</h3>
+<h4 id="provisioning-di-risorse">Provisioning di risorse</h4>
+<p>Le voci “Virtual Machines”, “Data Stores”, “Kubernetes” e quelle raccolte sotto “Networking” e “Security” mostrano l’elenco delle risorse provisionabili di quel tipo, così come sono definite nel catalogo Movincloud. Se l’elenco è vuoto, nel catalogo non esiste ancora una relazione con una risorsa del provider.</p>
+<p>Le operazioni sono identiche per tutte queste voci: cambiano soltanto i parametri da inserire durante la creazione.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image290.png" /><figcaption>Elenco delle risorse provisionabili</figcaption>
+</figure>
+</p>
+<p>Per avviare il provisioning, cliccare la riga della risorsa desiderata: si apre la procedura guidata in tre passi, “Subsystem”, “Config” e “Plan”. Le intestazioni dei tre passi sono cliccabili e permettono di tornare su un passo già compilato.</p>
+<p>Nel passo “Subsystem” selezionare dal menu a tendina il sottosistema di destinazione, dove le risorse verranno provisionate. Una volta selezionato, a destra compare una scheda con le caratteristiche della risorsa che verrà provisionata; se il sottosistema non è supportato o presenta dei problemi, viene segnalato con un messaggio e non è possibile proseguire. Cliccare “Next” per passare al secondo passo.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image291.png" /><figcaption>Selezione del sottosistema</figcaption>
+</figure>
+</p>
+<p>Nel passo “Config” compilare il form con i parametri della risorsa. Il pulsante “Reset” azzera tutti i campi, “Submit” valida i dati e porta al terzo passo.</p>
+<p>Quando il form è diviso in più pagine, in cima compaiono i passi della configurazione con l’indicazione della pagina corrente, e i pulsanti “Back” e “Next” permettono di spostarsi tra le pagine: “Submit” compare sull’ultima.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image293.png" /><figcaption>Compilazione del form di provisioning</figcaption>
+</figure>
+</p>
+<p>Il passo “Plan” mostra il piano di provisioning restituito da Terraform, con tutti i parametri delle risorse che verranno configurate, e sotto la previsione dei costi.</p>
+<div class="admonition info">
+<p class="admonition-title">Nota</p>
+<p>Le immagini che seguono non sono state aggiornate: alla data di questa revisione non è disponibile un ambiente da cui acquisire nuovi screenshot.</p>
+</div>
+<p>
+<figure><img src="../assets/images/extract/media/image294.png" /><figcaption>Piano di provisioning e previsione dei costi</figcaption>
+</figure>
+</p>
+<p>In basso a destra sono presenti tre pulsanti: “Back” torna al passo “Config” per modificare i parametri, “Reset” riporta all’inizio della procedura e “Apply” invia la richiesta di provisioning.</p>
+<p>Dopo l’“Apply” si viene riportati alla dashboard, dove si segue l’avanzamento del provisioning appena richiesto. A operazione completata, la risorsa compare nell’inventario dopo alcuni minuti.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image295.png" /><figcaption>Dashboard con il nuovo provisioning</figcaption>
+</figure>
+</p>
+<h4 id="provisioning-di-servizi">Provisioning di servizi</h4>
+<p>La voce “Services” mostra i servizi disponibili a catalogo come un elenco di schede. Ogni scheda riporta nome, categorie, descrizione e tipo di script del servizio, e il menu a tendina “Service version to deploy” permette di scegliere quale versione pubblicata sottoscrivere. I filtri in alto cercano per testo, per categoria e per tag.</p>
+<p>Il pulsante “Service instances”, in alto a destra, apre l’elenco in sola lettura di tutti i servizi già ordinati, con il loro stato.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image296.png" /><figcaption>Elenco dei servizi disponibili</figcaption>
+</figure>
+</p>
+<p>Cliccare “Subscribe” sulla scheda del servizio desiderato: si apre la pagina d’ordine. In alto sono riportati il nome del servizio, il tipo di consegna — “Terraform”, “Ansible”, “Bicep”, “Kubernetes manifests”, “Helm”, “GitOps”, “Azure Pipeline” o “Managed Service” — il motore che lo esegue e i passi previsti.</p>
+<p>I parametri da compilare e la presenza dell’anteprima dipendono dalla tipologia del servizio: i paragrafi che seguono descrivono una tipologia per volta.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image297.png" /><figcaption>Sottoscrizione di un servizio</figcaption>
+</figure>
+</p>
+<h5 id="servizi-terraform">Servizi “Terraform”</h5>
+<p>Nel passo “Configuration” selezionare il sottosistema su cui effettuare l’operazione e compilare il form con i parametri del servizio; se il servizio non ha parametri, al posto del form viene indicato che non è necessaria alcuna configurazione.</p>
+<p>Cliccare “Preview” per passare al passo successivo, dove il piano restituito dal modulo di provisioning è riepilogato insieme a servizio, destinazione e configurazione inserita. Cliccare “Apply” e confermare l’avvio, oppure “Back” per correggere la configurazione.</p>
+<p>Si viene quindi riportati alla dashboard, dove il nuovo servizio compare in stato “Running” e passa poi a “Completed” o “Failed” a seconda dell’esito.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image300.png" /><figcaption>Dashboard con i servizi sottoscritti</figcaption>
+</figure>
+</p>
+<h5 id="servizi-ansible">Servizi “Ansible”</h5>
+<p>Il percorso è quello dei servizi Terraform, anteprima compresa. Nel passo “Configuration”, al posto del sottosistema, vanno indicate le macchine su cui eseguire il playbook, ciascuna con nome host, utente e password.</p>
+<h5 id="servizi-bicep">Servizi “Bicep”</h5>
+<p>Il percorso è quello dei servizi Terraform, anteprima compresa. Nel passo “Configuration”, oltre al sottosistema, sono obbligatori il gruppo di risorse e la località in cui effettuare il deploy.</p>
+<h5 id="servizi-kubernetes-manifests">Servizi “Kubernetes manifests”</h5>
+<p>Nel passo “Configuration”, al posto del form, viene proposto l’editor dei manifest contenuti nel pacchetto, da cui è possibile aggiungere, modificare, caricare e scaricare i singoli file. Questi servizi non hanno anteprima: il pulsante in fondo alla pagina è “Start” e l’ordine parte appena inviato.</p>
+<h5 id="servizi-gitops">Servizi “GitOps”</h5>
+<p>Nel passo “Configuration” vanno indicati il cluster e il namespace di destinazione, oltre ai parametri del servizio. Anche questi servizi non hanno anteprima: si avviano con “Start”.</p>
+<h5 id="servizi-azure-pipeline">Servizi “Azure Pipeline”</h5>
+<p>Cliccare il pulsante “Subscribe” corrispondente a un servizio “Azure Pipeline”. Nel passo “Configuration” va selezionato il branch della pipeline da eseguire; il form dei parametri è costruito su quelli richiesti dalla pipeline stessa.</p>
+<p>Compilati i parametri, cliccare “Start”: la pipeline parte subito, senza anteprima, e l’avanzamento si segue dalla dashboard.</p>
+<h5 id="servizi-helm">Servizi “Helm”</h5>
+<p>I servizi Helm hanno una pagina d’ordine propria. Nel primo passo selezionare il cluster di destinazione e compilare “Release name” e “Namespace”, entrambi obbligatori.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image305.png" /><figcaption>Selezione del cluster</figcaption>
+</figure>
+</p>
+<p>Nella stessa pagina sono disponibili l’editor dei “Values” e il form “Guided parameters”, quando il catalogo ne definisce uno.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image306.png" /><figcaption>Configurazione di un servizio Helm</figcaption>
+</figure>
+</p>
+<p>Cliccare “Next” per aprire l’“Preview”, che riepiloga release, namespace e parametri e segnala se i values sono stati modificati rispetto a quelli del catalogo. Cliccare “Start” e confermare per avviare l’installazione; “Back” riporta alla configurazione.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image300.png" /><figcaption>Dashboard con i servizi sottoscritti</figcaption>
+</figure>
+</p>
+<h5 id="servizi-helm-a-installazione-immediata">Servizi “Helm” a installazione immediata</h5>
+<p>Quando un servizio Helm è immutabile, ha già il cluster indicato nel catalogo e non prevede parametri, non resta nulla da scegliere: cliccando “Subscribe” si apre una finestra che avvia l’installazione senza aprire la pagina d’ordine.
+Una volta selezionato “subscribe”, il sistema avvia automaticamente il provisioning e riporta l’utente alla pagina dashboard per monitorare i risultati.</p>
+<h5 id="managed-service">“Managed Service”</h5>
+<p>I Managed Service hanno una procedura guidata propria, con i passi “Plan”, “Instance name”, “Environment” e “Review”. Nel primo si sceglie il piano tra quelli pubblicati; quando il servizio ne ha uno solo, viene indicato che la configurazione è gestita dalla piattaforma. Il passo “Instance name” raccoglie il nome da assegnare all’istanza e i parametri previsti dal piano, mentre il passo “Environment” chiede dove eseguire il servizio e non compare quando il servizio ha già un ambiente predefinito valido.</p>
+<p>Dal “Review”, confermando l’ordine, il servizio viene creato subito e il suo avanzamento si segue nell’inventario.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image304.png" /><figcaption>Riepilogo dell’ordine</figcaption>
+</figure>
+</p>
+<h4 id="provisioning-di-immagini-edge">Provisioning di immagini “Edge”</h4>
+<p>La voce “Edge” mostra le immagini applicabili ai dispositivi edge.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image307.png" /><figcaption>Accesso alla pagina Edge</figcaption>
+</figure>
+</p>
+<p>All’apertura la pagina è vuota: selezionando un sottosistema edge dal filtro “Subsystem” compaiono tutte le immagini disponibili al suo interno.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image308.png" /><figcaption>Immagini disponibili nel sottosistema</figcaption>
+</figure>
+</p>
+<p>Selezionando un’immagine, si aprirà a destra una sezione che consente di selezionare una macchina inventariata compatibile dall’elenco.</p>
+<p>Dopo aver selezionato una macchina, cliccare “Apply” e confermare l’operazione: si viene riportati alla dashboard, dove è possibile verificare l’esito.</p>
+<div class="admonition info">
+<p class="admonition-title">Nota</p>
+<p>Le immagini che seguono non sono state aggiornate: alla data di questa revisione non è disponibile un ambiente da cui acquisire nuovi screenshot.</p>
+</div>
+<p>
+<figure><img src="../assets/images/extract/media/image309.png" /><figcaption>Conferma del deploy Edge</figcaption>
+</figure>
+</p>
+<h4 id="provisioning-di-blueprints">Provisioning di “Blueprints”</h4>
+<p>La voce “Blueprints” mostra le blueprint disponibili come elenco di schede, con nome, descrizione e stato. Il pulsante “Subscribe” è disponibile soltanto sulle blueprint in stato “Ready to be deployed”: su quelle in bozza, in validazione o fallite il provisioning non è consentito.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image296.png" /><figcaption>Elenco delle blueprint</figcaption>
+</figure>
+</p>
+<h5 id="richiesta-di-esecuzione-di-una-blueprint">Richiesta di esecuzione di una blueprint</h5>
+<p>Cliccando “Subscribe” si apre la procedura guidata nei passi “Select a subsystem”, “Fill out your parameters” e “Start provisioning”. Se la blueprint ha già un sottosistema predefinito valido, questo viene applicato automaticamente e il primo passo non compare.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image310.png" /><figcaption>Selezione del sottosistema</figcaption>
+</figure>
+</p>
+<p>Nel passo “Fill out your parameters”, i parametri della blueprint sono divisi tra obbligatori e opzionali; i campi contrassegnati con l’asterisco vanno compilati per poter proseguire.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image311.png" /><figcaption>Inserimento dei parametri</figcaption>
+</figure>
+</p>
+<p>Nel passo “Start provisioning” viene mostrato l’esito dell’avvio e, dopo pochi secondi, si viene reindirizzati alla dashboard filtrata sui provisioning blueprint da completare.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image312.png" /><figcaption>Richiesta inviata con successo</figcaption>
+</figure>
+</p>
+<h5 id="pagina-di-gestione-di-una-blueprint">Pagina di gestione di una blueprint</h5>
+<p>Per lavorare una blueprint, selezionarla tra i “To be completed” della dashboard: si apre la pagina di gestione, suddivisa nei pannelli</p>
+<ul>
+<li>“Process Diagram”, che rappresenta graficamente gli step della blueprint e segnala quello in esecuzione;</li>
+<li>“Variables”, con i parametri inseriti manualmente o calcolati durante l’esecuzione;</li>
+<li>“Tasks”, da cui si gestiscono gli step che richiedono un intervento manuale;</li>
+<li>“Subprocesses”, con lo stato delle operazioni automatiche già eseguite.</li>
+</ul>
+<p>Il pulsante “Abort execution” interrompe la blueprint, previa conferma, ed è utilizzabile solo quando non ci sono sottoprocessi ancora in corso.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image313.png" /><figcaption>Pagina di gestione della blueprint</figcaption>
+</figure>
+</p>
+<h6 id="step-automatici">Step automatici</h6>
+<p>Degli step automatici il sistema gestisce creazione e configurazione delle risorse e deploy delle applicazioni. Il loro stato e il loro esito sono visibili nel pannello “Subprocesses”, dove i pulsanti a destra di ogni riga permettono di consultare il messaggio di output e di scaricarne il contenuto.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image314.png" /><figcaption>Pannello dei sottoprocessi</figcaption>
+</figure>
+</p>
+<h6 id="step-manuali">Step manuali</h6>
+<div class="admonition info">
+<p class="admonition-title">Nota</p>
+<p>Le immagini di questa sezione non sono state aggiornate: alla data di questa revisione non è disponibile un ambiente da cui acquisire nuovi screenshot.</p>
+</div>
+<p>Gli step che richiedono un intervento compaiono nel pannello “Tasks”. Per lavorarli occorre prima prenderli in carico con “Claim”.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image315.png" /><figcaption>Presa in carico di un task</figcaption>
+</figure>
+</p>
+<p>Si apre la finestra “Confirm claim”: cliccando “Yes” il task viene assegnato all’utente e non può più essere lavorato da altri.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image316.png" /><figcaption>Conferma della presa in carico</figcaption>
+</figure>
+</p>
+<p>A presa in carico avvenuta, sotto il nome del task è indicato l’assegnatario e sono disponibili due pulsanti: “Unclaim”, che riporta il task tra quelli disponibili, e “Complete”, che apre il form dell’intervento manuale.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image317.png" /><figcaption>Pulsanti di gestione del task</figcaption>
+</figure>
+</p>
+<p>Cliccando “Unclaim” viene chiesta conferma nella finestra “Confirm unclaim”: confermando con “Yes”, il task torna disponibile e un altro utente può prenderlo in carico.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image318.png" /><figcaption>Rilascio del task</figcaption>
+</figure>
+</p>
+<p>Il form si apre con il messaggio “Manual intervention required” e contiene uno o più campi definiti nella blueprint: numerici, di testo, booleani oppure di tipo data. Compilati i campi, cliccare “Complete” per confermare.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image319.png" /><figcaption>Campi numerici nel form di un task</figcaption>
+</figure>
+</p>
+<p>
+<figure><img src="../assets/images/extract/media/image320.png" /><figcaption>Campi di testo nel form di un task</figcaption>
+</figure>
+</p>
+<p>Nei campi di tipo data il giorno e l’ora si scelgono dal calendario.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image322.png" /><figcaption>Campo data in un task</figcaption>
+</figure>
+</p>
+<p>Completato il task, il diagramma di processo si aggiorna e lo step successivo della blueprint risulta attivo.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image321.png" /><figcaption>Step successivo attivo</figcaption>
+</figure>
+</p>
+<p>La procedura è la stessa per tutti i task manuali: qualunque sia il tipo di dato da inserire, il task va sempre prima preso in carico.</p>
+<p>Tra i campi dei task manuali può essere presente un campo a scelta multipla, che determina il percorso del flusso.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image323.png" /><figcaption>Campo Multi-choice</figcaption>
+</figure>
+</p>
+<p>È un campo di sola selezione: non si può inserire un valore libero, si sceglie tra le opzioni previste. Quali siano, e quale percorso attivino, lo stabilisce la blueprint; in quella della figura, per esempio, sono tre: “Repeat” riesegue gli step precedenti, “Insert date” passa allo step successivo ed “End” conclude l’esecuzione senza altre operazioni.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image324.png" /><figcaption>Valori del campo Multi-choice</figcaption>
+</figure>
+</p>
+<p>
+<figure><img src="../assets/images/extract/media/image325.png" /><figcaption>Percorsi del flusso al variare della scelta</figcaption>
+</figure>
+</p>
+<p>Completati tutti gli step, il diagramma di processo mostra il flusso concluso e nel pannello “Tasks” non è più possibile prendere in carico operazioni; nel pannello “Subprocesses” resta consultabile l’esito di tutti gli step automatici.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image326.png" /><figcaption>Blueprint completata</figcaption>
+</figure>
+</p>
+<h3 id="modifica-di-un-provisioning-effettuato">Modifica di un provisioning effettuato</h3>
+<p>Per un provisioning che è stato effettuato e risulta fallito può essere corretto e rieseguito. La modifica è disponibile solo per i provisioning di tipo “Resources”.</p>
+<p>Per avviarla, cliccare la riga del provisioning fallito nella tabella della dashboard.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image327.png" /><figcaption>Avvio della modifica di un provisioning</figcaption>
+</figure>
+</p>
+<p>Si apre il passo “Configuration” della procedura, con i parametri inseriti in precedenza già compilati; il passo “Subsystem” non è modificabile.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image328.png" /><figcaption>Parametri di configurazione</figcaption>
+</figure>
+</p>
+<p>Dopo aver corretto i parametri, cliccare “Submit” per passare al passo “Plan” e quindi “Apply” per inviare la nuova richiesta: si viene riportati alla dashboard, dove si verifica l’esito della nuova esecuzione.</p>
+<p>
+<figure><img src="../assets/images/extract/media/image330.png" /><figcaption>Riepilogo provisioning e tabella dei costi</figcaption>
+</figure>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>
